@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head><!-- frame-runtime --><script>window.__FRAME_PREAMBLE={"v":1,"capabilities":{"artifact":"artifact._omekh2P.js","assets":"assets.Dp_iO4Sz.js","call":"call.CVoYmyGP.js","comments":"comments.BzW9qzs3.js","db":"db.BkcinTsV.js","desktop":"desktop.Dl1krkgH.js","dictation":"dictation.CVPpurMy.js","downloads":"downloads.B6FZP6_3.js","embed":"embed.vMwZNoAB.js","endpoints":"endpoints.BklHYiLS.js","files":"files.C9J360vx.js","mcp":"mcp.CeJDsg18.js","network":"network.B5UA9Su4.js","paste":"paste.40xLJMHt.js","permissions":"permissions.DhDaWJDj.js","reads":"reads.Ce13JeG7.js","room":"room.BXlfyMgr.js","sample":"sample.B6_RXSLN.js","self":"artifact._omekh2P.js","server":"server.CDdvA_hF.js","tts":"tts.qQVZyRWb.js","ui":"ui.Cl9YPWME.js","user":"user.CZIGrvYG.js"},"transforms":"_transforms.aZOsXppX.js","comments":"_comments.Di29vbeJ.js","translate":"_translate.4a9kLuBN.js"}                                                                                    </script><script>(function(){"use strict";function fr(t){return t==="cookie"||t==="query"||t==="ticket"?t:void 0}function dr(t){return typeof t=="number"&&Number.isSafeInteger(t)&&t>0?t:void 0}var zn=3e5;function pr(t,e){try{const r=t("navigation")[0],a=[r.responseStart,r.redirectEnd-r.redirectStart,r.domContentLoadedEventStart,e(),r.connectEnd-r.domainLookupStart,r.requestStart>0?r.responseStart-r.requestStart:-1,r.decodedBodySize>0?r.responseEnd-r.responseStart:-1,r.domContentLoadedEventStart-r.responseEnd];for(let o=0;o<a.length;o++)if(a[o]>=0&&a[o]<=3e5)a[o]=a[o]|0;else{if(o<4)return;a.length=o<6?4:o}return a}catch{return}}var hr=["light","dark","system"];function mr(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_init;return e!==null&&typeof e=="object"}function vr(t){return t!==null&&typeof t=="object"&&t.__frame_size_poke===!0}function _r(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_host_visible;return e!==null&&typeof e=="object"&&typeof e.visible=="boolean"}function yr(t){if(t===null||typeof t!="object")return!1;const e=t.__frame_theme;if(e===null||typeof e!="object")return!1;const r=e.theme;return typeof r=="string"&&hr.includes(r)}var gr=["ok","empty","snapshot_error","snapshot_timeout","unclonable","oversize","unavailable","restore_error","withheld"],wr=["TypeError","RangeError","ReferenceError","SyntaxError","DataCloneError","QuotaExceededError","AbortError","TimeoutError","SecurityError","Error","other"];function Er(t){return typeof t=="string"&&wr.includes(t)?t:"other"}var br=Object.freeze({until:null,now:!1}),Sr="__claude_hot",kr="__claude_hot_in",Rr=/^__claude_hot(?:_in)?(?::|$)/,at=/^[0-9a-z]{1,32}$/,it=t=>t===void 0?Sr:"__claude_hot:"+t,qe=t=>t===void 0?kr:"__claude_hot_in:"+t;function Tr(t,e){const r=[];for(let a=0;a<t.length;a++){const o=t.key(a);o!==null&&o!==e&&Rr.test(o)&&r.push(o)}for(const a of r)t.removeItem(a)}function Lr(t){try{const e=JSON.parse(t)?.tab;return typeof e=="string"&&at.test(e)?e:void 0}catch{return}}function Ar(t){let e=null;try{e=G(JSON.parse(t)?.hot)}catch{return null}return e===null||typeof e.k!="string"||!at.test(e.k)?null:be(e.g)?{k:e.k,g:e.g}:{k:e.k}}var Gn=262144,Pr=5e3,Tt=/^[a-z0-9._:-]{1,64}$/,Mr=["none","hot-restart","hard-reload"],Or=["asset","doc","added","removed"],Nr=1500,Cr=/^[0-9a-f]{64}$/;function G(t){return t!==null&&typeof t=="object"?t:null}function be(t){return typeof t=="number"&&Number.isInteger(t)&&t>=0&&t<2**31}function Lt(t){return t===void 0||typeof t=="number"&&Number.isFinite(t)}function Ir(t){return t===void 0||typeof t=="string"&&Tt.test(t)}function At(t){const e=G(t);return e!==null&&(e.until===null||typeof e.until=="number"&&Number.isFinite(e.until))&&typeof e.now=="boolean"}function st(t){const e=G(t);return e!==null&&typeof e.ver=="string"&&e.ver.length<=128&&Lt(e.seq)&&typeof e.handoff=="string"&&gr.includes(e.handoff)&&Ir(e.note)}function Pt(t){const e=G(t);return e!==null&&be(e.gen)&&(e.phase==="final"||e.phase==="pending")&&(e.from===null||st(e.from))}function Fr(t){const e=G(t);return e!==null&&e.kv===1&&be(e.gen)&&st(e.from)&&Object.hasOwn(e,"data")}function Hr(t){const e=G(t);return e!==null&&e.__frame_hot_snapshot===!0&&be(e.gen)&&typeof e.timeoutMs=="number"&&e.timeoutMs>=0&&e.timeoutMs<=6e4&&(e.handoff===void 0||typeof e.handoff=="boolean")&&(e.deadline===void 0||At(e.deadline))&&Lt(e.seq)&&(e.note===void 0||typeof e.note=="string")&&(e.key===void 0||typeof e.key=="string")}function jr(t){const e=G(t);return e!==null&&e.__frame_hot_start===!0&&be(e.gen)&&st(e.from)}function Dr(t){return typeof t=="string"&&t.length>=1&&t.length<=128}function Mt(t){return G(t)!==null&&!Array.isArray(t)}function qr(t){const e=G(t);return e!==null&&e.__frame_cap_grant===!0&&typeof e.cap=="string"&&Dr(e.ver)&&(e.grant===void 0||Mt(e.grant))&&(e.budgets===void 0||Mt(e.budgets)&&Object.values(e.budgets).every(Number.isFinite))&&(e.brokerGen===void 0||be(e.brokerGen))}function Br(t){const e=G(t);return e!==null&&e.__frame_cap_rewired===!0&&(e.caps===void 0||Array.isArray(e.caps)&&e.caps.every(r=>typeof r=="string"))&&(e.brokerGen===void 0||be(e.brokerGen))}function Ye(t){const e=G(t);return e!==null&&typeof e.ver=="string"&&e.ver.length<=128&&Number.isFinite(e.seq)}function Ot(t){if(t==null||typeof t=="string")return!0;const e=G(t);return e!==null&&typeof e.doc=="string"&&typeof e.profile=="string"}function Ur(t){const e=G(t);return e!==null&&typeof e.path=="string"&&Or.includes(e.kind)&&Ot(e.from)&&Ot(e.to)}function xr(t){return t===null?null:Object.freeze(t.filter(Ur))}function Wr(t){const e=G(t);return e!==null&&e.__frame_hot_update===!0&&Number.isFinite(e.id)&&Ye(e.from)&&Ye(e.to)&&(e.changed===null||Array.isArray(e.changed))&&Mr.includes(e.required)&&At(e.deadline)&&typeof e.verdictTimeoutMs=="number"&&e.verdictTimeoutMs>=0&&e.verdictTimeoutMs<=6e4&&(e.preflight===void 0||typeof e.preflight=="string"&&Cr.test(e.preflight))}function Kr(t){const e=G(t);return e!==null&&e.__frame_hot_readdress===!0&&Ye(e.from)&&Ye(e.to)}var Pe=/^[\w.-]+\.js$/;function zr(t,e,r){return r?"inert":typeof e=="string"&&Pe.test(e)?t?[e]:"inert":t?"inert":"framed"}var Nt=Object.freeze({[Symbol("claude.hot.restart")]:!0});function Ct(t,e){let r;try{r=t??sessionStorage}catch{return null}const a=it(e?.k),o=qe(e?.k);let s=null;try{s=r.getItem(a)}catch{}try{r.removeItem(a)}catch{}try{Tr(r,o)}catch{}let l=null;if(s!==null&&!(e!==null&&e.g===void 0))try{const f=JSON.parse(s);Fr(f)&&(e===null||f.gen===e.g)&&(l=f)}catch{}if(l===null)try{r.removeItem(o)}catch{}return l}function It(){const t=/^\/_f\/([^/]{1,128})\//.exec(location.pathname);return t?t[1]:""}var Gr=/^[^/\\?#]{1,128}$/,lt=t=>Gr.test(t)&&t!=="."&&t!=="..";function Ft(t,e,r){const a=new URL(t),o="/_f/"+e+"/";if(!e||!a.pathname.startsWith(o)||!lt(r))return null;const s=a.search.slice(1).split("&").filter(l=>!/^__frame_t(?:=|$)/.test(l)).join("&");return a.origin+"/_f/"+r+"/"+a.pathname.slice(o.length)+(s?"?"+s:"")+a.hash}var Je="{}";function Be(t){if(!t)return null;const e={ver:t.ver,handoff:t.handoff};return t.seq!==void 0&&(e.seq=t.seq),t.note!==void 0&&(e.note=t.note),e}function Ht(t,e){return t!==null&&t.note===void 0&&e?.note!==void 0?{...t,note:e.note}:t}function jt(t){const e=t?.k;return e!==null&&typeof e=="object"?e:void 0}function $r(t,e,r,a=null){const o=setTimeout,s=clearTimeout,l=queueMicrotask,f=performance.now.bind(performance),m=new TextEncoder;let E=null,w=null;try{E=history,w=E.replaceState.bind(E)}catch{}const _=(...n)=>{try{console.warn(...n)}catch{}};let k=It(),S=null;try{S=sessionStorage}catch{}const R={storage:S,fetch:typeof fetch=="function"?fetch.bind(globalThis):null,entry:location.origin+location.pathname+location.search,ver:k,priors:[],key:a?.k};let H=a?.k;const D=typeof requestAnimationFrame=="function"?requestAnimationFrame:n=>o(()=>n(f()),16);let y=e?.data??{},oe=Be(e?.from),J=e?.gen??0,W=e!==null,$=!1,K=!1,j=null,ce=!1;const ae=new AbortController;let ge=null,B=null,Q=null,M=!1,I=()=>{};const U=new Promise(n=>{I=n});let V=!1,ie=!1,we=!1,se,x=null,Re=null,ue=!1,c=!1,p=!1,g=!1;const L=n=>{for(const u of[it(n),qe(n)])try{S?.removeItem(u)}catch{}},P=(n,u)=>{try{u!==null&&r.post(n,u)}catch{}},X=()=>p||=ue&&(B===null||c),q=()=>{const n={__frame_hot:!0,ready:B!==null,accept:Q!==null,demand:!0};g=!p,g&&(n.booting=!0),V&&(n.readData=!0),we&&(n.threw=!0),x?.assess&&(n.preflight=!0),P(n,j)};let Z=!1,fe=!1,de=!1,Te=0,tt=!1;const We=()=>{Z||!ce||de||(Z=!0,P({__frame_reveal_hold:!0},"*"))},Ie=()=>new Promise(n=>{let u,d=0;const b=N=>{if(u===void 0)u=N;else if(N!==u||++d>=8){n();return}try{D(b)}catch{n()}};try{D(b)}catch{n()}}),Ke=()=>{de||(Te=f()),de=!0,P({__frame_reveal_ready:!0},"*")},Fe=n=>{fe||(fe=!0,n.then(u=>{if(u===!1)return;let d=null;try{d=x?.settle?.()??null}catch{}return(d===null?Ie():new Promise(b=>{o(b,50),Promise.resolve(d).then(b,b)}).then(Ie)).then(Ke)}))},le=()=>{if(tt||!de)return;tt=!0;const n=()=>{try{x?.afterReveal?.()}catch{}};n(),Ie().then(()=>{n(),Ke()})},Le=(n=!1)=>{if(M||B===null||!W||!K)return;M=!0;const u=B,d=y;l(()=>{let b;try{b=u(d)}catch(C){throw I(!1),C}let N=!1;try{N=typeof b?.then=="function"}catch{}if(!N){I(!0);return}Promise.resolve(b).then(()=>I(!0),C=>{I(!1),l(()=>{throw C})})}),Fe(n?U:r.dcl.then(()=>U))},Ae=n=>typeof n=="string"&&Tt.test(n)?n:void 0,ze=n=>{const u={__frame_hot_restart:!0},d=Ae(n?.note);d!==void 0&&(u.note=d),n?.required==="hard-reload"&&(u.required="hard-reload"),P(u,j)},He=Object.freeze({get data(){return K||(ie=!0),!W&&!V&&(V=!0,K&&q()),y},get from(){return oe},get gen(){return J},signal:ae.signal,snapshot(n){typeof n=="function"&&(ge=n)},ready(n){typeof n!="function"||B!==null||(B=n,We(),q(),$&&P({__frame_hot_ready:!0,gen:J},j),Le())},accept(n){typeof n=="function"&&(Q=n,q())},restart(n){const u={note:n?.note,required:n?.required};if(K){ze(u);return}const d=se;se={note:Ae(d?.note)??u.note,required:d?.required==="hard-reload"||u.required==="hard-reload"?"hard-reload":void 0}}}),Ge=()=>{if(Re===null||x===null||re>=0&&!i)return;const[n,u]=Re;Re=null;try{x.afterStart(n,u,de?f()-Te:void 0)}catch{}},$e=(n,u,d)=>{n.then(b=>{b!==!1&&(Re=[u,d],Ge())})},rt=n=>{e!==null&&ie&&(V=!0),y={},oe=null,J=0;try{S?.removeItem(qe(a?.k))}catch{}e!==null&&!n&&Fe(r.dcl.then(()=>B!==null?U:void 0))},bt=()=>{Fe(r.dcl.then(()=>B!==null?U:void 0)),$e(r.dcl,jt(e),!1)};try{addEventListener("error",()=>{we||B!==null||(we=!0,q())})}catch{}const pe=()=>{o(()=>{!p&&X()&&g&&q()},0)};try{ue=document.readyState==="complete",ue||addEventListener("load",()=>{ue=!0,pe()},{once:!0})}catch{ue=!0}X(),U.then(()=>{c=!0,pe()});let re=-1,je,Ve,Ee=!0,i=!1,h,v=null;const T=n=>{const u=v===null;v=Ee&&n[0]!=="withheld"?n:["withheld",n[1],Je];let d=n[0];if(Ee&&d!=="withheld"){const N={ver:k,handoff:d};je!==void 0&&(N.seq=je),Ve!==void 0&&(N.note=Ve);try{if(S===null)throw new Error("no storage");S.setItem(it(H),'{"kv":1,"gen":'+re+',"from":'+JSON.stringify(N)+(h!==void 0?',"k":'+JSON.stringify(h):"")+',"data":'+(d==="ok"?n[2]:Je)+"}")}catch{d="unavailable"}}else{d="withheld",L(H);try{x?.release?.()}catch{}}const b={__frame_hot_snapshotted:!0,gen:re,handoff:d,bytes:n[1]};n[3]!==void 0&&(b.errName=n[3]),P(b,j),u&&(d==="snapshot_error"||d==="unclonable"||d==="oversize")&&_("claude.hot: snapshot",d,n[3])},Y=n=>{try{return Er(n?.name)}catch{return"other"}},z=(n,u,d=0)=>T(u===void 0?[n,d,Je]:[n,d,Je,Y(u)]),he=n=>{if(n.gen<=re)return;const u=re>=0;if(re=n.gen,je=n.seq,Ve=Ae(n.note),typeof n.key=="string"&&at.test(n.key)&&n.key!==H&&(L(H),H=n.key),Ee&&=n.handoff!==!1,u){v!==null?T(v):i&&P({__frame_hot_held:!0,gen:re},j);return}ae.abort();const d=Object.freeze({handoff:Ee,timeoutMs:n.timeoutMs,deadline:n.deadline??br}),b=ge,N=()=>{if(Ee)try{h=x?.capture()}catch{}if(b===null){z("empty");return}let O=!1;const ee=o(()=>{O||(O=!0,z("snapshot_timeout"))},Math.max(0,d.timeoutMs));Promise.resolve().then(()=>b(d)).then(De=>{if(O)return;O=!0,s(ee);let me;try{me=JSON.stringify(De)}catch(St){z("unclonable",St);return}if(typeof me!="string"){z("unclonable");return}let ve=me.length;try{ve=m.encode(me).length}catch{}if(ve>262144){z("oversize",void 0,ve);return}T(["ok",ve,me])},De=>{O||(O=!0,s(ee),z("snapshot_error",De))})};let C=null;try{C=x?.holdForIme()??null}catch{}if(C===null)N();else{i=!0,P({__frame_hot_held:!0,gen:re},j);const O=()=>{i=!1,N()};C.then(O,O)}},jn=n=>{if(!$||W||B===null||n.gen!==J)return;let u=null;try{u=Ct(S,a&&{k:a.k,g:n.gen})}catch{}if(u!==null&&u.gen!==n.gen){u=null;try{S?.removeItem(qe(a?.k))}catch{}}y=u?.data??{},oe=Ht(Be(u?.from??n.from),Be(n.from)),u!==null&&(J=u.gen),W=!0,$=!1,$e(U,jt(u),!0),Le(!0)},sr=n=>{const u=k,d=R.entry;let b="",N,C=null;try{if(b=location.href,N=E.state,C=Ft(b,u,n),C!==null)if(w(N,"",C),location.pathname.startsWith("/_f/"+n+"/"))C=location.href;else return{failed:"navigate event canceled"}}catch(O){return{failed:Y(O)}}k=R.ver=n,R.priors.push(u)>8&&R.priors.splice(1,1);try{R.entry=Ft(d,u,n)??d}catch{}return[C,u,d,b,N]},Dn=({from:n,to:u})=>{let d,b;if(!lt(u.ver))d="adopt_failed",b="not a version path segment";else if(u.ver===k)d="adopted";else if(!k||n.ver!==k)d="stale";else{const C=sr(u.ver);"failed"in C?(d="adopt_failed",b=C.failed):d=C[0]===null?"adopt_skipped":"adopted"}b!==void 0&&_(`claude.hot: could not move this page's URL to its new version folder /_f/${u.ver}/ (${b})`);const N={__frame_hot_readdressed:!0,to:u.ver,at:k,outcome:d};P(N,j)};let nt=0;const qn=n=>{const u=Q;if(u===null||n.id<=nt)return;nt=n.id;const d=x?.assess;if(n.preflight===void 0||d===void 0){lr(n,u);return}let b=!1;const N=ee=>{b||(b=!0,s(O),n.id===nt&&lr(n,u,ee))},C=()=>N(d.timeout(n)),O=o(C,Nr+100);d.run(n,window).then(N,C)},lr=(n,u,d)=>{let b,N=!1,C=!1,O,ee,De=null;const me=F=>{if(C)return!1;if(O!==void 0&&O!==F)return _(`claude.hot: u.${F}() ignored - u.${O}() was called first`),!1;const _e=O===void 0;return O=F,_e},ve=F=>{O="restart",_(`claude.hot: ${F} - restarting`)},St=()=>{if(!me("adopt")||n.id!==nt)return;const F=n.to.ver;if(ot.required!=="none"){ve(`u.adopt() needs required 'none', it is '${ot.required}'`);return}if(!lt(F)){ve("u.adopt() cannot address this version");return}if(!k||F===k)return;const _e=sr(F);if("failed"in _e){ee="adopt_failed",ve(`adopt_failed ${_e.failed}; URL not changed`);return}const[ne,Rt,xn,ur,Wn]=_e;ne===null?(ee="adopt_skipped",_(`claude.hot: adopt_skipped - page already left /_f/${Rt}/; URL not changed, update still applied`)):ee="adopted",De=()=>{if(k===F){if(ne!==null)try{if(location.href!==ne)_("claude.hot: adopt_revert_skipped - update not applied; URL left where the page navigated");else{if(w(Wn,"",ur),location.href!==ur){_("claude.hot: adopt_revert_failed navigate event canceled - URL still at the new version");return}ee="adopt_reverted",_("claude.hot: adopt_reverted - adopt() was called but the handler threw; URL restored")}}catch(Kn){_(`claude.hot: adopt_revert_failed ${Y(Kn)} - URL still at the new version`);return}k=R.ver=Rt,R.entry=xn,R.priors[R.priors.length-1]===Rt&&R.priors.pop(),ne===null&&(ee=void 0)}}},ot=Object.freeze({from:{ver:n.from.ver,seq:n.from.seq},to:{ver:n.to.ver,seq:n.to.seq},changed:xr(n.changed),required:n.required,deadline:n.deadline,adopt:St,defer(){return me("defer")&&ot.deadline.now&&ve("u.defer() past the deadline"),Nt},restart(F){return me("restart"),O==="restart"&&!C&&(b??=Ae(F?.note),N||=F?.required==="hard-reload"),Nt},...d?.update}),Bn=(F,_e)=>{C=!0,F==="threw"?(De?.(),b??=Y(_e).toLowerCase()):O===void 0&&_(F==="timeout"?"claude.hot: accept handler did not answer in time - restarting":"claude.hot: accept handler settled without defer/restart/adopt - restarting");const ne={__frame_hot_verdict:!0,id:n.id};ne.verdict=F==="threw"||O===void 0||O==="restart"?"restart":O==="adopt"?"applied":"deferred",ne.verdict==="restart"&&(N&&(ne.required="hard-reload"),b!==void 0&&(ne.note=b)),ee!==void 0&&(ne.verdict==="applied"||ee!=="adopted")&&(ne.adopt=ee),P(Object.assign(ne,d?.verdict),j)};let cr=!1;const kt=(F,_e)=>cr?!1:(cr=!0,s(Un),Bn(F,_e),!0),Un=o(()=>kt("timeout"),n.verdictTimeoutMs);Promise.resolve().then(()=>u(ot)).then(()=>kt("settled"),F=>{!kt("threw",F)&&O==="adopt"&&ze({note:Y(F).toLowerCase()}),_("claude.hot: accept",Y(F))})};try{t.hot===void 0&&Object.defineProperty(t,"hot",{value:He,writable:!1,configurable:!1,enumerable:!1})}catch{}return{hot:He,boot:R,afterConnect(){ce=!0,(e!==null||B!==null)&&We()},onInit(n,u){j=u,K=!0;const d=Pt(n)?n:null;d?.phase==="final"&&e!==null&&e.gen===d.gen?(W=!0,oe=Ht(oe,Be(d.from)),bt()):($=d?.phase==="pending",rt($),W=!$,J=d?.gen??0,oe=Be(d?.from)),q(),g&&o(()=>{p||(p=!0,q())},Pr),$&&B!==null&&P({__frame_hot_ready:!0,gen:J},u),se!==void 0&&(ze(se),se=void 0),Le()},onNoInit(){K=!0,rt(!1),W=!0,Le()},onShell(n){return n?.__frame_revealed===!0?(le(),!1):Hr(n)?(he(n),!0):jr(n)?(jn(n),!0):Wr(n)?(qn(n),!0):Kr(n)?(Dn(n),!0):!1},attachExtras(n){x=n,Ge(),n.assess&&q()},inSlot:()=>qe(H)}}var Vr=256;function ct(t,e,r){for(const a of t)r(a)&&t.delete(a);t.size>=Vr&&!t.has(e)&&t.delete(t.values().next().value),t.add(e)}function Me(t,e,r,a){try{const o=t[e];if(typeof o!="function")return;t[e]=function(...s){const l=s[0];if(a){let m;try{m=a(this,s)}catch{}if(m!==void 0)return m}const f=o.apply(this,s);try{r?.(this)}catch{}return f===s[0]?l:f}}catch{}}var Yr=()=>{},ut;function Jr(){if(ut)return ut;const t={media:new Set,contexts:new Set,outlets:new WeakMap,wakeLocks:new Set,gate:null,refuse:null,onStart:null,onStop:null};ut=t;const e=l=>t.gate?.(l),r=l=>{t.onStop?.(l)},a=window.HTMLMediaElement?.prototype;a&&(Me(a,"play",l=>{ct(t.media,l,f=>f.paused),t.onStart?.(l)},e),Me(a,"pause",r));const o=window.AudioContext,s=window.AudioNode?.prototype;if(o&&s){const{connect:l}=s,{createGain:f}=o.prototype,m=(E,w)=>{const _=E.context,k=w[0];if(_ instanceof o&&k instanceof AudioDestinationNode&&k.context===_){let S=t.outlets.get(_);S||(S=f.call(_),l.call(S,k),t.outlets.set(_,S)),w[0]=S}};Me(s,"connect",E=>{const w=E.context;w instanceof o&&(ct(t.contexts,w,_=>_.state==="closed"),t.onStart?.(w))},m),Me(s,"disconnect",void 0,m),Me(o.prototype,"resume",void 0,e),Me(o.prototype,"suspend",r)}try{const l=window.WakeLock?.prototype,f=l?.request;l&&typeof f=="function"&&(l.request=function(...m){if(t.refuse)return t.refuse();const E=f.apply(this,m);return Promise.resolve(E).then(w=>{ct(t.wakeLocks,w,_=>_.released),t.onStart?.(w)},Yr),E})}catch{}return t}function Dt(t,e){for(let r=0;r<8;r++){if(e(t))return!0;if(!t.parent||t.parent===t)break;t=t.parent}return!1}function Xr(){const t=parent;let e=null;const r=()=>e??t,a=o=>e?o===e:o!==window&&Dt(t,s=>s===o);return{post(o,s){if(e){r().postMessage(o,s);return}Dt(t,l=>{l.postMessage(o,s)})},on(o){const s=l=>{const f=l.source;a(f)&&o(l.data,l.origin,l.isTrusted,()=>{e??=f})};return addEventListener("message",s),()=>removeEventListener("message",s)},line(o,s){const l=o.map(()=>new MessageChannel);return l.forEach(({port1:f,port2:m},E)=>{f.onmessage=w=>s(w.data);try{t.postMessage({__frame_read_line:!0},o[E],[m])}catch{}}),f=>l.forEach(m=>m.port1.postMessage(f))},port:o=>({post(s,l){if(l?.activation){r().postMessage(s,{targetOrigin:o,includeUserActivation:!0,...l.transfer&&{transfer:l.transfer}});return}if(l?.transfer){r().postMessage(s,o,l.transfer);return}r().postMessage(s,o)},on(s,l){const f=m=>{a(m.source)&&m.origin===o&&s(m.data,m)};return addEventListener("message",f,l),()=>removeEventListener("message",f,l)}})}}function Qr(){const t={post:()=>{},on:()=>()=>{}};return{...t,line:()=>t.post,port:()=>t}}function Zr(t){const e=[],r=t(o=>{const s=o.id-1;e[s]?.(o),e[s]=void 0}),a=o=>new Promise((s,l)=>r({...o,id:e.push(({blob:f,code:m="unavailable",bytes:E})=>f?s(f):l({code:m,bytes:E,message:"read failed"}))}));return{readAsset:async(o,s)=>a({asset:typeof o=="string"?o:"",max:Number(s?.maxBytes)}),readPhoto:o=>a({photo:o})}}var en=500,tn=2e4,rn="data-token-reads",nn="data-frame-refused-watch",on="data-frame-unsupported",an=/(?:^|\s)stylesheet(?:\s|$)/i;function sn(t,e){let r="";if(t instanceof HTMLScriptElement?r=t.src:t instanceof HTMLLinkElement&&an.test(t.rel)&&(r=t.href),!r)return null;try{const a=new URL(r);return a.origin===location.origin&&a.pathname.startsWith(e)?a.origin+a.pathname:null}catch{return null}}function ln(t,e,r){if(!t||e!=="query")return;const a="/_f/"+t+"/";document.documentElement.setAttribute(nn,"");const o=location.href,s=fetch,l=setTimeout,f={method:"HEAD",cache:"no-store",credentials:"same-origin"},m=R=>R.ok||R.status===304;let E=!1,w=!1;const _=()=>removeEventListener("error",S,!0),k=async R=>{const H=await s(R,f);if(m(H))w=!0;else if(H.status===403){const D=await s(o,f);if(m(D)){const y=(await s(R,f)).status;y===403?(w=!0,document.documentElement.setAttribute(on,""),r()):y<500&&(w=!0)}else D.status>=400&&D.status<500&&(w=!0)}},S=R=>{if(w||E)return;if(document.documentElement.hasAttribute(rn)){w=!0,_();return}const H=sn(R.target,a);H&&(E=!0,l(()=>{k(H).catch(()=>{}).finally(()=>{E=!1,w&&_()})},en))};addEventListener("error",S,!0),addEventListener("load",_,{once:!0}),l(_,tn)}var qt="__frame_scroll",Bt="__frame_scroll_framed",cn=150,un=310,fn=160,dn=3e4,Ut="p,h1,h2,h3,h4,h5,h6,li,pre,blockquote,tr,dt,dd,figcaption,summary",xt=()=>innerWidth<=un&&innerHeight<=fn,Wt=t=>{const e=document.createTreeWalker(t,NodeFilter.SHOW_TEXT);let r="";for(;r.length<600&&e.nextNode();)r+=e.currentNode.nodeValue.slice(0,600-r.length);const a=r.replace(/\s+/g," ").trim().slice(0,120);let o=2166136261;for(let s=0;s<a.length;s++)o=Math.imul(o^a.charCodeAt(s),16777619);return a.length>11?o>>>0||1:0},Kt=t=>{for(let e=t;e&&e!==document.scrollingElement;e=e.parentElement){const r=getComputedStyle(e).position;if(r==="fixed"||r==="sticky"||e!==t&&e.scrollTop)return!1}return!0},pn=()=>{const t=[],e=[];try{for(let r=0;r<16;r++){const a=document.elementFromPoint(innerWidth/(r%2?4:2),innerHeight*(r>>1)/8+1);let o=a?.closest(Ut)??a;for(;o&&!o.matches(Ut)&&![...o.childNodes].some(l=>l.nodeType===3&&l.nodeValue?.trim());)o=o.parentElement;const s=o&&!e.includes(o)?Wt(o):0;s&&!t.some(l=>l[0]===s&&l[2]===o.tagName)&&Kt(o)&&(e.push(o),t.push([s,Math.round(o.getBoundingClientRect().top),o.tagName]))}}catch{}return t.sort((r,a)=>+(r[1]<0)-+(a[1]<0)),t.length?t.slice(0,3):void 0},hn=t=>{try{for(const[e,r,a]of t.a??[]){const o=document.getElementsByTagName(a);let s;for(let f=0;f<o.length&&o.length<5e3;f++)Wt(o[f])===e&&(s=s===void 0||s?.contains(o[f])?o[f]:null);const l=s?.getBoundingClientRect();if(l?.height&&s.checkVisibility?.()!==!1&&Kt(s)&&isFinite(r))return Math.max(0,Math.round(scrollY+l.top-r))}}catch{}return t.y};function mn(){try{const t=location.ancestorOrigins;return t&&(origin==="null"||t[0]!==origin)?{frame:null}:{frame:frameElement??null,nested:t&&t[1]===origin}}catch{return{frame:null}}}function vn(t){const e=t===void 0?qt:qt+":"+t,{frame:r,nested:a}=mn(),o=r!==null,s=()=>{try{return r.inert===!0||(a??!!r?.ownerDocument.defaultView?.frameElement)}catch{return!0}};let l;const f=()=>{if(l===void 0)try{l=location.pathname.replace(/^\/_f\/[^/]{1,128}\//,"")}catch{l=null}return l};let m;try{m=/^\/_f\/[^/]+\/(.*?)(index\.html)?$/.exec(location.pathname)?.[1]||void 0}catch{}let E=0,w=!1,_=!1,k=!1,S={y:0},R=null;const H=M=>{try{if(!o){sessionStorage.setItem(e,JSON.stringify({...M,p:m}));return}const I=f();I!==null&&!s()&&sessionStorage.setItem(Bt,JSON.stringify({...M,p:I}))}catch{}},D=M=>{if(clearTimeout(E),R===null)return;const I=R;R=null,H({y:I,a:M&&I>0?pn():void 0})},y=()=>(clearTimeout(E),E=setTimeout(D,cn,!0),R=scrollY),oe=()=>{if(w){w=!1;return}_=!0,y()};try{addEventListener("scroll",oe),addEventListener("frame-edit",()=>H({y:y()})),addEventListener("pagehide",()=>D())}catch{}let J=!1;const W=()=>{if(o&&s())return null;const M=o?Bt:e;let I;try{I=sessionStorage.getItem(M)}catch{return null}if(I===null)return null;let U;try{U=JSON.parse(I)}catch{U=null}const{y:V,a:ie,p:we}=U??{};if(!(typeof V=="number"&&Number.isFinite(V)&&V>=0)){try{sessionStorage.removeItem(M)}catch{}return null}if(we!==(o?f():m))return J=!0,null;const se=x=>Array.isArray(x)&&typeof x[0]=="number"&&Number.isFinite(x[1])&&typeof x[2]=="string";return{y:V,a:Array.isArray(ie)&&ie.length<4&&ie.every(se)?ie:void 0}};let $=!1,K=-1;const j=M=>{try{const I=scrollY,U=hn(M);scrollTo({top:U,left:0,behavior:"instant"}),S=xt()?M:{y:U,a:M.a},k=!0,clearTimeout(E),R=null,H(S),K=scrollY,K!==I&&(w=!0);const V=U!==M.y&&document.readyState!=="complete";(K!==U||V)&&!$&&($=!0,addEventListener("load",()=>{try{scrollY===K&&j(W()??S)}catch{}},{once:!0}))}catch{}},ce=()=>{try{return!!location.hash}catch{return!0}};let ae=!1;const ge=()=>{try{if(ae||!xt())return;ae=!0;const M=Date.now(),I=()=>{try{removeEventListener("resize",I)}catch{}Date.now()-M>dn||_||ce()||j(W()??S)};addEventListener("resize",I)}catch{}};let B=!1,Q=!1;return{short:()=>$,saved:()=>!!W()?.y,restore(){if(B)return;if(B=!0,!o&&!innerHeight&&addEventListener("resize",()=>document.readyState==="complete"&&document.querySelector(":target")?.scrollIntoView({behavior:"instant"}),{once:!0}),W()===null&&(o||J)){H({y:0});return}if(ce()||Q&&_)return;const M=W();M!==null&&(j(M),ge())},promoted(){if(Q||(Q=!0,ce()))return;const M=W();M!==null?(j(M),ge()):k&&j(S)}}}var zt=37297,_n=2,yn=12e4,gn=["getProgramParameter","getProgramInfoLog","getAttribLocation","getUniformLocation","useProgram","validateProgram","detachShader"];function wn(){const t=performance.now.bind(performance),e=new WeakSet;let r=yn;for(const{prototype:a}of[WebGLRenderingContext,WebGL2RenderingContext]){const o=a,{linkProgram:s,getProgramParameter:l,getExtension:f}=o;a.linkProgram=function(m){const E=f.call(this,"KHR_parallel_shader_compile");s.call(this,m),E&&e.add(m)};for(const m of gn){const E=o[m];o[m]=function(...w){const _=w[0];if(w[1]!==zt&&e.delete(_)){const k=t()+r;let S=0;for(;t()<k;)if(t()>=S){if(l.call(this,_,zt)!==!1)break;S=t()+_n}r=k-t()}return E.apply(this,w)}}}}function En(t,e,r,a){let o=null;try{o=window.trustedTypes?.createPolicy("frame-runtime",{createScriptURL:m=>m})??null}catch{}const s=window.Worker,l=s?.prototype,f=Object.freeze({Worker:s,workerOn:l?.addEventListener,workerPost:l?.postMessage,workerTerminate:l?.terminate,fetch:window.fetch.bind(window),preventDefault:Event.prototype.preventDefault,now:Date.now,policy:o,origins:e});r(t).then(m=>m?.bootTopLevel?m.bootTopLevel(f,a):a.settle()).catch(()=>a.settle())}var $n="modulepreload",Vn=function(t){return"/"+t},Yn={},Jn=function(e){return e.pathname.endsWith(".css")},Xn=function(e,r,a){if(r in e)return e[r];const o=a();if(!o){e[r]=void 0;return}const s=o.then(()=>{e[r]=void 0},l=>{throw e[r]=void 0,l});return e[r]=s,s},bn=function(e,r,a){let o=Promise.resolve();function s(l){const f=new Event("vite:preloadError",{cancelable:!0});if(f.payload=l,window.dispatchEvent(f),!f.defaultPrevented)throw l}return o.then(l=>{for(const f of l||[])f.status==="rejected"&&s(f.reason);return e().catch(s)})},Sn=window===top,Gt=Object.getOwnPropertyDescriptor(window,"claude"),Xe=zr(Sn,window.__FRAME_PREAMBLE?.topLevel,Gt?.writable===!1),ft=typeof Xe=="object"&&Xe[0],A=ft?Qr():Xr();(function(){const t=Object.defineProperty,e=globalThis,r=["RTCPeerConnection","webkitRTCPeerConnection","RTCDataChannel","RTCIceCandidate","RTCSessionDescription","RTCRtpSender","RTCRtpReceiver"];let a=0;for(let o=0;o<r.length;o++){const s=r[o];try{t(e,s,{value:void 0,writable:!1,configurable:!1})}catch{try{delete e[s]}catch{}try{t(e,s,{value:void 0,writable:!1,configurable:!0})}catch{}}typeof e[s]=="function"&&a++}if(a&&Xe==="framed")try{A.post({__frame_rtc_lockdown_failed:a},"*")}catch{}})();var $t=1e4,kn=30,Rn=35e3,Vt=2e3,dt=2e3,Tn=300,Qe=Object.freeze([...window.__FRAME_PREAMBLE?.origins??["https://claude.ai","https://preview.claude.ai"]]),Ln="https://*.";function Yt(t){for(const e of Qe)if(e.endsWith(":*"))try{const r=new URL(t);if(`${r.protocol}//${r.hostname}:*`===e)return!0}catch{}else if(e.startsWith(Ln)){if(An(e.slice(10),t))return!0}else if(t===e)return!0;return!1}function An(t,e){if(!/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(t))return!1;let r;try{r=new URL(e)}catch{return!1}if(r.protocol!=="https:"||r.port!==""||r.origin!==e)return!1;const a=r.hostname;if(!a.endsWith(`.${t}`))return!1;const o=a.slice(0,a.length-t.length-1);return/^[a-z0-9-]+$/.test(o)}var Ue=Object.freeze({...window.__FRAME_PREAMBLE?.capabilities}),Se=window.__FRAME_PREAMBLE?.transforms,pt=window.__FRAME_PREAMBLE?.comments,ht=window.__FRAME_PREAMBLE?.translate,Oe=fr(window.__FRAME_PREAMBLE?.cred),Jt=(()=>{try{const[t]=performance.getEntriesByType("navigation"),e=t?.serverTiming?.find(r=>r.name==="frame-cred-exp");return e!==void 0&&/^\d{1,15}$/.test(e.description)?dr(Number(e.description)):void 0}catch{return}})();function Pn(t){return bn(()=>import("/_runtime/"+t),void 0)}var mt=new Set;function Xt(t,e=t){return Pn(t).then(r=>{for(const a in r)return r;if(r)throw mt.add(e),new Error("empty");return r})}var Ze=new Set,Qt=setTimeout,Mn=fetch,On=AbortController,Nn=800+800*Math.random(),Cn=3e3,et=null,Zt=new Map;function er(t,e){let r=Zt.get(t);return r||Zt.set(t,r=In(t,e)),r}function In(t,e){if(et?.has(t))return Promise.resolve("csp");if(navigator.onLine===!1)return Promise.resolve("offline");const r=new On;let a=!1;return Qt(()=>{a=!0,r.abort()},Cn),Mn("/_runtime/"+t,{cache:"reload",signal:r.signal}).then(o=>(r.abort(),o.ok?/javascript/i.test(o.headers.get("content-type")??"")?e instanceof Error&&/:\d+:\d+\)?$/m.test(e.stack??"")?"eval":"served":"mime":"http"),()=>a?"timeout":et?.has(t)?"csp":"net")}function Ne(t){if(!et){const e=et=new Set;try{document.addEventListener("securitypolicyviolation",r=>{const a=/\/_runtime\/([^/?#]+)/.exec(r.blockedURI);a&&r.disposition!=="report"&&e.add(a[1])})}catch{}}return Xt(t).catch(()=>new Promise(e=>Qt(e,mt.has(t)?0:Nn)).then(()=>Xt(t+"?r=1",t)).then(e=>{if(e!==void 0){Ze.add(t);try{er(t)}catch{}}return e}))}function tr(t,e,r){return{contract:t.contract,changes:new Set(t.changes??[]),flags:new Set(t.flags??[]),capabilities:t.capabilities??{},capBudgets:t.capBudgets??{},brokerGen:t.brokerGen,transforms:new Map,shellOrigin:e,shell:r,mount:Et,pipe:()=>({wrap:(a,o)=>(...s)=>{try{return o(...s)}catch(l){return Promise.reject(l)}}})}}var Ce=null,te=null,ke=[];function rr(t,e,r){try{Object.defineProperty(t,e,{value:r,writable:!1,configurable:!1,enumerable:!0})}catch{try{Object.defineProperty(t,e,{value:r,writable:!1,configurable:!0,enumerable:!0})}catch{}}}var vt=!1;function nr(t){if(t.hostBackground===!0)return 0;const e=t.hostBackgroundPaceMs;return typeof e=="number"&&e>0&&e<1/0?e:void 0}function or(t){const e=document.documentElement;t==="light"||t==="dark"?(e.dataset.theme=t,e.style.colorScheme=t,vt=!0):vt&&(delete e.dataset.theme,e.style.colorScheme="",vt=!1)}var ye=new Map,Fn=(t,e)=>Array.isArray(t)&&t.includes(e),_t=null;function yt(){let t;const e={u:new Promise(r=>{t=r}),r:r=>{e.done=!0,t(r)},done:!1,nulled:!1};return e}function xe(t,e){t.nulled=!0,t.ver=e,t.r(null)}function gt(t,e){for(const[r,a]of ye)a.done||(e&&a.asked?e(r,a):xe(a,t))}function ar(){for(const t of ye.values())if(t.asked&&!t.done)return!0;return!1}var Hn=Object.freeze(Object.assign(Object.create(null),{call:Function.prototype.call,apply:Function.prototype.apply,bind:Function.prototype.bind})),wt=!1,Et=(t,e)=>{let r=ye.get(t);if(r?.nulled&&wt)r=yt(),ye.set(t,r);else if(!r||r.done){r?.nulled&&te&&A.post({__frame_cap_telemetry:{kind:"cap-load-error",cap:t,phase:"install"}},te);return}const a=typeof e=="function"?Object.setPrototypeOf(e,Hn):Object.assign(Object.create(null),e);typeof a.then=="function"&&delete a.then,r.want=void 0,r.r(Object.freeze(a))};function ir(){const t=Gt?.value??{};rr(window,"claude",t);for(const e of Object.keys(Ue)){if(t[e]!==void 0){rr(t,e,t[e]);continue}ye.set(e,yt())}if(t.use===void 0){const e=r=>{if(typeof r!="string"||!Object.hasOwn(Ue,r))return Promise.resolve(null);let a=ye.get(r);return a?(_t&&(a.nulled||a.want!==void 0)&&(a=_t(r,a)),a.asked=!0,a.u):Promise.resolve(t[r]??null)};try{Object.defineProperty(t,"use",{value:e,writable:!0,configurable:!0,enumerable:!1})}catch{}}return t}if(Xe==="framed"){let t;const e=Se&&Pe.test(Se)?Ne(Se).catch(c=>{t={f:Se,e:c}}):Promise.resolve(void 0),r=c=>{if(c.type==="auxclick"&&c.button!==1)return;const p=c.target,g=p&&p.closest?p.closest("a[href],area[href]"):null;if(!g)return;const L=g.getAttribute("href");if(!L)return;let P;try{P=new URL(L,document.baseURI)}catch{return}if((P.protocol==="http:"||P.protocol==="https:")&&P.origin!==location.origin){c.preventDefault();const X=(g.getAttribute("target")??"").toLowerCase(),q=c.type==="auxclick"||c.metaKey||c.ctrlKey||c.shiftKey||c.altKey||!["","_self","_top","_parent"].includes(X);A.post({__frame_nav:!0,url:P.href,newTab:q},"*")}};addEventListener("click",r,!0),addEventListener("auxclick",r,!0);const a={},o=c=>{c.isTrusted&&(a.pointer=!0)},s=c=>{c.isTrusted&&(a.click=!0)};addEventListener("pointermove",o,{capture:!0,passive:!0}),addEventListener("click",s,{capture:!0,passive:!0});const l={cb:null};addEventListener("keydown",c=>l.cb?.(c),!0);const f={cb:null};addEventListener("keydown",c=>f.cb?.(c));const m=Jr();e.then(c=>c?.installEscapeForward?.(l,p=>{te&&A.post(p,te)})),e.then(c=>{try{c?.installFocusKeep?.()}catch{}}),e.then(c=>{try{c?.installLightDark?.()}catch{}}),e.then(c=>{if(!c?.wireNav)return;const p=A.port("*");c.wireNav(p,()=>y&&Object.hasOwn(y,"nativeNewTab")?y.nativeNewTab:void 0),removeEventListener("click",r,!0),removeEventListener("auxclick",r,!0),removeEventListener("pointermove",o,!0),removeEventListener("click",s,!0),c.wireEngagement?.(a,p,m)});let E=null;try{E=vn(Lr(window.name))}catch{}try{const{wide:c,held:p=Tn}=JSON.parse(window.name);if(c&&window.credentialless&&wn(),c||Oe!=="ticket"&&!innerWidth){const g=performance.now()+p,L=c?"__frameWait":"__frameSize";(window[L]=()=>{(c?Math.abs(innerWidth-c)>1:!innerWidth)&&performance.now()<g&&document.write(`<script src=${URL.createObjectURL(new Blob(["document.currentScript.remove();",L,"()"]))}><\/script>`)})()}}catch{}const w=document.readyState==="loading"?new Promise(c=>document.addEventListener("DOMContentLoaded",()=>c(),{once:!0})):Promise.resolve();let _="dcl",k=!1;w.then(()=>{k=!0});let S=null,R=null;try{R=Ar(window.name),S=Ct(null,R)}catch{}const H=ir();let D=null;try{D=$r(H,S,{post:(c,p)=>A.post(c,p),dcl:w},R)}catch{}e.then(c=>{try{D&&c?.installHotExtras?.(D)}catch{}});let y=null,oe=null,J=0;const W=A.on((c,p,g,L)=>{Yt(p)&&mr(c)&&(L(),y=c.__frame_init,te=p,W(),j(J),oe?.())});let $;if(Oe==="ticket")try{const c=Zr(p=>A.line(Qe.filter(g=>!g.includes("*")),p));$=c.readPhoto,Reflect.defineProperty(H,"readAsset",{value:c.readAsset})}catch{}if(Oe){const c=Jt===void 0?{__frame_cred:Oe}:{__frame_cred:Oe,exp:Jt};for(const p of Qe)try{p.includes("*")||A.post(c,p)}catch{}}A.post({__frame_connect:!0},"*");try{D?.afterConnect()}catch{}const K=setTimeout,j=clearTimeout,ce=()=>new Promise(c=>K(c,0));let ae=()=>NaN,ge=()=>[];try{ae=performance.now.bind(performance),ge=performance.getEntriesByType.bind(performance)}catch{}let B=0,Q=null;const M=()=>{try{A.post({__frame_alive:!0},"*"),Q&&!y&&!k&&!ar()&&ae()<Rn&&(Q(),A.post({__frame_init_wait:!0},"*"))}catch{}B=K(M,Vt)},I=()=>j(B);addEventListener("load",I,{once:!0});const U=window.name.includes('"usable":['),V=new Promise(c=>{oe=c;const p=g=>{J=K(()=>{if(g>1){p(g-1);return}Q=null,W(),c()},U?Vt:$t)};Q=()=>{j(J),p(U?kn:1)},Q()});M();const ie=new WeakSet;addEventListener("error",c=>{c.target&&ie.add(c.target)},!0);const we=c=>{ke&&ke.length<20&&(ke[ke.length]=c)};addEventListener("error",we),addEventListener("unhandledrejection",we);try{ln(It(),Oe,()=>{e.then(c=>{try{c?.drawRefusedNotice?.()}catch{}})})}catch{}const se=()=>{let c=[];try{c=[...document.querySelectorAll("link[rel~=stylesheet]:not([rel~=alternate])")].filter(g=>!g.sheet&&!g.disabled&&!ie.has(g)&&g.getAttribute("href")&&URL.canParse(g.href)&&(!g.media||matchMedia(g.media).matches))}catch{}let p=c.length;return p===0?Promise.resolve():new Promise(g=>{try{const L=dt-ae();L>0&&(_="sheets");const P=K(g,L>0?L<dt?L:dt:0),X=()=>{--p===0&&(j(P),g())};for(const q of c)q.addEventListener("load",X,{once:!0}),q.addEventListener("error",X,{once:!0})}catch{g()}})};w.then(()=>{try{E?.restore()}catch{}});const x=Promise.all([V,e]).then(c=>new Promise(p=>{y?.showWhileLoading&&!E?.saved()&&c[1]?.watchFirstView?.(p)})),Re=Promise.all([V,Promise.race([w,x]),e]).then(c=>{if(!y||!te)return;const p=nr(y),g=y.hostOverlays===!0;if(!g&&!p)return;const L=c[2],P=Z=>{try{return Z?.()===!0}catch{return!1}},X={cover:P(L?.declaresCover),...y.hostSides===!0&&{sides:P(L?.declaresSides)},...L?.answerLayoutCheck&&{checks:!0},...P(L?.declaresNoJump)&&{noJump:!0}};if(g&&A.post({__frame_layout:X},te),p===void 0)return;const q=te;return ce().then(se).then(()=>{try{L?.watchBackground?.(Z=>A.post({__frame_layout:{...X,background:Z}},q),p)}catch{}})}),ue={cb:null};A.on((c,p)=>{if(Yt(p)&&vr(c)){try{E?.promoted()}catch{}ue.seen=!0,ue.cb?.()}}),V.then(async()=>{if(!y||!te){ke=void 0,gt();try{D?.onNoInit()}catch{}return}or(y.theme),y.hostVisible===!1&&e.then(i=>i?.applyHostVisible?.(!1,m));const c=i=>{i!==void 0&&e.then(h=>h?.applyHostQuiet?.(i,m))};if(c(y.hostQuiet),y.hostKeys!==void 0){const i=te,h=y.hostKeys;e.then(v=>v?.installHostKeyForward?.(f,h,T=>A.post(T,i),A.port(i)))}try{D?.onInit(y.hot,te)}catch{}const p=te,g=A.port(p),L=(i,h)=>A.post({__frame_cap_telemetry:{kind:"cap-load-error",cap:i,phase:h}},p),P=(i,h)=>mt.has(i)?"empty":h,X=(i,h,v)=>{new Promise(T=>T(er(h,v))).then(T=>L(i,P(h,T)),()=>L(i,P(h)))},q=(i,h)=>A.post({__frame_cap_recovered:{cap:i,phase:P(h)}},p);let Z=y.brokerGen;const fe=()=>D?.boot.ver??"",de=fe(),Te=(i,h)=>{const v=fe();j(h.t),h.sent=!0,h.want=v,h.t=K(()=>{h.done||(h.sent=!1,xe(h,v))},$t),A.post({__frame_cap_want:!0,cap:i,ver:v},p)},tt=(i,h)=>{const v=ye.get(i.cap),T=Ue[i.cap];if(!h||!v||v.done||v.want!==i.ver||!Pe.test(T))return;if(j(v.t),v.want=void 0,Z=i.brokerGen??Z,i.ver!==fe()){Te(i.cap,v);return}if(!i.grant||i.cap==="network"){xe(v,i.ver);return}const Y=Ce,z=Ce={...Y,capabilities:{...Y.capabilities,[i.cap]:i.grant},capBudgets:{...Y.capBudgets,[i.cap]:{...Y.capBudgets[i.cap],...i.budgets}}};Ne(T).then(he=>{Ze.has(T)&&q(i.cap,T),z.brokerGen=Z,wt=!0;try{he?.install?.(z)}catch{L(i.cap,"install")}finally{wt=!1}},he=>X(i.cap,T,he)).then(()=>{v.done||xe(v,i.ver)})};let We=!1,Ie=!1;A.on((i,h,v)=>{if(h!==p)return;try{if(D?.onShell(i))return}catch{}if(yr(i)&&or(i.__frame_theme.theme),qr(i)&&tt(i,v),v&&Br(i)&&(Z=i.brokerGen??Z),_r(i)){const z=i.__frame_host_visible.visible;e.then(he=>he?.applyHostVisible?.(z,m))}v&&c(i?.__frame_host_quiet),i?.__frame_native_new_tab_off&&delete y?.nativeNewTab,i?.__frame_layout_check&&e.then(z=>z?.answerLayoutCheck?.(i,he=>A.post({__frame_layout_verdict:he},p)));const T=i?.__fc_mode;T&&typeof T=="object"&&!We&&pt&&Pe.test(pt)&&(We=!0,Ne(pt).then(z=>z.install?.(p,T.on===!0,g)).catch(()=>{}));const Y=i?.__ft_cmd;Y&&typeof Y=="object"&&!Ie&&ht&&Pe.test(ht)&&(Ie=!0,Ne(ht).then(z=>z.install?.(p,Y,g)).catch(()=>{}))});const Ke=Object.keys(y.capabilities??{}),Fe=Ke.filter(i=>Object.hasOwn(Ue,i)).map(i=>[i,Ue[i]]).filter(i=>typeof i[1]=="string"&&Pe.test(i[1])),le=p;let Le=!1,Ae=()=>{};const ze=new Promise(i=>{Ae=()=>{Le=!0,i()}}),He=()=>(Le||(_="caps"),ze),Ge=S!==null||Pt(y.hot)||y.hostVisible===!1||y.hostOverlays===!0;k&&(_="init");const $e=nr(y)!==void 0;x.then(()=>Re).then(()=>k||A.post({__frame_first_view:!0},le));const rt=w.then(()=>($e&&He(),$e?Re:void 0)).then(()=>Ge?He():ce()).then(se).then(()=>{let i=!0;try{i=Ge||ar()}catch{}return i?He():void 0}).then(()=>{I();const i=pr(ge,ae);let h=!1;try{h=!E?.short()&&!location.hash&&!document.querySelector("iframe,video,object,embed")&&![...document.querySelectorAll("script")].some(v=>v.src&&v.async)&&[...document.querySelectorAll("img")].every(v=>v.complete)}catch{}A.post(i?{__frame_ready:!0,nav:i,gate:_,steady:h}:{__frame_ready:!0,gate:_,steady:h},le),e.then(v=>{v?.installSizeReporter?.(le,ue,g),v?.installPaintReporter?.(g),v?.installDrawnReporter?.(g,y?.drawnAtRest===!0)}),e.then(v=>{try{v?.installTabStop?.(T=>A.post(T,le))}catch{}})}),bt=await Promise.allSettled(Fe.map(([,i])=>Ne(i))),pe=await e;if(pe?.buildBoot||(t?X("_transforms",t.f,t.e):L("_transforms")),pe?.buildBoot)try{Ce=pe.buildBoot(y,pe.TRANSFORMS??{},{shellOrigin:le,mount:Et,shell:g,kept:ke},i=>A.post({__frame_cap_telemetry:i},le))}catch{L("_transforms","install"),Ce=tr(y,le,g)}else Ce=tr(y,le,g);ke=void 0,pe?.buildBoot&&Se&&Ze.has(Se)&&q("_transforms",Se);const re=Ce;re.brokerGen=Z;try{$&&(re.readPhoto=$)}catch{}try{pe?.installAnchorMirror?.(g)}catch{}bt.forEach((i,h)=>{const[v,T]=Fe[h];if(i.status!=="fulfilled"){X(v,T,i.reason);return}Ze.has(T)&&q(v,T);try{i.value?.install?.(re)}catch{L(v,"install")}});const je=y.capWants===!0,Ve=y.usable,Ee=i=>!!fe()&&Fn(Ve,i)&&!Ke.includes(i);je&&(_t=(i,h)=>{const v=fe();if(!v)return h;if(!h.nulled)return h.want!==v&&Te(i,h),h;if(v===h.ver&&(h.sent||!Ee(i)))return h;const T=yt();return ye.set(i,T),Te(i,T),T}),gt(de,je?(i,h)=>fe()!==de||Ee(i)?Te(i,h):xe(h,de):void 0),Ae(),await rt})}else ft&&(ir(),En(ft,Qe,Ne,{settle:gt,mount:Et}))})();</script><!-- /frame-runtime -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>own: Launch Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@400;600;700&family=Noto+Sans+Devanagari:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, premium, clear; a founder talking to their team.
+   IDEA: the brand's own matte packaging; each slide behaves like a printed box insert.
+   PICTURE: drawn products (bar, amber serum, jar) with a vitamin-C orange disc as the sun of the ritual.
+   COLOUR and TYPE: cool stone ground, matte black ink, one serum-orange accent; Instrument Serif titles, Manrope body, Noto Devanagari captions.
+   LAYOUT: full-screen swipeable deck, text left and picture right, stacking on phones; narration bar at the foot. */
+:root{color-scheme:light dark;--bg:light-dark(#e8e7e3,#131313);--panel:light-dark(#f6f5f2,#1d1d1c);--ink:light-dark(#141414,#ecebe7);--mute:light-dark(#5b5955,#a8a59f);--line:light-dark(#cdcbc5,#363531);--acc:#ec5f16;--acc-ink:light-dark(#b9450a,#ff8a4a);--soft:light-dark(#d9d7d1,#2a2927)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Manrope,system-ui,sans-serif;display:flex;flex-direction:column;height:100dvh;overflow:hidden}
+button,select{font:inherit;color:inherit}
+button:focus-visible,select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+header{display:flex;align-items:center;gap:14px;padding:12px max(4vw,16px);border-bottom:1px solid var(--line)}
+.mark{font:30px/1 'Instrument Serif',serif;letter-spacing:.5px}
+.mark small{font:13px Manrope,sans-serif;color:var(--mute);margin-left:10px}
+header .sp{flex:1}
+#count{font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.deck{flex:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.deck::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;overflow-y:auto;padding:clamp(18px,3.5vw,48px) max(5vw,18px)}
+.in{max-width:1240px;min-height:100%;margin:auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:center}
+.in.wide{grid-template-columns:minmax(0,1fr)}
+h1,h2{font-family:'Instrument Serif',serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0 0 16px}
+h1{font-size:clamp(40px,6vw,72px)}
+h2{font-size:clamp(32px,4.2vw,50px)}
+p{margin:0 0 12px;max-width:62ch}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--soft);white-space:nowrap}
+.tag.ok{background:light-dark(#dfe9dc,#23301f);color:light-dark(#2f5a25,#a9d39a)}
+.tag.wip{background:light-dark(#fbe0cf,#3a2416);color:var(--acc-ink)}
+.tag.next{background:transparent;border:1px solid var(--line);color:var(--mute)}
+.pic svg{width:100%;height:auto;display:block;max-height:62vh}
+.cta{margin-top:18px;display:inline-flex;align-items:center;gap:10px;background:var(--acc);color:#fff;border:0;border-radius:99px;padding:14px 26px;font-weight:700;font-size:17px;cursor:pointer;min-height:48px}
+.note{font-size:13px;color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.card h3{margin:6px 0 6px;font-size:18px}
+.card p{font-size:15px;color:var(--mute);margin:0 0 10px}
+.card svg{height:92px;width:auto;display:block}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.steps{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}
+.steps li{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:600}
+.steps li span{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg);font-size:14px;flex:none}
+.big{font:clamp(72px,11vw,150px)/.9 'Instrument Serif',serif;color:var(--acc-ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+.chips span{border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:15px;background:var(--panel)}
+ul.plain{margin:0 0 12px;padding-left:20px}ul.plain li{margin:4px 0}
+.no{text-decoration:line-through;text-decoration-color:var(--acc);color:var(--mute)}
+.person{display:flex;gap:12px;align-items:flex-start;margin-top:14px}
+.av{width:46px;height:46px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:700;background:var(--ink);color:var(--bg)}
+.person b{display:block}.person span{font-size:15px;color:var(--mute)}
+.rows{display:grid;gap:10px;margin-top:8px}
+.r{display:grid;grid-template-columns:minmax(110px,11em) minmax(0,1fr) 6.5em;gap:12px;align-items:center;font-size:15px}
+.r .bar{height:16px;border-radius:4px;background:var(--soft);position:relative;overflow:hidden}
+.r .bar i{position:absolute;inset:0 auto 0 0;background:var(--ink);border-radius:4px}
+.r .bar u{position:absolute;top:0;bottom:0;background:var(--acc);opacity:.55;text-decoration:none}
+.r .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:600}
+.r.tot{border-top:1px solid var(--line);padding-top:10px;font-weight:700}
+.legend{display:flex;gap:16px;font-size:13px;color:var(--mute);margin-top:10px;flex-wrap:wrap}
+.legend b{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:6px}
+.price{display:grid;gap:12px}
+.price .card{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.price strong{font:clamp(26px,3vw,36px)/1 'Instrument Serif',serif;white-space:nowrap}
+.tl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative;margin-top:24px}
+.tl:before{content:"";position:absolute;left:0;right:0;top:11px;height:2px;background:var(--line)}
+.tl div{position:relative;padding-top:34px}
+.tl div:before{content:"";position:absolute;top:2px;left:0;width:20px;height:20px;border-radius:50%;background:var(--panel);border:2px solid var(--ink)}
+.tl div:first-child:before{background:var(--acc);border-color:var(--acc)}
+.tl b{display:block;font-size:18px}.tl p{font-size:15px;color:var(--mute)}
+.weeks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.wk{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.wk h3{font-size:17px;margin:0 0 2px}.wk small{color:var(--mute);font-size:13px}
+.wk ul{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px;font-size:14px;line-height:1.4}
+.wk li em{display:block;font-style:normal;color:var(--acc-ink);font-size:13px;font-weight:600}
+.wk.go{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dl{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.dl li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:10px;align-items:start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.dl li:before{content:"";width:20px;height:20px;border:2px solid var(--ink);border-radius:5px;margin-top:2px}
+.dl b{font-weight:700}.dl span{color:var(--mute);font-size:15px}
+.dead{display:inline-flex;align-items:baseline;gap:10px;background:var(--acc);color:#fff;border-radius:14px;padding:12px 20px;margin-bottom:14px}
+.dead strong{font:44px/1 'Instrument Serif',serif}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:8px 0 18px}
+.kpis div{border-top:2px solid var(--ink);padding-top:10px}
+.kpis strong{display:block;font:clamp(38px,5vw,60px)/1 'Instrument Serif',serif}
+.kpis span{font-size:15px;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:10px max(4vw,16px) 12px;background:var(--panel)}
+.cap{font:500 clamp(15px,1.5vw,18px)/1.5 'Noto Sans Devanagari',Manrope,sans-serif;min-height:3em;max-width:1240px;margin:0 auto 8px;color:var(--ink)}
+.cap:empty:before{content:"Play dabayein: slides apne aap chalengi aur awaaz samjhayegi.";color:var(--mute);font-family:Manrope,sans-serif}
+.ctl{display:flex;align-items:center;gap:10px;max-width:1240px;margin:0 auto;flex-wrap:wrap}
+.ib{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);display:grid;place-items:center;cursor:pointer}
+.ib svg{width:20px;height:20px}
+.play{height:48px;border-radius:99px;border:0;background:var(--acc);color:#fff;padding:0 22px 0 16px;display:inline-flex;align-items:center;gap:8px;font-weight:700;cursor:pointer}
+.play svg{width:20px;height:20px}
+.prog{flex:1;display:flex;gap:4px;min-width:140px}
+.prog button{flex:1;height:22px;border:0;background:none;padding:9px 0;cursor:pointer}
+.prog button:after{content:"";display:block;height:4px;border-radius:2px;background:var(--line)}
+.prog button.done:after{background:var(--mute)}
+.prog button.on:after{background:var(--acc)}
+.opt{display:flex;gap:8px;align-items:center}
+.opt button,.opt select{height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);padding:0 10px;font-size:14px;cursor:pointer;max-width:180px}
+#note{font-size:13px;color:var(--acc-ink);max-width:1240px;margin:6px auto 0}
+#note:empty{display:none}
+@media(max-width:900px){.weeks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.in{grid-template-columns:minmax(0,1fr);align-content:start;gap:16px}.pic svg{max-height:34vh}.tl{grid-template-columns:minmax(0,1fr);gap:0}.tl:before{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto}.tl div{padding:0 0 14px 34px}.kpis{grid-template-columns:minmax(0,1fr)}.r{grid-template-columns:minmax(0,1fr) 6em}.r .bar{grid-column:1/-1;order:3}}
+@media(max-width:520px){header{padding:8px 14px}.mark small{display:none}.weeks{grid-template-columns:minmax(0,1fr)}.cap{min-height:4.5em;font-size:15px}.prog{order:5;flex-basis:100%}.opt select{max-width:120px}}
+.studio{--ink:#ecebe7;--mute:#a8a59f;--panel:#1c1c1b;--line:#353431;--soft:#2a2927;--acc-ink:#ff8a4a;color:var(--ink);background:radial-gradient(ellipse 70% 80% at 72% 45%,#2e2c29,#121212 70%)}
+.kitin{grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr)}
+.items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.it{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:4px}
+.it svg{height:96px;width:100%;margin-bottom:6px}
+.it b{font-size:16px}.it span{font-size:14px;color:var(--mute);line-height:1.4}
+.it.dim{opacity:.55;border-style:dashed}
+.paper{position:relative;display:flex;justify-content:center;align-items:center;gap:0;padding:20px 0;min-height:420px}
+.pc{width:min(270px,48%);border-radius:6px;padding:22px 20px 18px;box-shadow:0 30px 50px -20px #000,0 2px 0 #0002;position:relative;display:flex;flex-direction:column;gap:8px}
+.pc .pt{font:30px/1.05 'Instrument Serif',serif}
+.pc i{display:block;width:28px;height:2px;background:var(--acc)}
+.pc small{font-size:12px;line-height:1.4;opacity:.75}
+.pc .pb{font:20px 'Instrument Serif',serif;margin-top:auto;padding-top:8px}
+.rit{background:linear-gradient(135deg,#fbfaf7,#e8e4dc);color:#141414;transform:rotate(-5deg);z-index:1;min-height:360px}
+.pr{display:grid;gap:2px;font-size:13px;border-top:1px solid #d8d3ca;padding-top:8px}.pr b{font-size:14px}
+.ty{background:#0c0c0c;color:#f1efe9;border-top:4px solid var(--acc);transform:rotate(4deg) translate(0,40px);margin-left:14px;min-height:300px}
+.ty p{font-size:14px;color:#cfccc5;margin:0}
+.qr{width:64px;height:64px;background:repeating-conic-gradient(#f1efe9 0 25%,#0c0c0c 0 50%) 0 0/16px 16px;border:4px solid #f1efe9;border-radius:3px;margin-top:6px}
+.journey{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.journey>div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:4px}
+.journey svg{height:130px;width:100%;margin-bottom:6px}
+.journey b{font-size:16px}.journey span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.items{grid-template-columns:repeat(2,minmax(0,1fr))}.journey{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.kitin{grid-template-columns:minmax(0,1fr)}.paper{min-height:0;padding:10px 0 50px}.pc{padding:16px 14px}.pc .pt{font-size:24px}.rit{min-height:300px}}
+@media(prefers-reduced-motion:reduce){.deck{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<linearGradient id="amber" x1="0" x2="1"><stop offset="0" stop-color="#7a3006"/><stop offset=".18" stop-color="#c25a12"/><stop offset=".42" stop-color="#f59a4a"/><stop offset=".6" stop-color="#d96a1c"/><stop offset="1" stop-color="#6e2a05"/></linearGradient>
+<linearGradient id="liq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a1f02" stop-opacity=".25"/><stop offset="1" stop-color="#3d1501" stop-opacity=".55"/></linearGradient>
+<linearGradient id="porc" x1="0" x2="1"><stop offset="0" stop-color="#bfbbb3"/><stop offset=".3" stop-color="#f4f2ee"/><stop offset=".55" stop-color="#ffffff"/><stop offset="1" stop-color="#b3afa6"/></linearGradient>
+<linearGradient id="blk" x1="0" x2="1"><stop offset="0" stop-color="#050505"/><stop offset=".35" stop-color="#3b3b3b"/><stop offset=".55" stop-color="#1c1c1c"/><stop offset="1" stop-color="#050505"/></linearGradient>
+<linearGradient id="soap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffdf9"/><stop offset=".6" stop-color="#efe9df"/><stop offset="1" stop-color="#d6cfc2"/></linearGradient>
+<linearGradient id="band" x1="0" x2="1"><stop offset="0" stop-color="#000"/><stop offset=".5" stop-color="#2a2a2a"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbfaf7"/><stop offset="1" stop-color="#e7e3db"/></linearGradient>
+<linearGradient id="lidin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#121212"/></linearGradient>
+<linearGradient id="tray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d8d3ca"/><stop offset="1" stop-color="#f1ede6"/></linearGradient>
+<linearGradient id="tissue" x1="0" x2="1"><stop offset="0" stop-color="#e2540f"/><stop offset=".5" stop-color="#ff8a45"/><stop offset="1" stop-color="#d14a0b"/></linearGradient>
+<radialGradient id="sun" cx=".4" cy=".35"><stop offset="0" stop-color="#ff9b52"/><stop offset="1" stop-color="#e2540f"/></radialGradient>
+<clipPath id="soapclip"><rect x="10" y="26" width="210" height="86" rx="36"/></clipPath>
+</defs>
+<symbol id="bottle" viewBox="0 0 120 262">
+<ellipse cx="60" cy="255" rx="52" ry="6" fill="#000" opacity=".25"/>
+<path d="M50 16a10 10 0 0 1 20 0v48H50z" fill="url(#blk)"/>
+<rect x="54" y="14" width="3" height="44" rx="1.5" fill="#fff" opacity=".28"/>
+<rect x="38" y="62" width="44" height="28" rx="3" fill="url(#blk)"/>
+<path d="M43 65v22M48 65v22M53 65v22M58 65v22M63 65v22M68 65v22M73 65v22M78 65v22" stroke="#000" stroke-opacity=".55"/>
+<rect x="38" y="62" width="44" height="3" fill="#fff" opacity=".12"/>
+<path d="M44 90h32v6c0 5 30 6 30 22v118c0 9-7 16-16 16H30c-9 0-16-7-16-16V118c0-16 30-17 30-22z" fill="url(#amber)"/>
+<path d="M17 136h86v100c0 8-6 13-13 13H30c-7 0-13-5-13-13z" fill="url(#liq)"/>
+<rect x="55" y="94" width="10" height="140" rx="5" fill="#fff" opacity=".16"/>
+<ellipse cx="60" cy="236" rx="5" ry="2" fill="#fff" opacity=".3"/>
+<rect x="21" y="120" width="7" height="116" rx="3.5" fill="#fff" opacity=".5"/>
+<rect x="95" y="126" width="3" height="104" rx="1.5" fill="#fff" opacity=".28"/>
+<rect x="26" y="148" width="68" height="78" rx="1.5" fill="#f7f5f0"/>
+<rect x="26" y="148" width="68" height="78" rx="1.5" fill="url(#paper)" opacity=".5"/>
+<text x="60" y="174" text-anchor="middle" font-family="Instrument Serif,serif" font-size="22" fill="#141414">own</text>
+<rect x="50" y="181" width="20" height="1.2" fill="#ec5f16"/>
+<text x="60" y="195" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="7" fill="#141414">VITAMIN C SERUM</text>
+<text x="60" y="206" text-anchor="middle" font-family="Manrope,sans-serif" font-size="5.6" fill="#6b6b6b">10% Vit C · Glutathione · HA</text>
+<text x="60" y="218" text-anchor="middle" font-family="Manrope,sans-serif" font-size="5.6" fill="#6b6b6b">Step 2 · AM / PM</text>
+</symbol>
+<symbol id="bar" viewBox="0 0 230 130">
+<ellipse cx="115" cy="121" rx="106" ry="8" fill="#000" opacity=".22"/>
+<rect x="10" y="40" width="210" height="72" rx="36" fill="#cbc4b7"/>
+<rect x="10" y="26" width="210" height="72" rx="36" fill="url(#soap)"/>
+<rect x="38" y="33" width="96" height="6" rx="3" fill="#fff"/>
+<text x="84" y="72" text-anchor="middle" font-family="Instrument Serif,serif" font-size="30" fill="#e4ddd0" stroke="#b9b1a3" stroke-width=".8">own</text>
+<g clip-path="url(#soapclip)">
+<rect x="146" y="20" width="50" height="100" fill="url(#band)"/>
+<rect x="146" y="20" width="50" height="100" fill="#000" opacity=".15"/>
+<rect x="146" y="60" width="50" height="1.5" fill="#ec5f16"/>
+<text x="171" y="52" text-anchor="middle" font-family="Instrument Serif,serif" font-size="15" fill="#f1efe9">own</text>
+<text x="171" y="76" text-anchor="middle" font-family="Manrope,sans-serif" font-size="5.5" font-weight="700" fill="#cfccc5">CLEANSING</text>
+<text x="171" y="84" text-anchor="middle" font-family="Manrope,sans-serif" font-size="5.5" font-weight="700" fill="#cfccc5">BAR</text>
+</g>
+</symbol>
+<symbol id="jar" viewBox="0 0 200 172">
+<ellipse cx="100" cy="165" rx="90" ry="7" fill="#000" opacity=".22"/>
+<rect x="24" y="72" width="152" height="88" rx="18" fill="url(#porc)"/>
+<rect x="34" y="80" width="8" height="72" rx="4" fill="#fff" opacity=".9"/>
+<rect x="18" y="34" width="164" height="44" rx="10" fill="url(#blk)"/>
+<path d="M28 34v44M38 34v44M48 34v44M58 34v44M68 34v44M78 34v44M88 34v44M98 34v44M108 34v44M118 34v44M128 34v44M138 34v44M148 34v44M158 34v44M168 34v44" stroke="#000" stroke-opacity=".35"/>
+<rect x="18" y="34" width="164" height="4" rx="2" fill="#fff" opacity=".18"/>
+<text x="100" y="118" text-anchor="middle" font-family="Instrument Serif,serif" font-size="22" fill="#141414">own</text>
+<rect x="90" y="124" width="20" height="1.2" fill="#ec5f16"/>
+<text x="100" y="138" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="7" fill="#141414">BARRIER NIGHT CREAM</text>
+</symbol>
+<symbol id="tube" viewBox="0 0 90 240">
+<ellipse cx="45" cy="233" rx="34" ry="6" fill="#000" opacity=".2"/>
+<path d="M14 18h62l-6 168H20z" fill="url(#porc)"/>
+<rect x="10" y="8" width="70" height="14" rx="3" fill="#bdb9b1"/>
+<path d="M14 12h62" stroke="#a7a39a" stroke-dasharray="2 2"/>
+<rect x="22" y="184" width="46" height="46" rx="6" fill="url(#blk)"/>
+<text x="45" y="90" text-anchor="middle" font-family="Instrument Serif,serif" font-size="18" fill="#141414">own</text>
+<text x="45" y="108" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="10" fill="#141414">SPF 50</text>
+</symbol>
+<symbol id="box" viewBox="0 0 260 240">
+<ellipse cx="130" cy="230" rx="118" ry="9" fill="#000" opacity=".2"/>
+<path d="M20 70l110-40 110 40v130l-110 26-110-26z" fill="#1a1a1a"/>
+<path d="M20 70l110 30 110-30-110-40z" fill="#3b3b3b"/>
+<path d="M130 100v126l110-26V70z" fill="#0e0e0e"/>
+<text x="74" y="160" text-anchor="middle" font-family="Instrument Serif,serif" font-size="30" fill="#ecebe7" transform="skewY(14) translate(0 -36)">own</text>
+<rect x="150" y="128" width="62" height="3" fill="#ec5f16" transform="skewY(-14) translate(0 92)"/>
+</symbol>
+<symbol id="card" viewBox="0 0 150 200">
+<rect x="4" y="6" width="142" height="190" rx="4" fill="#000" opacity=".25"/>
+<rect x="0" y="0" width="142" height="190" rx="4" fill="url(#paper)"/>
+<text x="71" y="48" text-anchor="middle" font-family="Instrument Serif,serif" font-size="22" fill="#141414">Your early</text>
+<text x="71" y="72" text-anchor="middle" font-family="Instrument Serif,serif" font-size="22" fill="#141414">ritual</text>
+<rect x="61" y="84" width="20" height="1.5" fill="#ec5f16"/>
+<g font-family="Manrope,sans-serif" font-size="8" fill="#555"><text x="22" y="110">AM  Bar · Serum · SPF</text><text x="22" y="126">PM  Bar · Serum · Cream</text></g>
+<text x="71" y="170" text-anchor="middle" font-family="Instrument Serif,serif" font-size="14" fill="#141414">own</text>
+</symbol>
+<symbol id="thanks" viewBox="0 0 170 120">
+<rect x="4" y="5" width="162" height="112" rx="4" fill="#000" opacity=".25"/>
+<rect x="0" y="0" width="162" height="112" rx="4" fill="#141414"/>
+<rect x="0" y="0" width="162" height="4" fill="#ec5f16"/>
+<text x="81" y="50" text-anchor="middle" font-family="Instrument Serif,serif" font-size="26" fill="#f1efe9">Shukriya</text>
+<text x="81" y="72" text-anchor="middle" font-family="Manrope,sans-serif" font-size="8" fill="#a8a59f">aapka ritual aaj se shuru</text>
+<text x="81" y="98" text-anchor="middle" font-family="Instrument Serif,serif" font-size="13" fill="#f1efe9">own</text>
+</symbol>
+<symbol id="pnote" viewBox="0 0 110 70">
+<rect x="3" y="4" width="105" height="64" rx="3" fill="#000" opacity=".2"/>
+<rect x="0" y="0" width="105" height="64" rx="3" fill="#fff"/>
+<text x="10" y="20" font-family="Manrope,sans-serif" font-weight="700" font-size="8" fill="#141414">Patch test pehle</text>
+<rect x="10" y="28" width="80" height="3" rx="1.5" fill="#d6d2ca"/><rect x="10" y="36" width="70" height="3" rx="1.5" fill="#d6d2ca"/><rect x="10" y="44" width="60" height="3" rx="1.5" fill="#d6d2ca"/>
+</symbol>
+<symbol id="seal" viewBox="0 0 60 60"><circle cx="30" cy="30" r="28" fill="#ec5f16"/><circle cx="30" cy="30" r="23" fill="none" stroke="#fff" stroke-opacity=".6"/><text x="30" y="36" text-anchor="middle" font-family="Instrument Serif,serif" font-size="17" fill="#fff">own</text></symbol>
+<symbol id="kit" viewBox="0 0 640 460">
+<ellipse cx="320" cy="440" rx="300" ry="16" fill="#000" opacity=".35"/>
+<path d="M70 40h500l-20 180H90z" fill="#0b0b0b"/>
+<path d="M84 52h472l-17 158H101z" fill="url(#lidin)"/>
+<text x="170" y="120" text-anchor="middle" font-family="Instrument Serif,serif" font-size="46" fill="#ec5f16" opacity=".92">own</text>
+<text x="170" y="146" text-anchor="middle" font-family="Manrope,sans-serif" font-size="12" fill="#8d8a84">the early ritual</text>
+<path d="M60 250L100 205h440l40 45z" fill="url(#tray)"/>
+<path d="M60 250L100 205l30 45z" fill="url(#tissue)" opacity=".95"/>
+<path d="M580 250L540 205l-30 45z" fill="url(#tissue)" opacity=".95"/>
+<path d="M60 250h520v160a12 12 0 0 1-12 12H72a12 12 0 0 1-12-12z" fill="#111"/>
+<path d="M60 250h520v6H60z" fill="#2c2c2c"/>
+<rect x="60" y="300" width="520" height="2" fill="#ec5f16"/>
+<text x="320" y="370" text-anchor="middle" font-family="Instrument Serif,serif" font-size="30" fill="#e9e7e2">own</text>
+<ellipse cx="200" cy="244" rx="70" ry="9" fill="#000" opacity=".2"/>
+<ellipse cx="455" cy="240" rx="56" ry="8" fill="#000" opacity=".25"/>
+<use href="#bottle" x="280" y="18" width="104" height="227"/>
+<use href="#bar" x="120" y="162" width="160" height="90"/>
+<g opacity=".55"><rect x="396" y="196" width="118" height="46" rx="10" fill="none" stroke="#8d8a84" stroke-dasharray="5 4"/><text x="455" y="224" text-anchor="middle" font-family="Manrope,sans-serif" font-size="11" fill="#5b5955">Night Cream slot</text></g>
+<g transform="translate(24 270) rotate(-8)"><use href="#card" width="120" height="160"/></g>
+<g transform="translate(470 330) rotate(6)"><use href="#thanks" width="150" height="106"/></g>
+<use href="#seal" x="540" y="300" width="40" height="40"/>
+</symbol>
+<symbol id="mailer" viewBox="0 0 200 150">
+<ellipse cx="100" cy="140" rx="90" ry="7" fill="#000" opacity=".3"/>
+<path d="M15 50l85-30 85 30v70l-85 20-85-20z" fill="#161616"/>
+<path d="M15 50l85 22 85-22-85-30z" fill="#2f2f2f"/>
+<path d="M100 72v68l85-20V50z" fill="#0b0b0b"/>
+<use href="#seal" x="40" y="78" width="30" height="30"/>
+</symbol>
+</svg>
+
+<header>
+<div class="mark">own<small>working name · D2C launch plan</small></div>
+<div class="sp"></div>
+<span id="count">1 / 17</span>
+</header>
+
+<main class="deck" id="deck">
+
+<section class="slide" aria-label="Title"><div class="in">
+<div>
+<span class="tag">Team ke liye · 5 Dec 2026</span>
+<h1 style="margin-top:14px">Ek premium early anti-ageing ritual</h1>
+<p class="lead">Hamare naye skincare brand ka poora launch plan. Online only. Launch 1 January 2027.</p>
+<p class="note">Brand name abhi final nahi hai, isliye "own" placeholder hai.</p>
+<button class="cta" data-play><svg viewBox="0 0 20 20" width="18" height="18"><path d="M5 3l12 7-12 7z" fill="currentColor"/></svg>Awaaz ke saath shuru karein</button>
+</div>
+<div class="pic"><svg viewBox="0 0 520 440" role="img" aria-label="Cleansing bar, serum aur night cream">
+<circle cx="300" cy="170" r="150" fill="url(#sun)"/>
+<rect x="40" y="356" width="440" height="50" rx="8" fill="var(--soft)"/>
+<rect x="40" y="346" width="440" height="16" rx="6" fill="var(--panel)"/>
+<use href="#bottle" x="214" y="92" width="120" height="262"/>
+<use href="#jar" x="320" y="236" width="150" height="129"/>
+<use href="#bar" x="56" y="268" width="180" height="102"/>
+</svg></div>
+</div></section>
+
+<section class="slide" aria-label="Idea"><div class="in">
+<div>
+<h2>Hum "ek aur Vitamin C serum" nahi bechenge. Hum ek ritual bechenge.</h2>
+<p class="lead">Ageing ke pehle nishaan aate hi shuru karne wala ek simple roz ka routine.</p>
+<ul class="plain">
+<li><b>Subah:</b> glow aur protection</li>
+<li><b>Raat:</b> repair</li>
+<li>Ek universal kit, sab skin types ke liye</li>
+<li>Sirf online, premium feel</li>
+</ul>
+</div>
+<div class="pic"><svg viewBox="0 0 440 360" role="img" aria-label="Subah aur raat ka ritual">
+<path d="M40 180a180 180 0 0 1 360 0z" fill="url(#sun)"/>
+<path d="M40 180a180 180 0 0 0 360 0z" fill="var(--ink)"/>
+<circle cx="300" cy="250" r="26" fill="var(--bg)"/><circle cx="312" cy="242" r="24" fill="var(--ink)"/>
+<text x="220" y="120" text-anchor="middle" font-family="Instrument Serif,serif" font-size="40" fill="#fff">Subah</text>
+<text x="220" y="150" text-anchor="middle" font-family="Manrope,sans-serif" font-size="15" fill="#fff">glow + protection</text>
+<text x="180" y="250" text-anchor="middle" font-family="Instrument Serif,serif" font-size="40" fill="var(--bg)">Raat</text>
+<text x="180" y="278" text-anchor="middle" font-family="Manrope,sans-serif" font-size="15" fill="var(--bg)">repair</text>
+</svg></div>
+</div></section>
+
+<section class="slide" aria-label="Product"><div class="in wide">
+<div>
+<h2>Product: do tayyar, ek raste me</h2>
+<div class="cards">
+<div class="card"><svg viewBox="0 0 230 130"><use href="#bar"/></svg><h3>Step 1: Cleansing Bar</h3><p>Kojic Acid + Vitamin C. Creamy lather, skin strip nahi karta.</p><span class="tag ok">Ready aur tested</span></div>
+<div class="card"><svg viewBox="0 0 120 262"><use href="#bottle"/></svg><h3>Step 2: Serum</h3><p>10% Vitamin C + 2% Glutathione + 1% Hyaluronic Acid. UV-coated glass.</p><span class="tag ok">Ready aur tested</span></div>
+<div class="card"><svg viewBox="0 0 200 172"><use href="#jar"/></svg><h3>Step 3: Night Cream</h3><p>Ceramides, Squalane, Peptide ya Cica. Barrier repair.</p><span class="tag wip">Development me · 90-day test baaki</span></div>
+<div class="card"><svg viewBox="0 0 90 240"><use href="#tube"/></svg><h3>Apna SPF 50 PA++++</h3><p>Launch par third-party sunscreen recommend karenge.</p><span class="tag next">Launch ke 3–6 mahine baad</span></div>
+</div>
+</div>
+</div></section>
+
+<section class="slide" aria-label="Ritual"><div class="in">
+<div>
+<h2>Ritual itna simple ki roz ho sake</h2>
+<div class="two">
+<div><b>Subah (AM)</b><ol class="steps"><li><span>1</span>Cleansing Bar</li><li><span>2</span>Serum</li><li><span>3</span>SPF 50</li></ol></div>
+<div><b>Raat (PM)</b><ol class="steps"><li><span>1</span>Cleansing Bar</li><li><span>2</span>Serum</li><li><span>3</span>Night Cream</li></ol></div>
+</div>
+<p class="note" style="margin-top:14px">Box me patch test note. Sensitive skin: serum ek din chhod kar. Box insert ka text ready hai.</p>
+</div>
+<div class="pic"><svg viewBox="0 0 460 340" role="img" aria-label="Teen steps">
+<rect x="20" y="290" width="420" height="30" rx="6" fill="var(--soft)"/>
+<use href="#bar" x="24" y="200" width="150" height="85"/>
+<use href="#bottle" x="190" y="60" width="104" height="227"/>
+<use href="#jar" x="300" y="170" width="136" height="117"/>
+<g font-family="Manrope,sans-serif" font-weight="700" font-size="16" fill="var(--acc-ink)"><text x="99" y="190" text-anchor="middle">1</text><text x="242" y="48" text-anchor="middle">2</text><text x="368" y="160" text-anchor="middle">3</text></g>
+</svg></div>
+</div></section>
+
+<section class="slide studio" aria-label="Kit ka vision"><div class="in kitin">
+<div>
+<span class="tag">Concept · final design Ram banayenge</span>
+<h2 style="margin-top:12px">Kit aisi dikhegi: gift jaisi, dawai ke dibbe jaisi nahi</h2>
+<p class="lead">Matte black box, ek patli orange line. Dhakkan kholte hi orange tissue, aur tray me products apni jagah par.</p>
+<ul class="plain">
+<li>Tray me Bar aur Serum. Night Cream ki jagah baad me bharegi.</li>
+<li>Sabse upar ritual guide aur thank-you card.</li>
+<li>Bahar orange seal: pehli nazar me brand yaad rahe.</li>
+</ul>
+</div>
+<div class="pic"><svg viewBox="0 0 640 460" role="img" aria-label="Khuli hui kit: box, serum, bar, cards"><use href="#kit"/></svg></div>
+</div></section>
+
+<section class="slide studio" aria-label="Kit me kya hoga"><div class="in wide">
+<div>
+<h2>Kit me kya-kya hoga</h2>
+<div class="items">
+<div class="it"><svg viewBox="0 0 260 240"><use href="#box"/></svg><b>Matte black box + sleeve</b><span>Orange foil line. Rigid ya premium folding box, quote dekhkar.</span></div>
+<div class="it"><svg viewBox="0 0 230 130"><use href="#bar"/></svg><b>Cleansing Bar</b><span>Black paper band me lipta, upar embossed naam.</span></div>
+<div class="it"><svg viewBox="0 0 120 262"><use href="#bottle"/></svg><b>Vitamin C Serum</b><span>Amber glass dropper: Vitamin C ko roshni se bachata hai.</span></div>
+<div class="it"><svg viewBox="0 0 150 200"><use href="#card"/></svg><b>Ritual guide card</b><span>Subah aur raat ke steps, ek nazar me.</span></div>
+<div class="it"><svg viewBox="0 0 170 120"><use href="#thanks"/></svg><b>Thank-you card</b><span>Team ki taraf se note + WhatsApp QR repeat order ke liye.</span></div>
+<div class="it"><svg viewBox="0 0 110 70"><use href="#pnote"/></svg><b>Patch test + sunscreen note</b><span>Safety aur SPF ki salah.</span></div>
+<div class="it"><svg viewBox="0 0 60 60"><use href="#seal"/></svg><b>Orange tissue + seal</b><span>Kholne ka pal khaas lage.</span></div>
+<div class="it dim"><svg viewBox="0 0 200 172"><use href="#jar"/></svg><b>Night Cream</b><span>Test ke baad kit me judegi.</span></div>
+</div>
+</div>
+</div></section>
+
+<section class="slide studio" aria-label="Cards"><div class="in">
+<div>
+<h2>Do cards jo customer se baat karenge</h2>
+<p class="lead">Ritual guide batata hai kya lagana hai. Thank-you card rishta banata hai aur agla order aasaan karta hai.</p>
+<p class="note">Cards par likha text sirf namuna hai. Final text claims check ke baad.</p>
+</div>
+<div class="paper">
+<div class="pc rit"><div class="pt">Your early ritual</div><i></i>
+<div class="pr"><b>Subah</b><span>1 Bar se cleanse</span><span>2 Serum ki 2–3 boondein</span><span>3 Sunscreen SPF 50</span></div>
+<div class="pr"><b>Raat</b><span>1 Bar se cleanse</span><span>2 Serum</span><span>3 Night Cream (jald)</span></div>
+<small>Pehle patch test karein. Sensitive skin: serum ek din chhod kar.</small>
+<div class="pb">own</div></div>
+<div class="pc ty"><div class="pt">Shukriya.</div><p>Aapka ritual aaj se shuru. Roz thoda dhyan, aur skin khud batayegi.</p><div class="qr"></div><small>Refill ya sawal? Scan karke WhatsApp karein.</small><div class="pb">Team own</div></div>
+</div>
+</div></section>
+
+<section class="slide studio" aria-label="Unboxing"><div class="in wide">
+<div>
+<h2>Unboxing: 4 pal jo customer video banaye</h2>
+<div class="journey">
+<div><svg viewBox="0 0 200 150"><use href="#mailer"/></svg><b>1. Ghar pahuncha</b><span>Black mailer box, orange seal.</span></div>
+<div><svg viewBox="0 0 260 240"><use href="#box"/></svg><b>2. Sleeve khiskayi</b><span>Andar matte black box.</span></div>
+<div><svg viewBox="0 0 200 120"><rect x="10" y="40" width="180" height="70" rx="6" fill="#111"/><path d="M10 40l20-25h140l20 25z" fill="url(#tissue)"/><path d="M60 15l40 25 40-25" fill="none" stroke="#fff" stroke-opacity=".35"/><use href="#seal" x="86" y="16" width="28" height="28"/></svg><b>3. Dhakkan khula</b><span>Orange tissue, seal todna.</span></div>
+<div><svg viewBox="0 0 640 460"><use href="#kit"/></svg><b>4. Ritual saamne</b><span>Thank-you card upar, products neeche.</span></div>
+</div>
+<p class="lead" style="margin-top:18px">Ye pal itna achha ho ki customer Instagram par daale. Yahi hamari free marketing hai.</p>
+</div>
+</div></section>
+
+<section class="slide" aria-label="Customer"><div class="in">
+<div>
+<span class="tag">Proposal · team confirm karegi</span>
+<h2 style="margin-top:12px">Hamara customer: 28–40 saal ki working women</h2>
+<p>Ghar ki income ₹1 lakh/mahina ya zyada. Ageing ke pehle nishaan: dullness, dark spots, uneven tone, pehli fine lines.</p>
+<div class="chips"><span>Delhi NCR</span><span>Mumbai</span><span>Bengaluru</span><span>Pune</span><span>Hyderabad</span><span>Jaipur</span><span>Indore</span><span>Lucknow</span><span>Chandigarh</span><span>Ahmedabad</span></div>
+<p class="note">28 se kam: sasta dhundhte hain. 40 se upar: luxury ya clinic. Beech wale premium dene ko tayyar hain. Pahunch: Instagram, Meta ads, creators, WhatsApp repeat orders.</p>
+</div>
+<div class="pic" style="text-align:center"><div class="big">28–40</div><p class="lead" style="margin:10px auto 0">saal · metro + bade Tier-2 shehar</p></div>
+</div></section>
+
+<section class="slide" aria-label="Look"><div class="in">
+<div>
+<h2>Chhota budget, lekin bada aur premium dikhna hai</h2>
+<p>Ultra-premium, minimal, matte/monochrome look. Benchmark: Nykaa Luxe, Sephora. Pharmacy jaisa look nahi.</p>
+<p>Paisa packaging aur photos/videos par lagega, bheed wale ads par nahi.</p>
+<div class="two">
+<div><b>Ye words bolenge</b><ul class="plain"><li>signs of ageing</li><li>glow</li><li>even tone</li><li>barrier repair</li></ul></div>
+<div><b>Ye kabhi nahi</b><ul class="plain"><li class="no">reverse ageing</li><li class="no">fairness</li><li class="no">whitening</li><li class="no">wrinkles gayab</li></ul></div>
+</div>
+</div>
+<div class="pic"><svg viewBox="0 0 400 320" role="img" aria-label="Premium matte box">
+<circle cx="250" cy="120" r="90" fill="url(#sun)"/>
+<use href="#box" x="60" y="60" width="260" height="240"/>
+</svg></div>
+</div></section>
+
+<section class="slide" aria-label="Team"><div class="in wide">
+<div>
+<h2>Chaar log, do units</h2>
+<div class="two">
+<div class="card"><span class="tag">Unit 1 · Brand aur sales</span>
+<div class="person"><div class="av">VR</div><div><b>Vikas Rathore · Brand lead</b><span>Website, Meta ads, performance marketing, revenue aur expenses, poora digital kaam</span></div></div>
+<div class="person"><div class="av">RS</div><div><b>Ram Soni · Creative lead</b><span>Brand ka look, design, creative marketing, market activity</span></div></div>
+</div>
+<div class="card"><span class="tag">Unit 2 · Production aur delivery</span>
+<div class="person"><div class="av" style="background:var(--acc);color:#fff">AS</div><div><b>Dr. Abhishek Sharma · Investor + manufacturer</b><span>Funding, formulation, production. Derma expert, 30+ saal</span></div></div>
+<div class="person"><div class="av" style="background:var(--acc);color:#fff">VM</div><div><b>Vibhu Maheshwari · Operations</b><span>Packing, dispatch, saara physical kaam. Business me 30+ saal</span></div></div>
+</div>
+</div>
+</div>
+</div></section>
+
+<section class="slide" aria-label="Budget"><div class="in">
+<div>
+<h2>Budget: lagbhag ₹8–10 lakh</h2>
+<p class="lead">Pehla batch 500 units. Sab numbers mota andaza hain; vendor quotes aane par badlenge.</p>
+<p><b>Rule:</b> kharcha ₹10 lakh se upar gaya to pehle ads ka budget kam karenge, packaging ka nahi.</p>
+</div>
+<div>
+<div class="rows" id="budget"></div>
+<div class="legend"><span><b style="background:var(--ink)"></b>kam se kam</span><span><b style="background:var(--acc);opacity:.55"></b>zyada se zyada</span></div>
+</div>
+</div></section>
+
+<section class="slide" aria-label="Price"><div class="in">
+<div>
+<span class="tag wip">Andaza · final nahi</span>
+<h2 style="margin-top:12px">Price: lagat dekhkar tay hoga</h2>
+<p><b>Rule:</b> MRP lagbhag ek unit ki lagat (COGS) ka 4–5 guna, taaki ads, shipping, returns aur GST ke baad bhi profit bache.</p>
+<p class="note">Single products bhi bechenge, taaki repeat order aaye. Lagat ka number Dr. Sharma denge.</p>
+</div>
+<div class="price">
+<div class="card"><div><b>1 Jan: Bar + Serum duo</b><p style="margin:0">Launch product</p></div><strong>₹1,799–2,299</strong></div>
+<div class="card"><div><b>Poori 3-step kit</b><p style="margin:0">Night Cream aane par</p></div><strong>₹2,999–3,499</strong></div>
+</div>
+</div></section>
+
+<section class="slide" aria-label="Roadmap"><div class="in wide">
+<div>
+<h2>Aage ka rasta</h2>
+<div class="tl">
+<div><b>1 Jan 2027</b><p>Online launch. Suggestion: Bar + Serum se shuru. Faisla team ka.</p></div>
+<div><b>Jan–Mar 2027</b><p>Night Cream ka 90-day stability test, phir poori 3-step kit.</p></div>
+<div><b>Apr–Jun 2027</b><p>Apna SPF 50, aur Nykaa/Amazon ya retail ka plan.</p></div>
+</div>
+</div>
+</div></section>
+
+<section class="slide" aria-label="December plan"><div class="in wide">
+<div>
+<h2>December: 4 hafte, 1 January tak</h2>
+<div class="weeks">
+<div class="wk"><h3>Week 1</h3><small>5–11 Dec · sab faisle</small><ul>
+<li>Kit aur price final<em>Sab log</em></li><li>Brand name + trademark check<em>Ram + Vikas</em></li><li>Licence check<em>Dr. Sharma</em></li><li>Bottle, jar, box ke quotes<em>Ram + Vibhu</em></li><li>Logo ka pehla draft<em>Ram</em></li></ul></div>
+<div class="wk"><h3>Week 2</h3><small>12–18 Dec · packaging, website</small><ul>
+<li>Box aur label design<em>Ram + Dr. Sharma</em></li><li>Packaging print order<em>Vibhu</em></li><li>Production shuru<em>Dr. Sharma</em></li><li>Shopify, payment, shipping<em>Vikas</em></li><li>Photo, video shoot<em>Ram</em></li></ul></div>
+<div class="wk"><h3>Week 3</h3><small>19–25 Dec · stock, pre-launch</small><ul>
+<li>Filling aur packing<em>Dr. Sharma + Vibhu</em></li><li>Test orders, refund flow<em>Vikas</em></li><li>10–15 creators ko kit<em>Ram</em></li><li>Meta pixel, ad creatives<em>Vikas + Ram</em></li></ul></div>
+<div class="wk go"><h3>Week 4</h3><small style="color:inherit;opacity:.7">26–31 Dec · final check</small><ul>
+<li>Final QC, 3–5 test shipments<em>Vibhu</em></li><li>Ads aur launch posts schedule<em>Vikas + Ram</em></li><li><b>1 Jan: website live, ads on</b></li></ul></div>
+</div>
+</div>
+</div></section>
+
+<section class="slide" aria-label="Decisions"><div class="in">
+<div>
+<div class="dead"><strong>11 Dec</strong><span>tak ye faisle zaroori</span></div>
+<h2>Iske bina packaging print nahi hogi</h2>
+<p class="lead">Aur packaging ke bina 1 January haath se nikal jayega.</p>
+</div>
+<ul class="dl">
+<li><div><b>Brand name</b> <span>sabse urgent</span></div></li>
+<li><div><b>1 Jan ko kya bechenge</b> <span>Bar + Serum duo, ya poori kit date aage karke</span></div></li>
+<li><div><b>Size</b> <span>serum kitne ml, bar kitne gram</span></div></li>
+<li><div><b>Ek unit ki lagat</b> <span>Dr. Sharma</span></div></li>
+<li><div><b>MRP aur launch offer</b> <span>pehle 100 customers ke liye?</span></div></li>
+<li><div><b>Pehla batch</b> <span>suggestion: 500 units</span></div></li>
+<li><div><b>Final budget</b> <span>Dr. Sharma confirm karein</span></div></li>
+</ul>
+</div></section>
+
+<section class="slide" aria-label="Success"><div class="in wide">
+<div>
+<h2>Success kaise napenge</h2>
+<span class="tag wip">Target ka proposal</span>
+<div class="kpis" style="margin-top:16px">
+<div><strong>1,000</strong><span>kits pehle 3 mahine me</span></div>
+<div><strong>30%</strong><span>customers ka 90 din me repeat order</span></div>
+<div><strong>CAC < margin</strong><span>ek customer laane ka kharcha kit ke margin se kaafi kam</span></div>
+</div>
+<div class="card" style="background:var(--ink);color:var(--bg);border-color:var(--ink)"><b style="font-size:20px">Agla kadam</b><p style="color:inherit;opacity:.8;margin:6px 0 0">Isi hafte charon ki meeting: naam, kit aur price final.</p></div>
+</div>
+</div></section>
+
+</main>
+
+<footer>
+<div class="cap" id="cap" aria-live="polite"></div>
+<div class="ctl">
+<button class="ib" id="prev" aria-label="Pichhli slide"><svg viewBox="0 0 20 20"><path d="M12.5 4l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+<button class="play" id="play" data-play><svg viewBox="0 0 20 20" id="pico"><path d="M5 3l12 7-12 7z" fill="currentColor"/></svg><span id="plab">Play</span></button>
+<button class="ib" id="next" aria-label="Agli slide"><svg viewBox="0 0 20 20"><path d="M7.5 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+<div class="prog" id="prog"></div>
+<div class="opt"><button id="spd" aria-label="Bolne ki speed">Speed 1x</button><select id="vsel" aria-label="Awaaz chunein" hidden></select></div>
+</div>
+<div id="note"></div>
+</footer>
+
+<script>
+{
+const N=[
+"नमस्ते टीम। ये हमारे नए स्किनकेयर ब्रांड का पूरा लॉन्च प्लान है। ब्रांड का नाम अभी फ़ाइनल नहीं है, इसलिए अभी हम इसे ओन कह रहे हैं। अगले कुछ मिनट में हम समझेंगे कि हम क्या बना रहे हैं, किसके लिए, कौन क्या करेगा, और एक जनवरी तक कैसे पहुँचेंगे।",
+"बाज़ार में विटामिन सी सीरम बहुत हैं। अगर हम भी बस एक और सीरम बेचेंगे, तो भीड़ में खो जाएँगे। इसलिए हम एक रिचुअल बेचेंगे, यानी रोज़ का एक आसान रूटीन। सुबह ग्लो और प्रोटेक्शन, रात को रिपेयर। एक ही किट, सभी स्किन टाइप के लिए, और सिर्फ़ ऑनलाइन।",
+"अब प्रोडक्ट। पहला स्टेप है क्लेंज़िंग बार, कोजिक एसिड और विटामिन सी वाला, जो स्किन को रूखा नहीं करता। दूसरा है सीरम, दस प्रतिशत विटामिन सी, ग्लूटाथायोन और हायलूरोनिक एसिड के साथ। ये दोनों तैयार और टेस्टेड हैं। तीसरा है बैरियर रिपेयर नाइट क्रीम। ये अभी डेवलपमेंट में है, और इसका नब्बे दिन का स्टेबिलिटी टेस्ट बाकी है। अपना एस पी एफ पचास, लॉन्च के तीन से छह महीने बाद आएगा।",
+"रिचुअल बहुत सिंपल है। सुबह, बार से चेहरा धोना, फिर सीरम, फिर सनस्क्रीन। रात को, बार, सीरम और नाइट क्रीम। लॉन्च के समय सनस्क्रीन के लिए हम किसी अच्छे ब्रांड का नाम सुझाएँगे। बॉक्स में पैच टेस्ट का नोट होगा, और सेंसिटिव स्किन वालों को सीरम एक दिन छोड़कर लगाने की सलाह देंगे।",
+"अब देखते हैं कि हमारी किट असल में कैसी दिखेगी। ये एक कॉन्सेप्ट है, फ़ाइनल डिज़ाइन राम बनाएँगे। बाहर से एक मैट काला बॉक्स, जिस पर नारंगी रंग की एक पतली लाइन। ढक्कन खोलते ही नारंगी टिश्यू, और अंदर ट्रे में बार और सीरम अपनी जगह पर सजे हुए। नाइट क्रीम की जगह बाद में भरेगी। सबसे ऊपर रिचुअल गाइड और थैंक यू कार्ड। पहली नज़र में कस्टमर को लगना चाहिए कि ये एक गिफ़्ट है, दवाई का डिब्बा नहीं।",
+"किट में क्या क्या होगा? बाहर एक स्लीव, और अंदर मैट काला बॉक्स। क्लेंज़िंग बार, एक काले पेपर बैंड में लिपटा हुआ। विटामिन सी सीरम, एम्बर ग्लास की ड्रॉपर बोतल में, जो विटामिन सी को रोशनी से बचाती है। रिचुअल गाइड कार्ड, थैंक यू कार्ड, और पैच टेस्ट और सनस्क्रीन वाला छोटा नोट। ऊपर से नारंगी टिश्यू और ब्रांड की सील। बॉक्स रिजिड होगा या फ़ोल्डिंग, ये वेंडर के कोटेशन देखकर तय करेंगे।",
+"ये दो कार्ड किट की जान हैं। रिचुअल गाइड बताता है कि सुबह और रात क्या लगाना है, और किन बातों का ध्यान रखना है। थैंक यू कार्ड कस्टमर से सीधे बात करता है, और अगला ऑर्डर आसान बनाता है, व्हाट्सऐप के क्यू आर कोड से। कार्ड पर लिखा टेक्स्ट अभी सिर्फ़ नमूना है।",
+"अनबॉक्सिंग चार कदम में होगी। पहला, काला मेलर बॉक्स घर पहुँचता है, उस पर हमारी नारंगी सील। दूसरा, स्लीव खिसकाते ही अंदर का मैट बॉक्स दिखता है। तीसरा, ढक्कन खुलते ही नारंगी टिश्यू। चौथा, ऊपर थैंक यू कार्ड, और नीचे प्रोडक्ट। ये पल इतना अच्छा हो कि कस्टमर इसका वीडियो बनाकर इंस्टाग्राम पर डाले। यही हमारी फ़्री मार्केटिंग है।",
+"हमारा कस्टमर कौन है? अट्ठाईस से चालीस साल की वर्किंग महिलाएँ, जिनके घर की इनकम महीने में एक लाख या उससे ज़्यादा है। मेट्रो शहर, और जयपुर, इंदौर, लखनऊ जैसे बड़े शहर। इन्हें एजिंग के पहले निशान दिखने लगे हैं, जैसे डलनेस, डार्क स्पॉट्स और पहली फ़ाइन लाइन्स। अट्ठाईस से कम उम्र वाले सस्ता ढूँढते हैं, और चालीस से ऊपर वाले लक्ज़री ब्रांड या क्लिनिक जाते हैं। बीच वाला ये ग्रुप प्रीमियम देने को तैयार है। ये अभी प्रस्ताव है, टीम को कन्फ़र्म करना है।",
+"ब्रांड का लुक अल्ट्रा प्रीमियम और मिनिमल होगा, मैट और मोनोक्रोम, जैसा नायका लक्स या सेफ़ोरा पर दिखता है। बजट छोटा है, इसलिए बड़ा दिखने के लिए पैसा पैकेजिंग और अच्छे फ़ोटो वीडियो पर लगाएँगे। और एक ज़रूरी बात। हम फ़ेयरनेस, व्हाइटनिंग या रिवर्स एजिंग जैसे शब्द कभी नहीं बोलेंगे। इनसे ऐड रिजेक्ट हो सकते हैं, और लीगल रिस्क भी है।",
+"हमारी टीम चार लोगों की है, और काम दो यूनिट में बँटा है। पहली यूनिट, ब्रांड और सेल्स। विकास राठौर वेबसाइट, मेटा ऐड्स, परफ़ॉर्मेंस मार्केटिंग और पैसों का हिसाब देखेंगे। राम सोनी ब्रांड का लुक, डिज़ाइन और क्रिएटिव संभालेंगे। दूसरी यूनिट, प्रोडक्शन और डिलीवरी। डॉक्टर अभिषेक शर्मा, तीस साल के डर्मा एक्सपर्ट, फ़ॉर्मूला और प्रोडक्शन देखेंगे। और विभु माहेश्वरी पैकिंग, डिस्पैच और सारा फ़िज़िकल काम संभालेंगे।",
+"अब बजट। कुल बजट लगभग आठ से दस लाख रुपये है, पहले बैच की पाँच सौ यूनिट के लिए। सबसे बड़ा हिस्सा मेटा ऐड्स का है, लगभग ढाई से तीन लाख। फिर प्रोडक्शन और प्रीमियम पैकेजिंग, दोनों डेढ़ से दो लाख। ये सब अभी मोटा अंदाज़ा है, वेंडर के कोटेशन आने पर बदलेगा। एक नियम तय है। अगर खर्च दस लाख से ऊपर गया, तो पहले ऐड्स का बजट कम करेंगे, पैकेजिंग का नहीं, क्योंकि प्रीमियम फ़ील पैकेजिंग से ही आती है।",
+"प्राइस अभी तय नहीं है, ये सिर्फ़ अंदाज़ा है। बार और सीरम का डुओ, लगभग अठारह सौ से तेईस सौ रुपये के बीच। पूरी तीन स्टेप किट, लगभग तीन हज़ार से साढ़े तीन हज़ार। सिंगल प्रोडक्ट भी बेचेंगे, ताकि रिपीट ऑर्डर आएँ। नियम ये है कि एम आर पी, एक यूनिट की लागत का चार से पाँच गुना हो, ताकि ऐड्स, शिपिंग और जीएसटी के बाद भी मुनाफ़ा बचे। इसके लिए डॉक्टर शर्मा से लागत का नंबर चाहिए।",
+"आगे का रास्ता। एक जनवरी को ऑनलाइन लॉन्च। सुझाव है कि हम बार और सीरम से शुरुआत करें, क्योंकि नाइट क्रीम का टेस्ट एक जनवरी तक पूरा नहीं हो पाएगा। ये फ़ैसला टीम को लेना है। जनवरी से मार्च में नाइट क्रीम का टेस्ट पूरा करके पूरी किट लॉन्च करेंगे। अप्रैल से जून में अपना सनस्क्रीन, और नायका या अमेज़न जैसी जगहों का प्लान।",
+"दिसंबर का प्लान चार हफ़्तों में है। पहला हफ़्ता, पाँच से ग्यारह दिसंबर, सारे फ़ैसले। यानी नाम, किट और प्राइस, वेंडर के कोटेशन, और लोगो का पहला ड्राफ़्ट। दूसरा हफ़्ता, बॉक्स और लेबल डिज़ाइन, पैकेजिंग का प्रिंट ऑर्डर, प्रोडक्शन शुरू, और वेबसाइट सेटअप। तीसरा हफ़्ता, फ़िलिंग, पैकिंग, टेस्ट ऑर्डर, और क्रिएटर्स को किट। चौथा हफ़्ता, फ़ाइनल क्वालिटी चेक और टेस्ट शिपमेंट। और एक जनवरी को वेबसाइट लाइव, ऐड्स चालू।",
+"अब सबसे ज़रूरी बात। ग्यारह दिसंबर तक ये फ़ैसले हो जाने चाहिए, वरना पैकेजिंग प्रिंट नहीं होगी, और एक जनवरी हाथ से निकल जाएगी। पहला, ब्रांड का नाम। दूसरा, एक जनवरी को क्या बेचेंगे। तीसरा, सीरम कितने एम एल का और बार कितने ग्राम का। चौथा, एक यूनिट की लागत। पाँचवाँ, एम आर पी और लॉन्च ऑफ़र। छठा, पहले बैच की संख्या। और सातवाँ, फ़ाइनल बजट।",
+"हम सफलता कैसे नापेंगे? पहले तीन महीने में एक हज़ार किट बिकें। तीस प्रतिशत कस्टमर नब्बे दिन में दोबारा ऑर्डर करें। और एक कस्टमर लाने का खर्च, किट के मुनाफ़े से काफ़ी कम रहे। ये भी अभी टारगेट का प्रस्ताव है। अगला कदम, इसी हफ़्ते हम चारों मिलें और ये फ़ैसले लें। धन्यवाद।"
+].map(s=>(s.match(/[^।?]+[।?]?/g)||[]).map(x=>x.trim()).filter(Boolean));
+
+const B=[["Meta ads",2.5,3],["Production",1.5,2],["Premium packaging",1.5,2],["Creators",1,1.5],["Photos, videos",.5,1],["Shipping, buffer",.5,1],["Website",.3,.5],["Brand aur legal",.2,.5]];
+const M=3,f=n=>n.toLocaleString('en-IN',{maximumFractionDigits:1});
+document.getElementById('budget').innerHTML=B.map(([l,a,b])=>`<div class="r"><span>${l}</span><div class="bar"><i style="width:${a/M*100}%"></i><u style="left:${a/M*100}%;width:${(b-a)/M*100}%"></u></div><span class="v">₹${f(a)}–${f(b)} L</span></div>`).join('')+`<div class="r tot"><span>Total</span><span></span><span class="v">₹8–11.5 L</span></div>`;
+
+const deck=document.getElementById('deck'),slides=[...deck.querySelectorAll('.slide')],L=slides.length;
+const cap=document.getElementById('cap'),count=document.getElementById('count'),prog=document.getElementById('prog'),note=document.getElementById('note');
+const plab=document.getElementById('plab'),pico=document.getElementById('pico'),spd=document.getElementById('spd'),vsel=document.getElementById('vsel');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let cur=0,sIdx=0,playing=false,gen=0,timer=null,rate=1,loaded=-1,fr=[];
+const au=new Audio();au.preload='auto';
+
+prog.innerHTML=slides.map((s,i)=>`<button aria-label="Slide ${i+1}"></button>`).join('');
+const dots=[...prog.children];
+dots.forEach((d,i)=>d.addEventListener('click',()=>{sIdx=0;go(i)}));
+
+function update(){
+  count.textContent=`${cur+1} / ${L}`;
+  dots.forEach((d,i)=>{d.className=i<cur?'done':i===cur?'on':''});
+}
+function stop(){gen++;clearTimeout(timer);au.pause()}
+function ratios(i){
+  const l=(N[i]||[]).map(x=>x.length),t=l.reduce((a,b)=>a+b,0)||1;let c=0;
+  return l.map(x=>{c+=x;return c/t});
+}
+function showCap(){
+  const d=au.duration;if(!d||!isFinite(d)){cap.textContent=(N[cur]||[])[0]||'';return}
+  const p=au.currentTime/d;let k=fr.findIndex(x=>p<=x);if(k<0)k=fr.length-1;
+  const t=(N[cur]||[])[k]||'';if(cap.textContent!==t)cap.textContent=t;
+}
+au.addEventListener('timeupdate',showCap);
+au.addEventListener('ended',()=>{
+  if(!playing)return;const g=gen;
+  timer=setTimeout(()=>{if(g!==gen)return;loaded=-1;if(cur<L-1){sIdx=0;go(cur+1)}else{setPlaying(false)}},700);
+});
+const urls={};
+function audioUrl(i){
+  if(i<0||i>=L)return Promise.resolve(null);
+  if(!urls[i])urls[i]=fetch('audio/slide-'+String(i+1).padStart(2,'0')+'.b64').then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(t=>{
+    const b=atob(t.trim()),u=new Uint8Array(b.length);for(let k=0;k<b.length;k++)u[k]=b.charCodeAt(k);
+    return URL.createObjectURL(new Blob([u],{type:'audio/mpeg'}))}).catch(e=>{delete urls[i];throw e});
+  return urls[i];
+}
+function speak(fresh=true){
+  stop();const g=gen;
+  const begin=()=>{
+    au.playbackRate=rate;const pr=au.play();
+    if(pr&&pr.catch)pr.catch(e=>{if(g!==gen||(e&&e.name==='AbortError'))return;setPlaying(false);
+      note.textContent='Awaaz chalane me dikkat aayi. Play dobara dabayein.'});
+    audioUrl(cur+1).catch(()=>{});
+  };
+  if(fresh||loaded!==cur||au.ended){
+    loaded=cur;fr=ratios(cur);cap.textContent=(N[cur]||[])[0]||'';
+    audioUrl(cur).then(u=>{if(g!==gen)return;au.src=u;begin()}).catch(()=>{if(g!==gen)return;setPlaying(false);note.textContent='Awaaz load nahi hui. Internet check karke Play dobara dabayein.'});
+  }else begin();
+}
+function setPlaying(p){
+  playing=p;plab.textContent=p?'Pause':'Play';
+  pico.innerHTML=p?'<rect x="4" y="3" width="4" height="14" fill="currentColor"/><rect x="12" y="3" width="4" height="14" fill="currentColor"/>':'<path d="M5 3l12 7-12 7z" fill="currentColor"/>';
+  if(!p)stop();
+}
+function toggle(){
+  if(playing){setPlaying(false);return}
+  setPlaying(true);
+  speak(!(loaded===cur&&!au.ended&&au.currentTime>0));
+}
+function go(i){
+  i=Math.max(0,Math.min(L-1,i));
+  if(i!==cur){cur=i;sIdx=0}
+  slides[i].scrollIntoView({behavior:reduce?'auto':'smooth',inline:'start',block:'nearest'});
+  update();
+  if(playing)speak();else{cap.textContent='';loaded=-1}
+}
+document.querySelectorAll('[data-play]').forEach(b=>b.addEventListener('click',toggle));
+document.getElementById('prev').addEventListener('click',()=>{sIdx=0;go(cur-1)});
+document.getElementById('next').addEventListener('click',()=>{sIdx=0;go(cur+1)});
+const rates=[1,1.15,.9];
+spd.addEventListener('click',()=>{rate=rates[(rates.indexOf(rate)+1)%rates.length];spd.textContent=`Speed ${rate}x`;au.playbackRate=rate});
+
+let st=null;
+deck.addEventListener('scroll',()=>{clearTimeout(st);st=setTimeout(()=>{
+  const i=Math.round(deck.scrollLeft/deck.clientWidth);
+  if(i!==cur&&i>=0&&i<L){cur=i;sIdx=0;update();if(playing)speak();else{cap.textContent='';loaded=-1}}
+},160)},{passive:true});
+const ro=new ResizeObserver(()=>{deck.scrollLeft=cur*deck.clientWidth});ro.observe(deck);
+addEventListener('keydown',e=>{
+  if(e.target.tagName==='SELECT')return;
+  if(e.key==='ArrowRight'){e.preventDefault();sIdx=0;go(cur+1)}
+  else if(e.key==='ArrowLeft'){e.preventDefault();sIdx=0;go(cur-1)}
+  else if(e.key===' '&&e.target.tagName!=='BUTTON'){e.preventDefault();toggle()}
+});
+addEventListener('pagehide',()=>{au.pause()});
+update();
+}
+</script>
+</body>
+</html>
