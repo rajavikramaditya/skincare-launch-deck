@@ -5,14 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>After All: Launch Plan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Manrope:wght@400;600;700&family=Noto+Sans+Devanagari:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Manrope:wght@400;600;700&family=Mukta:wght@500&display=swap" rel="stylesheet">
 <style>
-/* VOICE: calm, honest, premium; a founder walking his team through the new plan.
-   IDEA: the "Clear Glass" theme direction (preview, not final): the bottle hides nothing, the product is the colour.
-   PICTURE: clear glass packs drawn large: oxblood serum in a dropper, shimmering clear gel cleanser in a pump.
-   COLOUR and TYPE: cream #F4F1EA ground, logo black #0F0F0F, stone #E6E2DC, oxblood #5A1420 accent, gel clear #D3EAE6; Jost Light + Cormorant Garamond italic + Manrope + Noto Devanagari.
-   LAYOUT: full-screen swipeable deck, text left and picture right, stacking on phones; narration bar at the foot. */
-:root{color-scheme:light dark;--bg:light-dark(#F4F1EA,#0F0F0F);--panel:light-dark(#FBFAF6,#1A1918);--ink:light-dark(#0F0F0F,#F4F1EA);--mute:light-dark(#67625C,#B9B4AC);--line:light-dark(#DAD5CC,#33312E);--acc:#5A1420;--acc-ink:light-dark(#5A1420,#D9848F);--soft:light-dark(#E6E2DC,#262422);--gel:#D3EAE6}
+/* THEME: "The Line" (final, 27 Dec 2026): ink #1B1815 above the line, oxblood #651B20 below, bone #F5EFE7 ground. Pictures = approved brand-kit 3D renders. Deck = current status of the project. */
+:root{color-scheme:light dark;--bg:light-dark(#F5EFE7,#1B1815);--panel:light-dark(#FBF8F3,#24201C);--ink:light-dark(#1B1815,#F5EFE7);--mute:light-dark(#6A625A,#BDB3A8);--line:light-dark(#E2D8CB,#3A332D);--acc:#651B20;--acc-ink:light-dark(#651B20,#D98E93);--soft:light-dark(#E8DFD2,#2E2823)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -93,7 +89,7 @@ ul.plain{margin:0 0 12px;padding-left:20px}ul.plain li{margin:4px 0}
 .kpis strong{display:block;font:clamp(38px,5vw,60px)/1 Jost,sans-serif}
 .kpis span{font-size:15px;color:var(--mute)}
 footer{border-top:1px solid var(--line);padding:10px max(4vw,16px) 12px;background:var(--panel)}
-.cap{font:500 clamp(15px,1.5vw,18px)/1.5 'Noto Sans Devanagari',Manrope,sans-serif;min-height:3em;max-width:1240px;margin:0 auto 8px;color:var(--ink)}
+.cap{font:500 clamp(15px,1.5vw,18px)/1.5 Mukta,Manrope,sans-serif;min-height:3em;max-width:1240px;margin:0 auto 8px;color:var(--ink)}
 .cap:empty:before{content:"Play dabayein: slides apne aap chalengi aur awaaz samjhayegi.";color:var(--mute);font-family:Manrope,sans-serif}
 .ctl{display:flex;align-items:center;gap:10px;max-width:1240px;margin:0 auto;flex-wrap:wrap}
 .ib{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg);display:grid;place-items:center;cursor:pointer}
@@ -112,7 +108,7 @@ footer{border-top:1px solid var(--line);padding:10px max(4vw,16px) 12px;backgrou
 @media(max-width:900px){.weeks{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.in{grid-template-columns:minmax(0,1fr);align-content:start;gap:16px}.pic svg{max-height:34vh}.tl{grid-template-columns:minmax(0,1fr);gap:0}.tl:before{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto}.tl div{padding:0 0 14px 34px}.kpis{grid-template-columns:minmax(0,1fr)}.r{grid-template-columns:minmax(0,1fr) 6em}.r .bar{grid-column:1/-1;order:3}}
 @media(max-width:520px){header{padding:8px 14px}.mark small{display:none}.weeks{grid-template-columns:minmax(0,1fr)}.cap{min-height:4.5em;font-size:15px}.prog{order:5;flex-basis:100%}.opt select{max-width:120px}}
-.studio{--ink:#F4F1EA;--mute:#B9B4AC;--panel:#1A1918;--line:#33312E;--soft:#262422;--acc-ink:#D9848F;color:var(--ink);background:radial-gradient(ellipse 70% 80% at 72% 45%,#2e1a1e,#0F0F0F 70%)}
+.studio{--ink:#F5EFE7;--mute:#BDB3A8;--panel:#24201C;--line:#3A332D;--soft:#2E2823;--acc-ink:#D98E93;color:var(--ink);background:linear-gradient(#1B1815 0 62%,#F5EFE7 62% calc(62% + 2px),#651B20 calc(62% + 2px))}
 .kitin{grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr)}
 .items{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .it{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:4px}
@@ -154,240 +150,122 @@ footer{border-top:1px solid var(--line);padding:10px max(4vw,16px) 12px;backgrou
 .wk5{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:900px){.wk5{grid-template-columns:repeat(2,minmax(0,1fr))}.ing{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.wk5{grid-template-columns:minmax(0,1fr)}.cmp{grid-template-columns:minmax(0,1fr)}.cmp>div:nth-child(even){border-left:0}}
+
+.ph{width:100%;height:auto;display:block;border-radius:14px;max-height:58vh;object-fit:cover}
+.ph.c{object-fit:contain;background:#EFE6DA}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.trio figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.trio img{width:100%;aspect-ratio:4/2.7;object-fit:contain;background:#fff;display:block}
+.trio figcaption{padding:12px 14px;font-size:14px;color:var(--mute)}.trio figcaption b{display:block;color:var(--ink);font-size:16px}
+.ub{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:min(100%,calc((100dvh - 360px) * 2.2))}
+.ub figure{margin:0}.ub img{width:100%;border-radius:10px;display:block}
+.ub figcaption{font-size:14px;margin-top:6px}.ub figcaption b{color:var(--acc-ink)}
+.status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.status>div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.status h3{margin:0 0 8px;font:500 20px Jost,sans-serif}
+.status ul{margin:0;padding-left:18px;font-size:15px;line-height:1.45}.status li{margin:4px 0}
+.status .done{border-top:4px solid #2f5a25}.status .now{border-top:4px solid var(--acc)}.status .next{border-top:4px solid var(--mute)}
+.sws{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}.sws span{display:flex;align-items:center;gap:8px;font-size:14px}.sws i{width:30px;height:30px;border-radius:50%;border:1px solid var(--line)}
+.cmp3{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr) minmax(0,1.5fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel)}
+.cmp3>div{padding:10px 14px;border-top:1px solid var(--line);font-size:15px}
+.cmp3>div:nth-child(-n+3){border-top:0;font-weight:700;background:var(--soft)}
+.cmp3 .old{color:var(--mute);text-decoration:line-through;text-decoration-color:var(--acc)}
+@media(max-width:760px){.trio,.ub,.status{grid-template-columns:minmax(0,1fr)}.cmp3{grid-template-columns:minmax(0,1fr)}.cmp3>div:nth-child(3n+1){background:var(--soft);font-weight:700}}
+@media(max-width:760px){.studio{background:#1B1815}}
 @media(prefers-reduced-motion:reduce){.deck{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-<defs>
-<linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#cfcac2" stop-opacity=".55"/><stop offset=".35" stop-color="#ffffff" stop-opacity=".35"/><stop offset=".7" stop-color="#ffffff" stop-opacity=".15"/><stop offset="1" stop-color="#bdb8b0" stop-opacity=".55"/></linearGradient>
-<linearGradient id="ox" x1="0" x2="1"><stop offset="0" stop-color="#3a0b13"/><stop offset=".45" stop-color="#7a2231"/><stop offset="1" stop-color="#360a11"/></linearGradient>
-<linearGradient id="gelg" x1="0" x2="1"><stop offset="0" stop-color="#b7d4cf"/><stop offset=".45" stop-color="#e4f3f0"/><stop offset="1" stop-color="#a9c8c2"/></linearGradient>
-<linearGradient id="cream" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ebe6dd"/></linearGradient>
-<linearGradient id="blk" x1="0" x2="1"><stop offset="0" stop-color="#050505"/><stop offset=".4" stop-color="#3a3a3a"/><stop offset=".6" stop-color="#171717"/><stop offset="1" stop-color="#050505"/></linearGradient>
-<radialGradient id="glow" cx=".5" cy=".5"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
-<radialGradient id="oxglow" cx=".5" cy=".5"><stop offset="0" stop-color="#5A1420" stop-opacity=".28"/><stop offset="1" stop-color="#5A1420" stop-opacity="0"/></radialGradient>
-<pattern id="shim" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r=".9" fill="#fff" opacity=".9"/><circle cx="10" cy="11" r=".6" fill="#fff" opacity=".7"/></pattern>
-<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBFAF6"/><stop offset="1" stop-color="#E6E2DC"/></linearGradient>
-<linearGradient id="lidin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2a"/><stop offset="1" stop-color="#0F0F0F"/></linearGradient>
-<linearGradient id="tray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfcac2"/><stop offset="1" stop-color="#E6E2DC"/></linearGradient>
-<linearGradient id="tissue" x1="0" x2="1"><stop offset="0" stop-color="#3e0c14"/><stop offset=".5" stop-color="#7a2231"/><stop offset="1" stop-color="#3a0b13"/></linearGradient>
-<radialGradient id="sun" cx=".4" cy=".35"><stop offset="0" stop-color="#8a2f3e"/><stop offset="1" stop-color="#5A1420"/></radialGradient>
-</defs>
 <symbol id="logo" viewBox="151.5 340.7 287.4 162.6"><path fill="currentColor" d="M 204.054688 342.710938 L 212.796875 342.710938 L 237.230469 419.5 L 436.929688 419.5 L 436.929688 423.871094 L 238.617188 423.871094 L 263.054688 500.664062 L 254.949219 500.664062 L 230.519531 423.871094 L 186.175781 423.871094 L 161.589844 500.664062 L 153.484375 500.664062 Z M 416.324219 342.710938 C 427.707031 342.710938 436.929688 351.929688 436.929688 363.3125 C 436.929688 373.265625 429.875 381.566406 420.488281 383.496094 L 436.617188 408.886719 L 427.570312 408.886719 L 411.710938 383.914062 L 404.214844 383.914062 L 404.214844 408.886719 L 396.347656 408.886719 L 396.347656 342.710938 Z M 229.128906 419.5 L 208.414062 354.402344 L 187.574219 419.5 Z M 383.234375 342.710938 L 383.234375 350.339844 L 354.890625 350.339844 L 354.890625 371.742188 L 378.242188 371.742188 L 378.242188 379.371094 L 354.890625 379.371094 L 354.890625 401.257812 L 383.234375 401.257812 L 383.234375 408.886719 L 347.023438 408.886719 L 347.023438 342.710938 Z M 277.101562 342.710938 L 277.101562 350.339844 L 248.757812 350.339844 L 248.757812 370.492188 L 271.480469 370.492188 L 271.480469 378.433594 L 248.757812 378.433594 L 248.757812 408.886719 L 240.890625 408.886719 L 240.890625 342.710938 Z M 334.539062 342.710938 L 334.539062 350.339844 L 316.308594 350.339844 L 316.308594 408.886719 L 308.441406 408.886719 L 308.441406 350.339844 L 290.210938 350.339844 L 290.210938 342.710938 Z M 286.839844 434.484375 L 286.839844 493.035156 L 312.6875 493.035156 L 312.6875 500.664062 L 278.972656 500.664062 L 278.972656 434.484375 Z M 337.410156 434.484375 L 337.410156 493.035156 L 363.257812 493.035156 L 363.257812 500.664062 L 329.542969 500.664062 L 329.542969 434.484375 Z M 404.214844 376.285156 L 416.324219 376.285156 C 423.492188 376.285156 429.296875 370.480469 429.296875 363.3125 C 429.296875 356.144531 423.492188 350.339844 416.324219 350.339844 L 404.214844 350.339844 Z M 385.296875 495.792969 C 385.296875 498.828125 382.835938 501.289062 379.800781 501.289062 C 376.769531 501.289062 374.308594 498.828125 374.308594 495.792969 C 374.308594 492.761719 376.769531 490.300781 379.800781 490.300781 C 382.835938 490.300781 385.296875 492.761719 385.296875 495.792969 Z M 385.296875 495.792969 "/></symbol>
-<symbol id="serum" viewBox="0 0 130 260">
-<ellipse cx="65" cy="252" rx="56" ry="6" fill="#000" opacity=".16"/>
-<ellipse cx="65" cy="246" rx="52" ry="10" fill="url(#oxglow)"/>
-<path d="M48 18a17 17 0 0 1 34 0v58H48z" fill="url(#blk)"/>
-<rect x="53" y="16" width="4" height="52" rx="2" fill="#fff" opacity=".25"/>
-<rect x="40" y="74" width="50" height="30" rx="4" fill="url(#blk)"/>
-<rect x="50" y="102" width="30" height="14" fill="#cfcac2" opacity=".7"/>
-<rect x="12" y="112" width="106" height="138" rx="12" fill="url(#glass)" stroke="#b9b3aa" stroke-width="1.2"/>
-<rect x="19" y="130" width="92" height="113" rx="7" fill="url(#ox)"/>
-<rect x="62" y="104" width="6" height="134" rx="3" fill="#fff" opacity=".18"/>
-<rect x="20" y="120" width="6" height="118" rx="3" fill="#fff" opacity=".55"/>
-<rect x="104" y="124" width="3" height="110" rx="1.5" fill="#fff" opacity=".35"/>
-<use href="#logo" x="33" y="150" width="64" height="36" style="color:#F4F1EA"/>
-<text x="65" y="208" text-anchor="middle" font-family="Cormorant Garamond,serif" font-style="italic" font-size="15" fill="#F4F1EA">Serum</text>
-</symbol>
-<symbol id="gel" viewBox="0 0 150 320">
-<ellipse cx="75" cy="312" rx="66" ry="7" fill="#000" opacity=".16"/>
-<rect x="56" y="8" width="38" height="16" rx="3" fill="url(#blk)"/>
-<rect x="88" y="10" width="40" height="10" rx="3" fill="url(#blk)"/>
-<rect x="68" y="22" width="14" height="34" fill="url(#blk)"/>
-<rect x="50" y="54" width="50" height="34" rx="5" fill="url(#blk)"/>
-<rect x="56" y="58" width="5" height="26" rx="2.5" fill="#fff" opacity=".22"/>
-<rect x="12" y="86" width="126" height="222" rx="14" fill="url(#glass)" stroke="#b9b3aa" stroke-width="1.2"/>
-<rect x="19" y="102" width="112" height="198" rx="9" fill="url(#gelg)"/>
-<rect x="19" y="102" width="112" height="198" rx="9" fill="url(#shim)"/>
-<rect x="72" y="88" width="6" height="200" rx="3" fill="#fff" opacity=".2"/>
-<rect x="22" y="96" width="7" height="200" rx="3.5" fill="#fff" opacity=".6"/>
-<use href="#logo" x="38" y="140" width="74" height="42" style="color:#0F0F0F"/>
-<text x="75" y="206" text-anchor="middle" font-family="Cormorant Garamond,serif" font-style="italic" font-size="16" fill="#0F0F0F">Gel Cleanser</text>
-</symbol>
-<symbol id="jar" viewBox="0 0 200 160">
-<ellipse cx="100" cy="153" rx="88" ry="6" fill="#000" opacity=".14"/>
-<rect x="22" y="56" width="156" height="92" rx="14" fill="url(#glass)" stroke="#b9b3aa" stroke-width="1.2"/>
-<rect x="30" y="70" width="140" height="70" rx="9" fill="url(#cream)"/>
-<path d="M30 74q20-10 35 0t35 0 35 0 35 0v6H30z" fill="#fff"/>
-<rect x="16" y="22" width="168" height="40" rx="8" fill="url(#blk)"/>
-<rect x="26" y="28" width="70" height="4" rx="2" fill="#fff" opacity=".22"/>
-<use href="#logo" x="70" y="84" width="60" height="34" style="color:#0F0F0F"/>
-<text x="100" y="132" text-anchor="middle" font-family="Cormorant Garamond,serif" font-style="italic" font-size="12" fill="#0F0F0F">Night Barrier Cream</text>
-</symbol>
-<symbol id="box" viewBox="0 0 260 240">
-<ellipse cx="130" cy="230" rx="118" ry="9" fill="#000" opacity=".2"/>
-<path d="M20 70l110-40 110 40v130l-110 26-110-26z" fill="#151515"/>
-<path d="M20 70l110 30 110-30-110-40z" fill="#333"/>
-<path d="M130 100v126l110-26V70z" fill="#0A0A0A"/>
-<g transform="skewY(14) translate(0 -36)"><use href="#logo" x="39" y="130.6" width="70" height="39.6" style="color:#fff"/></g>
-<rect x="150" y="128" width="62" height="3" fill="#7a2231" transform="skewY(-14) translate(0 92)"/>
-</symbol>
-<symbol id="card" viewBox="0 0 150 200">
-<rect x="4" y="6" width="142" height="190" rx="4" fill="#000" opacity=".25"/>
-<rect x="0" y="0" width="142" height="190" rx="4" fill="url(#paper)"/>
-<text x="71" y="48" text-anchor="middle" font-family="Jost,sans-serif" font-size="22" fill="#0F0F0F">Your early</text>
-<text x="71" y="72" text-anchor="middle" font-family="Jost,sans-serif" font-size="22" fill="#0F0F0F">ritual</text>
-<rect x="61" y="84" width="20" height="1.5" fill="#5A1420"/>
-<g font-family="Manrope,sans-serif" font-size="8" fill="#555"><text x="16" y="110">AM  Cleanser · Serum · SPF</text><text x="16" y="126">PM  Cleanser · Serum · Cream</text></g>
-<use href="#logo" x="51" y="154.9" width="40" height="22.6" style="color:#0F0F0F"/>
-</symbol>
-<symbol id="thanks" viewBox="0 0 170 120">
-<rect x="4" y="5" width="162" height="112" rx="4" fill="#000" opacity=".25"/>
-<rect x="0" y="0" width="162" height="112" rx="4" fill="#0F0F0F"/>
-<rect x="0" y="0" width="162" height="4" fill="#7a2231"/>
-<text x="81" y="50" text-anchor="middle" font-family="Jost,sans-serif" font-size="26" fill="#F4F1EA">Shukriya</text>
-<text x="81" y="72" text-anchor="middle" font-family="Manrope,sans-serif" font-size="8" fill="#B9B4AC">aapka ritual aaj se shuru</text>
-<use href="#logo" x="61" y="82.9" width="40" height="22.6" style="color:#fff"/>
-</symbol>
-<symbol id="pnote" viewBox="0 0 110 70">
-<rect x="3" y="4" width="105" height="64" rx="3" fill="#000" opacity=".2"/>
-<rect x="0" y="0" width="105" height="64" rx="3" fill="#fff"/>
-<text x="10" y="20" font-family="Manrope,sans-serif" font-weight="700" font-size="8" fill="#0F0F0F">Patch test pehle</text>
-<rect x="10" y="28" width="80" height="3" rx="1.5" fill="#DAD5CC"/><rect x="10" y="36" width="70" height="3" rx="1.5" fill="#DAD5CC"/><rect x="10" y="44" width="60" height="3" rx="1.5" fill="#DAD5CC"/>
-</symbol>
-<symbol id="seal" viewBox="0 0 60 60"><circle cx="30" cy="30" r="28" fill="#5A1420"/><circle cx="30" cy="30" r="23" fill="none" stroke="#fff" stroke-opacity=".6"/><use href="#logo" x="15" y="21.5" width="30" height="17" style="color:#fff"/></symbol>
-<symbol id="kit" viewBox="0 0 640 460">
-<ellipse cx="320" cy="440" rx="300" ry="16" fill="#000" opacity=".35"/>
-<path d="M70 40h500l-20 180H90z" fill="#0A0A0A"/>
-<path d="M84 52h472l-17 158H101z" fill="url(#lidin)"/>
-<use href="#logo" x="115" y="73.6" width="110" height="62.2" style="color:#fff" opacity=".95"/>
-<text x="170" y="160" text-anchor="middle" font-family="Cormorant Garamond,serif" font-style="italic" font-size="15" fill="#9a958d">the early ritual</text>
-<path d="M60 250L100 205h440l40 45z" fill="url(#tray)"/>
-<path d="M60 250L100 205l30 45z" fill="url(#tissue)" opacity=".95"/>
-<path d="M580 250L540 205l-30 45z" fill="url(#tissue)" opacity=".95"/>
-<path d="M60 250h520v160a12 12 0 0 1-12 12H72a12 12 0 0 1-12-12z" fill="#111"/>
-<path d="M60 250h520v6H60z" fill="#2a2a2a"/>
-<rect x="60" y="300" width="520" height="2" fill="#7a2231"/>
-<use href="#logo" x="265" y="325.6" width="110" height="62.2" style="color:#fff"/>
-<ellipse cx="274" cy="248" rx="48" ry="7" fill="#000" opacity=".2"/>
-<ellipse cx="372" cy="247" rx="42" ry="6" fill="#000" opacity=".25"/>
-<use href="#gel" x="228" y="56" width="92" height="196"/>
-<use href="#serum" x="330" y="86" width="84" height="168"/>
-<ellipse cx="475" cy="246" rx="52" ry="7" fill="#000" opacity=".22"/><use href="#jar" x="420" y="160" width="110" height="88"/>
-<g transform="translate(24 270) rotate(-8)"><use href="#card" width="120" height="160"/></g>
-<g transform="translate(470 330) rotate(6)"><use href="#thanks" width="150" height="106"/></g>
-<use href="#seal" x="540" y="300" width="40" height="40"/>
-</symbol>
-<symbol id="tube" viewBox="0 0 90 240">
-<ellipse cx="45" cy="233" rx="34" ry="6" fill="#000" opacity=".2"/>
-<path d="M14 18h62l-6 168H20z" fill="url(#cream)" stroke="#cfcac2"/>
-<rect x="10" y="8" width="70" height="14" rx="3" fill="#cfcac2"/>
-<rect x="22" y="184" width="46" height="46" rx="6" fill="url(#blk)"/>
-<use href="#logo" x="27" y="74.8" width="36" height="20.4" style="color:#0F0F0F"/>
-<text x="45" y="112" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="700" font-size="10" fill="#0F0F0F">SPF 50</text>
-</symbol>
-<symbol id="mailer" viewBox="0 0 200 150">
-<ellipse cx="100" cy="140" rx="90" ry="7" fill="#000" opacity=".3"/>
-<path d="M15 50l85-30 85 30v70l-85 20-85-20z" fill="#151515"/>
-<path d="M15 50l85 22 85-22-85-30z" fill="#333"/>
-<path d="M100 72v68l85-20V50z" fill="#0A0A0A"/>
-<use href="#seal" x="40" y="78" width="30" height="30"/>
-</symbol>
 </svg>
 
 <header>
-<div class="mark"><svg viewBox="0 0 287.4 162.6" width="62" height="35" role="img" aria-label="After All"><use href="#logo"/></svg><small>Launch plan · update 26 Dec 2026</small></div>
+<div class="mark"><svg viewBox="0 0 287.4 162.6" width="62" height="35" role="img" aria-label="After All"><use href="#logo"/></svg><small>Launch plan · status 29 Dec 2026</small></div>
 <div class="sp"></div>
-<span id="count">1 / 22</span>
+<span id="count">1 / 17</span>
 </header>
 
 <main class="deck" id="deck">
 <section class="slide" aria-label="Title"><div class="in">
 <div>
-<span class="tag">Team ke liye · update 26 Dec 2026</span>
-<h1 style="margin-top:14px">Naya plan: hero serum, launch March 2027</h1>
-<p class="lead">24 December ko plan badla. Ab hum bilkul naya product bana rahe hain, aur tab tak sirf apni journey dikhayenge.</p>
-<p class="note">Look: theme direction "Clear Glass" (saaf kaanch), abhi discussion me hai. Brand theme 1 Jan ko final hoga.</p>
+<span class="tag">Team aur partners ke liye · status 29 Dec 2026</span>
+<h1 style="margin-top:14px">After All: abhi hum kahan hain</h1>
+<p class="lead">Naam, logo aur brand theme final. Kit ka design taiyar. Ab formula, testing aur March 2027 ka launch.</p>
 <button class="cta" data-play><svg viewBox="0 0 20 20" width="18" height="18"><path d="M5 3l12 7-12 7z" fill="currentColor"/></svg>Awaaz ke saath shuru karein</button>
 </div>
-<div class="pic"><svg viewBox="0 0 520 440" role="img" aria-label="Oxblood serum aur gel cleanser, saaf kaanch ki bottles">
-<ellipse cx="300" cy="200" rx="230" ry="190" fill="url(#glow)"/>
-<rect x="40" y="370" width="440" height="44" rx="6" fill="var(--soft)"/>
-<rect x="40" y="362" width="440" height="12" rx="5" fill="var(--panel)"/>
-<use href="#gel" x="96" y="82" width="140" height="298"/>
-<use href="#serum" x="262" y="122" width="130" height="260"/>
-<use href="#jar" x="366" y="250" width="130" height="104" opacity=".45"/>
-</svg></div>
+<div><img class="ph" src="img/three-dark.jpg" alt="After All ke teen product: gel cleanser, serum, night cream"></div>
 </div></section>
 
-<section class="slide" aria-label="Kya badla"><div class="in">
+<section class="slide" aria-label="Abhi kahan hain"><div class="in wide">
 <div>
-<h2>24 December ko kya badla</h2>
-<p class="lead">Jaldi launch se behtar hai sahi product. Isliye date aage, product naya.</p>
-<p class="note">Purana plan 5–8 Dec ka tha: 1 Jan ko Bar + Serum kit.</p>
-</div>
-<div class="cmp">
-<div>Pehle</div><div>Ab</div>
-<div class="old">Launch 1 January 2027</div><div>Public launch March 2027 ke aakhir tak</div>
-<div class="old">Cleansing soap bar</div><div>Bar hata diya, naya gel cleanser</div>
-<div class="old">Tested purana serum</div><div>Naya hero serum, naye tests</div>
-<div class="old">Company tay nahi</div><div>Afterall India Pvt Ltd ban rahi hai</div>
-<div class="old">Launch se pehle product dikhana</div><div>Sirf journey marketing, product chhupa</div>
-</div>
-</div></section>
-
-<section class="slide" aria-label="Kyun badla"><div class="in wide">
-<div>
-<h2>Humne ye kyun badla</h2>
-<p class="lead">Har badlav ke peeche team ki soch, investors ke liye.</p>
-<div class="cards why">
-<div class="card"><h3>Soap ki jagah gel cleanser</h3><p>Soap kitna bhi premium ho, bathroom me ek baar use ke baad "saabun" hi lagta hai. Premium keemat par soap nahi bikta. Gel cleanser shuru se aakhir tak premium dikhta hai.</p></div>
-<div class="card"><h3>Apni nayi serum recipe</h3><p>Labs me ready base mix hote hain, recipe lagbhag tay hoti hai, to wahi serum koi bhi bana sakta hai. Hum apni recipe bana rahe hain, taaki poora combination hamara ho. Nariyal pani ka base isliye, kyunki log ise pehle se jaante aur bharosa karte hain: Apple logo ki tarah ye hamein logon ke mann me alag jagah deta hai. Nariyal pani akela naya nahi (market me ek coconut-water range hai), isliye ye sach me base hoga. Aur additions par research jaari.</p></div>
-<div class="card"><h3>Oxblood rang</h3><p>Gaalon par halka gulabi tone women ko pasand hai. Brand story: purani wine ki tarah, samay ke saath aur behtar. Laal rang wale serum aur bhi hain, isliye ye kahani hamein apni banani hai.</p></div>
-<div class="card"><h3>Launch March ke aakhir tak</h3><p>Naya product itni jaldi na ban sakta hai, na test ho sakta hai. Jaldi launch se behtar hai sahi product.</p></div>
-<div class="card"><h3>Nayi Pvt Ltd company</h3><p>Agar brand chal pada (10% chance bhi), to baad me pachhtana na pade ki purane naam par chalaya. Nayi company aur trademark: kam kharcha, mazboot neev.</p></div>
+<h2>Ek nazar me: kya ho gaya, kya chal raha hai, aage kya</h2>
+<div class="status">
+<div class="done"><h3>Ho gaya</h3><ul>
+<li>Naam AFTER ALL + logo final, trademark ke liye bheje</li>
+<li>Brand theme "The Line" final (27 Dec)</li>
+<li>Poori brand kit + 3D kit approve</li>
+<li>Domain afterallindia.com, official email</li>
+<li>Competitor research: d'you aur Be Clinical tay</li>
+<li>Customer tay: 28–40 ki women</li>
+<li>Staff ke liye 10 sawalon ka form taiyar</li>
+</ul></div>
+<div class="now"><h3>Chal raha hai</h3><ul>
+<li>Afterall India Pvt Ltd ban rahi hai</li>
+<li>Trademark application no. ka intezaar</li>
+<li>Staff 25 women se baat karegi</li>
+<li>Serum aur cleanser ka formula (Dr. Sharma ki unit)</li>
+<li>Price ki research</li>
+</ul></div>
+<div class="next"><h3>Aage</h3><ul>
+<li>1 Jan: journey marketing shuru</li>
+<li>20 Jan: formulated product testing ke liye</li>
+<li>10–20 logon par 15–20 din trial</li>
+<li>Feb: stability, challenge, patch test</li>
+<li>March end: public launch</li>
+</ul></div>
 </div>
 </div>
 </div></section>
 
-<section class="slide" aria-label="Seekh"><div class="in wide">
+<section class="slide" aria-label="Kya badla aur kyun"><div class="in wide">
 <div>
-<h2>Humne kya seekha, aur apne brand par kaise lagaya</h2>
-<p class="lead">Marketing ki seekh se hi hamari positioning bani. Isi wajah se upar wale faisle liye.</p>
-<div class="cmp lessons">
-<div>Seekh</div><div>After All me kaise lagaya</div>
-<div>Positioning = customer ke mann me brand ki jagah. Ye sirf daam nahi hai.</div><div>Apni recipe, nariyal pani ka base, oxblood rang: taaki mann me alag jagah bane.</div>
-<div>Do raste hote hain: sabse sasta, ya sabse alag. Ek soch-samajh kar chuno.</div><div>Humne "alag" chuna. Na sasta segment, na beech wala.</div>
-<div>Agar customer ko value daam se zyada lage, to mehenga hona rukawat nahi.</div><div>Kit, unboxing, ritual guide aur thank-you card: har pal me value ka ehsaas.</div>
-<div>Zaroorat aur maang alag hain. Zaroorat sabko hai, maang hamare brand ki banani hai.</div><div>Launch se pehle journey marketing aur 1,000 logon ki waitlist: maang ka asli test.</div>
-<div>Baat ka tarika: pehle dhyan kheecho, phir pareshani bolo, phir hal dikhao.</div><div>Journey content aur launch message isi kram me banenge.</div>
-<div>Sirf apni pasand par mat banao, customer se check karo.</div><div>Plan me joda: formula pakka hone se pehle hamari staff 28–40 saal ki 25 women se 10 sawal poochegi. Phir sample par 10–20 logon ka 15–20 din trial.</div>
+<h2>24 Dec ko plan badla: kya, aur kyun</h2>
+<div class="cmp3">
+<div>Pehle</div><div>Ab</div><div>Kyun</div>
+<div class="old">Soap bar</div><div>Gel cleanser</div><div>Soap ek baar use ke baad premium nahi dikhta. Gel shuru se aakhir tak premium.</div>
+<div class="old">Ready serum</div><div>Apni nayi recipe, nariyal pani ka base, oxblood rang</div><div>Lab ke ready base koi bhi bana sakta hai. Poora combination hamara ho. Nariyal pani par log pehle se bharosa karte hain.</div>
+<div class="old">Launch 1 Jan</div><div>Launch March 2027 end</div><div>Naya product itni jaldi na ban sakta hai, na test ho sakta hai.</div>
+<div class="old">Purani firm</div><div>Afterall India Pvt Ltd</div><div>Brand chal pada to pachhtava na ho. Kam kharch me mazboot neev.</div>
+<div class="old">Product pehle dikhana</div><div>Launch tak sirf journey</div><div>Log khud poochhein "kya bana rahe ho".</div>
 </div>
 </div>
 </div></section>
 
-<section class="slide" aria-label="Idea"><div class="in">
+<section class="slide" aria-label="Brand theme"><div class="in">
 <div>
-<h2>Hum "ek aur serum" nahi bechenge. Hum ek ritual bechenge.</h2>
-<p class="lead">Ageing ke pehle nishaan aate hi shuru karne wala ek simple roz ka routine. Ye soch naye plan me bhi wahi hai.</p>
+<span class="tag ok">Final · 27 Dec 2026</span>
+<h2 style="margin-top:12px">Brand theme: "The Line"</h2>
 <ul class="plain">
-<li><b>Subah:</b> glow aur protection</li>
-<li><b>Raat:</b> repair</li>
-<li>Ek universal kit, sab skin types ke liye</li>
-<li>Sirf online, premium feel</li>
+<li>Logo ki line har pack ko beech se baantti hai: upar ink black, neeche oxblood.</li>
+<li>Logo theek us jod par baithta hai. Line har product par ek hi height par, to teeno ek parivaar dikhte hain.</li>
+<li>Dhakkan uthe to upar "AFTER", neeche "ALL" reh jaata hai.</li>
 </ul>
+<div class="sws"><span><i style="background:#1B1815"></i>Ink</span><span><i style="background:#651B20"></i>Oxblood</span><span><i style="background:#F5EFE7"></i>Bone</span></div>
+<p class="note">Oxblood: purani wine ki tarah, samay ke saath behtar. Ye brand ki kahani hai, skin par asar ka daava nahi.</p>
 </div>
-<div class="pic"><svg viewBox="0 0 440 360" role="img" aria-label="Subah aur raat ka ritual">
-<path d="M40 180a180 180 0 0 1 360 0z" fill="url(#sun)"/>
-<path d="M40 180a180 180 0 0 0 360 0z" fill="var(--ink)"/>
-<circle cx="300" cy="250" r="26" fill="var(--bg)"/><circle cx="312" cy="242" r="24" fill="var(--ink)"/>
-<text x="220" y="120" text-anchor="middle" font-family="Jost,sans-serif" font-size="40" fill="#fff">Subah</text>
-<text x="220" y="150" text-anchor="middle" font-family="Manrope,sans-serif" font-size="15" fill="#fff">glow + protection</text>
-<text x="180" y="250" text-anchor="middle" font-family="Jost,sans-serif" font-size="40" fill="var(--bg)">Raat</text>
-<text x="180" y="278" text-anchor="middle" font-family="Manrope,sans-serif" font-size="15" fill="var(--bg)">repair</text>
-</svg></div>
+<div><img class="ph" src="img/three.jpg" alt="The Line theme me teeno product"></div>
 </div></section>
 
-<section class="slide" aria-label="Product"><div class="in wide">
+<section class="slide" aria-label="Teen product"><div class="in wide">
 <div>
-<h2>Product: pehle jaise teen step, soap ki jagah gel cleanser</h2>
-<div class="cards">
-<div class="card"><svg viewBox="0 0 150 320"><use href="#gel"/></svg><h3>Step 1: Gel Cleanser</h3><p>Soap bar ki jagah. Gehri safai, jel jaisa, ungli par chamak. Ingredients tay honge.</p><span class="tag wip">Naya · formula baaki</span></div>
-<div class="card"><svg viewBox="0 0 130 260"><use href="#serum"/></svg><h3>Step 2: Hero Serum</h3><p>Vitamin C + Salicylic + Hyaluronic + Glutathione, nariyal pani ka base, oxblood rang.</p><span class="tag wip">Naya formula · tests baaki</span></div>
-<div class="card"><svg viewBox="0 0 200 160"><use href="#jar"/></svg><h3>Step 3: Night Cream</h3><p>Ceramides, Squalane, Peptide ya Cica. Barrier repair.</p><span class="tag wip">Discussion me · launch timing</span></div>
-<div class="card"><svg viewBox="0 0 90 240"><use href="#tube"/></svg><h3>Apna SPF 50 PA++++</h3><p>Launch par third-party sunscreen recommend karenge.</p><span class="tag next">Launch ke kuch mahine baad</span></div>
+<h2>Teen product, ek ritual</h2>
+<div class="trio">
+<figure><img src="img/cleanser.jpg" alt="Gel cleanser"><figcaption><b>1. Gel Cleanser · 150 ml</b>Soap ki jagah. Gehri safai, gel jaisa, ungli par chamak. Ingredients Dr. Sharma tay karenge.</figcaption></figure>
+<figure><img src="img/serum.jpg" alt="Hero serum"><figcaption><b>2. Hero Serum · 30 ml</b>Launch ka hero. Agli slide me detail.</figcaption></figure>
+<figure><img src="img/cream.jpg" alt="Night cream"><figcaption><b>3. Night Cream · 50 g</b>Barrier repair. Kit me rahegi; launch timing discussion me.</figcaption></figure>
 </div>
+<p class="note" style="margin-top:10px">Tasveerein 3D design hain, asli photo nahi. Sizes namune ke hain; unit confirm karegi. Teeno Dr. Sharma ki unit me banenge.</p>
 </div>
 </div></section>
 
@@ -397,179 +275,98 @@ footer{border-top:1px solid var(--line);padding:10px max(4vw,16px) 12px;backgrou
 <h2 style="margin-top:12px">Hero serum: char actives, nariyal pani ka base</h2>
 <div class="ing">
 <div><b>Vitamin C</b><span>Glow aur even tone</span></div>
-<div><b>Salicylic acid</b><span>Pores saaf rakhne ke liye</span></div>
-<div><b>Hyaluronic acid</b><span>Nami (hydration)</span></div>
-<div><b>Glutathione</b><span>Support active, hero claim nahi</span></div>
+<div><b>Salicylic acid</b><span>Pores saaf</span></div>
+<div><b>Hyaluronic acid</b><span>Nami</span></div>
+<div><b>Glutathione</b><span>Support, hero claim nahi</span></div>
 </div>
-<div class="sw"><i style="background:#D3EAE6"></i><span><b>Base:</b> saada pani nahi, nariyal pani (coconut water). Dr. Sharma ise formula me lene ko taiyar hain.</span></div>
-<div class="sw"><i style="background:#5A1420"></i><span><b>Serum ka rang:</b> oxblood, gehra laal</span></div>
-<p class="note" style="margin-top:10px">Naya formula hai, isliye stability, preservative (challenge) aur patch test dobara honge. Final rang Dr. Sharma ki unit ke formula se tay hoga.</p>
+<p><b>Base:</b> saada pani nahi, nariyal pani. <span class="tag ok">Dr. Sharma ne maana</span></p>
+<p><b>Rang:</b> oxblood. Gaalon par halka gulabi tone aur brand ki kahani.</p>
+<p class="note">Naya formula hai, isliye stability, challenge aur patch test honge.</p>
 </div>
-<div class="pic"><svg viewBox="0 0 360 400" role="img" aria-label="Oxblood serum ki dropper bottle">
-<ellipse cx="180" cy="210" rx="170" ry="180" fill="url(#oxglow)"/>
-<rect x="30" y="352" width="300" height="34" rx="6" fill="var(--soft)"/>
-<use href="#serum" x="95" y="60" width="170" height="300"/>
-<path d="M300 300c0-14 12-28 12-28s12 14 12 28a12 12 0 0 1-24 0z" fill="url(#ox)"/>
-</svg></div>
+<div><img class="ph" src="img/serum-carton.jpg" alt="Hero serum carton ke saath"></div>
 </div></section>
 
-<section class="slide" aria-label="Cleanser"><div class="in">
+<section class="slide studio" aria-label="Kit"><div class="in kitin">
 <div>
-<span class="tag">Serum ke saath</span>
-<h2 style="margin-top:12px">Gel cleanser: gehri safai, saaf kaanch me</h2>
+<span class="tag ok">Design approve · 27 Dec</span>
+<h2 style="margin-top:12px">Kit: kholte hi ritual saamne</h2>
 <ul class="plain">
-<li>Liquid, jel jaisa dikhega, ungli par chamakdaar (shimmer)</li>
-<li>Kaam: gehri safai, skin ko rookha kiye bina</li>
-<li>Ingredients abhi tay nahi hue</li>
-<li>Dono products Dr. Abhishek Sharma ki unit me banenge</li>
+<li>Bahar parcel box, andar oxblood tissue aur seal</li>
+<li>Kit box: dhakkan par AFTER, base par ALL, teeno product apni jagah</li>
+<li>Ritual guide (subah aur raat ke steps) aur thank-you card</li>
+<li><span class="tag wip">Sujhaav</span> face cloth, cream spatula, first-batch card</li>
 </ul>
-<p><span class="tag wip">Discussion me</span> Night cream launch me hogi ya nahi, kit me kya-kya, aur price.</p>
+<p class="note">Poora 3D model alag link par hai.</p>
 </div>
-<div class="pic"><svg viewBox="0 0 400 400" role="img" aria-label="Gel cleanser pump bottle aur night cream jar">
-<ellipse cx="200" cy="200" rx="190" ry="180" fill="url(#glow)"/>
-<rect x="20" y="356" width="360" height="32" rx="6" fill="var(--soft)"/>
-<use href="#gel" x="60" y="40" width="160" height="320"/>
-<use href="#jar" x="226" y="238" width="150" height="120" opacity=".5"/>
-<text x="301" y="226" text-anchor="middle" font-family="Manrope,sans-serif" font-size="13" fill="var(--mute)">Night cream: discussion me</text>
-</svg></div>
+<div><img class="ph" src="img/kit-open.jpg" alt="Khuli kit, teeno product tray me"></div>
 </div></section>
 
-<section class="slide" aria-label="Ritual"><div class="in">
+<section class="slide" aria-label="Unboxing"><div class="in wide">
 <div>
-<h2>Ritual itna simple ki roz ho sake</h2>
-<div class="two">
-<div><b>Subah (AM)</b><ol class="steps"><li><span>1</span>Gel Cleanser</li><li><span>2</span>Serum</li><li><span>3</span>SPF 50</li></ol></div>
-<div><b>Raat (PM)</b><ol class="steps"><li><span>1</span>Gel Cleanser</li><li><span>2</span>Serum</li><li><span>3</span>Night Cream (agar launch me)</li></ol></div>
+<h2>Unboxing: 6 pal</h2>
+<div class="ub">
+<figure><img src="img/unbox-1.jpg" alt=""><figcaption><b>1</b> Parcel ghar pahuncha</figcaption></figure>
+<figure><img src="img/unbox-2.jpg" alt=""><figcaption><b>2</b> Box khula, andar tissue</figcaption></figure>
+<figure><img src="img/unbox-3.jpg" alt=""><figcaption><b>3</b> Tissue, seal aur cards</figcaption></figure>
+<figure><img src="img/unbox-4.jpg" alt=""><figcaption><b>4</b> Tissue khula, kit box saamne</figcaption></figure>
+<figure><img src="img/unbox-5.jpg" alt=""><figcaption><b>5</b> Dhakkan utha, teeno product</figcaption></figure>
+<figure><img src="img/unbox-6.jpg" alt=""><figcaption><b>6</b> Kit ki har cheez</figcaption></figure>
 </div>
-<p class="note" style="margin-top:14px">SPF ke liye launch par kisi achhe brand ka naam suggest karenge. Box me patch test note. Sensitive skin: serum ek din chhod kar.</p>
-</div>
-<div class="pic"><svg viewBox="0 0 460 360" role="img" aria-label="Teen steps: cleanser, serum, night cream">
-<rect x="20" y="320" width="420" height="30" rx="6" fill="var(--soft)"/>
-<use href="#gel" x="40" y="60" width="120" height="256"/>
-<use href="#serum" x="180" y="110" width="104" height="208"/>
-<use href="#jar" x="300" y="210" width="140" height="112" opacity=".55"/>
-<g font-family="Manrope,sans-serif" font-weight="700" font-size="16" fill="var(--acc-ink)"><text x="100" y="48" text-anchor="middle">1</text><text x="232" y="98" text-anchor="middle">2</text><text x="370" y="200" text-anchor="middle">3</text></g>
-</svg></div>
-</div></section>
-
-<section class="slide studio" aria-label="Kit ka vision"><div class="in kitin">
-<div>
-<span class="tag">Concept · discussion me · final design Ram banayenge</span>
-<h2 style="margin-top:12px">Kit aisi dikhegi: gift jaisi, dawai ke dibbe jaisi nahi</h2>
-<p class="lead">Kaala box, ek patli oxblood line. Dhakkan kholte hi oxblood tissue, aur tray me products apni jagah par.</p>
-<ul class="plain">
-<li>Tray me teeno: Gel Cleanser, Hero Serum aur Night Cream.</li>
-<li>Kit me kya-kya rahega, aakhri faisla team ka (discussion me).</li>
-<li>Sabse upar ritual guide aur thank-you card.</li>
-<li>Bahar brand ki seal: pehli nazar me brand yaad rahe.</li>
-</ul>
-</div>
-<div class="pic"><svg viewBox="0 0 640 460" role="img" aria-label="Khuli hui kit: box, cleanser, serum, cards"><use href="#kit"/></svg></div>
-</div></section>
-
-<section class="slide studio" aria-label="Kit me kya hoga"><div class="in wide">
-<div>
-<h2>Kit me kya-kya hoga <span class="tag wip" style="vertical-align:middle">Proposal · discussion me</span></h2>
-<div class="items">
-<div class="it"><svg viewBox="0 0 260 240"><use href="#box"/></svg><b>Kaala box + sleeve</b><span>Patli oxblood line. Rigid ya premium folding box, quote dekhkar.</span></div>
-<div class="it"><svg viewBox="0 0 150 320"><use href="#gel"/></svg><b>Gel Cleanser</b><span>Saaf bottle, taaki chamakdaar gel dikhe. Pump ke saath.</span></div>
-<div class="it"><svg viewBox="0 0 130 260"><use href="#serum"/></svg><b>Hero Serum</b><span>Dropper bottle, oxblood rang. Actives roshni se bigdein to UV-filter glass.</span></div>
-<div class="it"><svg viewBox="0 0 150 200"><use href="#card"/></svg><b>Ritual guide card</b><span>Subah aur raat ke steps, ek nazar me.</span></div>
-<div class="it"><svg viewBox="0 0 170 120"><use href="#thanks"/></svg><b>Thank-you card</b><span>Team ki taraf se note + WhatsApp QR repeat order ke liye.</span></div>
-<div class="it"><svg viewBox="0 0 110 70"><use href="#pnote"/></svg><b>Patch test + sunscreen note</b><span>Safety aur SPF ki salah.</span></div>
-<div class="it"><svg viewBox="0 0 60 60"><use href="#seal"/></svg><b>Oxblood tissue + seal</b><span>Kholne ka pal khaas lage.</span></div>
-<div class="it"><svg viewBox="0 0 200 160"><use href="#jar"/></svg><b>Night Cream</b><span>Barrier repair, step 3. Launch timing: discussion me.</span></div>
-</div>
-</div>
-</div></section>
-
-<section class="slide studio" aria-label="Cards"><div class="in">
-<div>
-<h2>Do cards jo customer se baat karenge</h2>
-<p class="lead">Ritual guide batata hai kya lagana hai. Thank-you card rishta banata hai aur agla order aasaan karta hai.</p>
-<p class="note">Cards par likha text sirf namuna hai. Final text claims check ke baad.</p>
-</div>
-<div class="paper">
-<div class="pc rit"><div class="pt">Your early ritual</div><i></i>
-<div class="pr"><b>Subah</b><span>1 Gel Cleanser se cleanse</span><span>2 Serum ki 2–3 boondein</span><span>3 Sunscreen SPF 50</span></div>
-<div class="pr"><b>Raat</b><span>1 Gel Cleanser se cleanse</span><span>2 Serum</span><span>3 Night Cream (agar ho)</span></div>
-<small>Pehle patch test karein. Sensitive skin: serum ek din chhod kar.</small>
-<div class="pb">After All</div></div>
-<div class="pc ty"><div class="pt">Shukriya.</div><p>Aapka ritual aaj se shuru. Roz thoda dhyan, aur skin khud batayegi.</p><div class="qr"></div><small>Refill ya sawal? Scan karke WhatsApp karein.</small><div class="pb">Team After All</div></div>
-</div>
-</div></section>
-
-<section class="slide studio" aria-label="Unboxing"><div class="in wide">
-<div>
-<h2>Unboxing: 4 pal jo customer video banaye</h2>
-<div class="journey">
-<div><svg viewBox="0 0 200 150"><use href="#mailer"/></svg><b>1. Ghar pahuncha</b><span>Kaala mailer box, oxblood seal.</span></div>
-<div><svg viewBox="0 0 260 240"><use href="#box"/></svg><b>2. Sleeve khiskayi</b><span>Andar kaala box.</span></div>
-<div><svg viewBox="0 0 200 120"><rect x="10" y="40" width="180" height="70" rx="6" fill="#111"/><path d="M10 40l20-25h140l20 25z" fill="url(#tissue)"/><path d="M60 15l40 25 40-25" fill="none" stroke="#fff" stroke-opacity=".35"/><use href="#seal" x="86" y="16" width="28" height="28"/></svg><b>3. Dhakkan khula</b><span>Oxblood tissue, seal todna.</span></div>
-<div><svg viewBox="0 0 640 460"><use href="#kit"/></svg><b>4. Ritual saamne</b><span>Cards upar, teeno products neeche.</span></div>
-</div>
-<p class="lead" style="margin-top:18px">Ye pal itna achha ho ki customer Instagram par daale. Yahi hamari free marketing hai.</p>
 </div>
 </div></section>
 
 <section class="slide" aria-label="Customer"><div class="in">
 <div>
-<span class="tag">Target tay · shehar test ke hisaab se badlenge</span>
+<span class="tag">Target tay</span>
 <h2 style="margin-top:12px">Hamara customer: 28–40 saal ki women</h2>
-<p>Ghar ki income ₹1 lakh/mahina ya zyada. Sirf working nahi, aisi sabhi women. Ageing ke pehle nishaan: dullness, dark spots, uneven tone, pehli fine lines.</p>
-<p><b>Kyun ye group:</b> lagbhag har naya brand Gen Z ke liye bana raha hai, 28–40 ki women par kam dhyan hai (team ki soch, customers se parkhenge). Inke paas premium par kharch ki taakat bhi hai.</p>
-<div class="chips"><span>Delhi NCR</span><span>Mumbai</span><span>Bengaluru</span><span>Pune</span><span>Hyderabad</span><span>Jaipur</span><span>Indore</span><span>Lucknow</span><span>Chandigarh</span><span>Ahmedabad</span><span style="border-style:dashed">+ Kolkata, Surat, Chennai</span><span style="border-style:dashed">+ 15 test shehar (Kanpur, Kochi, Nagpur...)</span></div>
-<p class="note">Website poore India ke liye khuli. Ads ka paisa sirf chune shehron par; jahan se order aayein, wo shehar agli list me. Dashed wale shehar test ke liye.</p>
+<p>Ghar ki income ₹1 lakh/mahina ya zyada, sirf working nahi, sabhi. Ageing ke pehle nishaan: dullness, daag, uneven tone, pehli fine lines.</p>
+<p><b>Kyun:</b> zyada naye brand Gen Z par hain; 28–40 par kam dhyan hai, aur inke paas premium ki taakat hai.</p>
+<div class="chips"><span>Delhi NCR</span><span>Mumbai</span><span>Bengaluru</span><span>Pune</span><span>Hyderabad</span><span>Jaipur</span><span>Indore</span><span>Lucknow</span><span>Chandigarh</span><span>Ahmedabad</span><span style="border-style:dashed">+ Kolkata, Surat, Chennai</span><span style="border-style:dashed">+ 15 test shehar</span></div>
+<p class="note">Website poore India ke liye. Ads sirf chune shehron me.</p>
 </div>
-<div class="pic" style="text-align:center"><div class="big" style="font-size:clamp(56px,7.5vw,104px)">~64 lakh</div><p class="lead" style="margin:10px auto 0">aisi women 28 shehron me (10 shehron me ~36 lakh)</p><p class="note">Andaza: UN aur sarkari data se, shehar-wise income data nahi mila.</p></div>
+<div class="pic" style="text-align:center"><div class="big" style="font-size:clamp(56px,7.5vw,104px)">~64 lakh</div><p class="lead" style="margin:10px auto 0">aisi women 28 shehron me</p><p class="note">Andaza, UN aur sarkari data se.</p></div>
 </div></section>
 
 <section class="slide" aria-label="Muqabla"><div class="in wide">
 <div>
-<span class="tag">Competitor research · poori detail alag presentation me</span>
-<h2 style="margin-top:12px">Market me hamara muqabla kaun hai</h2>
-<p class="lead">Do main competitor tay kiye. Hamara poora combination kisi ek brand me nahi mila.</p>
+<span class="tag">Poori detail alag video aur presentation me</span>
+<h2 style="margin-top:12px">Do main competitor: d'you aur Be Clinical</h2>
 <div class="cards why">
-<div class="card"><h3>d'you</h3><p>Hamari soch jaisa: ek alag serum (Hustle, ~₹3,200), paani ki jagah kudrati base. Isne dikhaya ki alag cheez ka premium daam chalta hai.</p></div>
-<div class="card"><h3>Be Clinical</h3><p>Poora brand ageing par, serum ~₹1,499–1,599. Customer ke mann me ye hamare bagal me khada hoga.</p></div>
-<div class="card" style="border-color:var(--acc)"><h3>Hamari khali jagah</h3><p>Dono ka dhyan badi umar par hai (35–65). 28–40 ki women par seedha dhyan kisi ka nahi.</p></div>
-<div class="card"><h3>Dhyan rakhna hai</h3><p>Nariyal pani ki range aur laal serum market me pehle se hain. d'you ki "embrace" line After All ke bhaav ke kareeb hai, hamari line alag hogi.</p></div>
+<div class="card"><h3>d'you</h3><p>Soch ka muqabla: ek alag serum (Hustle ~₹3,200), paani ki jagah kudrati base.</p></div>
+<div class="card"><h3>Be Clinical</h3><p>Zaroorat ka muqabla: poora brand ageing par, serum ~₹1,499–1,599.</p></div>
+<div class="card" style="border-color:var(--acc)"><h3>Hamari jagah</h3><p>Dono badi umar par (35–65). 28–40 par seedha dhyan kisi ka nahi.</p></div>
+<div class="card"><h3>Seekh</h3><p>Sirf mehenga hona kaafi nahi. Business repeat customer se banega.</p></div>
 </div>
-<p class="note" style="margin-top:14px">Seekh: sirf mehenga hona kaafi nahi. Jo premium brand gire, unke customer dobara nahi laute.</p>
 </div>
 </div></section>
 
-<section class="slide" aria-label="Look"><div class="in">
+<section class="slide" aria-label="Price"><div class="in">
 <div>
-<h2>Chhota budget, lekin bada aur premium dikhna hai</h2>
-<p><b>Is deck ka look: "Clear Glass" (saaf kaanch).</b> Product khud rang hai: oxblood serum, chamakdaar gel, safed cream. Logo kaala. <span class="tag wip">Theme discussion me · 1 Jan ko final</span></p>
-<p>Benchmark: Nykaa Luxe, Sephora. Pharmacy jaisa look nahi. Paisa packaging aur photos/videos par lagega, bheed wale ads par nahi.</p>
-<div class="two">
-<div><b>Ye words bolenge</b><ul class="plain"><li>signs of ageing</li><li>glow</li><li>even tone</li><li>barrier repair</li></ul></div>
-<div><b>Ye kabhi nahi</b><ul class="plain"><li class="no">reverse ageing</li><li class="no">fairness</li><li class="no">whitening</li><li class="no">wrinkles gayab</li></ul></div>
+<span class="tag wip">Research jaari · final nahi</span>
+<h2 style="margin-top:12px">Price: premium, apni alag jagah</h2>
+<p class="lead">Na sasta, na beech wala. Customer daam se nahi, product ki wajah se khareede.</p>
+<p><b>Rule:</b> MRP lagbhag lagat ka 4–5 guna, taaki ads, shipping, returns aur GST ke baad bhi profit bache.</p>
+<p class="note">Exact price Dr. Sharma ke quote aur research ke baad.</p>
 </div>
+<div class="price">
+<div class="card" style="opacity:.6"><div><b>Sabse sasta segment</b></div><strong class="no">Nahi</strong></div>
+<div class="card" style="opacity:.6"><div><b>Middle segment</b></div><strong class="no">Nahi</strong></div>
+<div class="card" style="border-color:var(--acc)"><div><b>Apni alag premium jagah</b></div><strong style="color:var(--acc-ink)">Haan</strong></div>
 </div>
-<div class="pic"><svg viewBox="0 0 420 340" role="img" aria-label="Premium box aur serum">
-<ellipse cx="250" cy="170" rx="170" ry="150" fill="url(#oxglow)"/>
-<use href="#box" x="30" y="80" width="260" height="240"/>
-<use href="#serum" x="270" y="110" width="110" height="220"/>
-</svg></div>
 </div></section>
 
-<section class="slide" aria-label="Brand aur company"><div class="in">
+<section class="slide" aria-label="Company aur team"><div class="in">
 <div class="logo-big"><svg viewBox="0 0 287.4 162.6" role="img" aria-label="After All logo"><use href="#logo"/></svg></div>
 <div>
-<h2>Naam aur logo final. Theme 1 Jan ko.</h2>
+<h2>Company aur team</h2>
 <ul class="plain">
-<li><b>AFTER ALL</b>, hamesha do shabd. Logo sirf yahi approved version, kaale ya safed me.</li>
-<li>Naam + logo trademark ke liye bheje gaye (application no. aana baaki).</li>
-<li>Domain: afterallindia.com</li>
-<li>Nayi company: <b>Afterall India Pvt Ltd</b>. Directors: Dr. Abhishek Sharma aur Vikas Rathore.</li>
+<li>Nayi company: <b>Afterall India Pvt Ltd</b> ban rahi hai.</li>
+<li>Naam hamesha do shabd: AFTER ALL. Logo sirf approved version.</li>
 </ul>
 <div class="cards sm" style="margin-top:10px">
-<div class="card"><h3>Vikas Rathore</h3><p>Brand, website, ads, saara online kaam, finance</p></div>
-<div class="card"><h3>Ram Soni</h3><p>Creative, design, journey content ka plan</p></div>
-<div class="card"><h3>Dr. Abhishek Sharma</h3><p>Formulation aur production. MBBS, PGDCC, PGDCD (Australia)</p></div>
+<div class="card"><h3>Vikas Rathore</h3><p>Brand, website, ads, online, finance</p></div>
+<div class="card"><h3>Ram Soni</h3><p>Creative, design, journey content</p></div>
+<div class="card"><h3>Dr. Abhishek Sharma</h3><p>Formulation, production</p></div>
 <div class="card"><h3>Vibhu Maheshwari</h3><p>Operations: packing, dispatch</p></div>
 </div>
 </div>
@@ -578,40 +375,24 @@ footer{border-top:1px solid var(--line);padding:10px max(4vw,16px) 12px;backgrou
 <section class="slide" aria-label="Budget"><div class="in">
 <div>
 <h2>Ab tak pata kharcha: lagbhag ₹2.9–3.25 lakh</h2>
-<p class="lead">Ye production aur marketing ke bina hai.</p>
-<p><span class="tag wip">Discussion me</span> Branding, labels, product shoot, production aur marketing ka kharcha.</p>
-<p class="note">Packaging ka number purane ₹75–90 per kit quote se hai; naya quote aana baaki.</p>
+<p class="lead">Production aur marketing ke bina.</p>
+<p><span class="tag wip">Discussion me</span> labels, product shoot, production aur marketing.</p>
+<p class="note">Packaging ka number purane quote se hai; naye design ka quote aana baaki.</p>
 </div>
 <div><div class="rows" id="budget"></div></div>
-</div></section>
-
-<section class="slide" aria-label="Price"><div class="in">
-<div>
-<span class="tag wip">Discussion me · research jaari</span>
-<h2 style="margin-top:12px">Price: na sasta, na beech wala. Bilkul alag.</h2>
-<p class="lead">Apple ki "Think Different" jaisi soch: product ki apni unique jagah, jahan customer daam se nahi, product ki wajah se khareede.</p>
-<p><b>Rule:</b> MRP lagbhag ek unit ki lagat (COGS) ka 4–5 guna, taaki ads, shipping, returns aur GST ke baad bhi profit bache.</p>
-<p class="note">Cleanser ka daam bhi premium rahega. Exact price research aur Dr. Sharma ki nayi lagat ke baad tay hoga. Single products bhi bechenge, taaki repeat order aaye.</p>
-</div>
-<div class="price">
-<div class="card" style="opacity:.6"><div><b>Sabse sasta segment</b><p style="margin:0">Daam dekh kar kharidne wale</p></div><strong class="no">Nahi</strong></div>
-<div class="card" style="opacity:.6"><div><b>Middle segment</b><p style="margin:0">Bheed wala bazaar</p></div><strong class="no">Nahi</strong></div>
-<div class="card" style="border-color:var(--acc)"><div><b>Apni alag premium jagah</b><p style="margin:0">Unique product, unique positioning</p></div><strong style="color:var(--acc-ink)">Haan</strong></div>
-</div>
 </div></section>
 
 <section class="slide" aria-label="Timeline"><div class="in wide">
 <div>
 <h2>March tak ka rasta</h2>
-<p class="note">Feb aur March ke kaam mera andaza hain; dates sample aur test results ke hisaab se badlengi.</p>
 <div class="weeks wk5">
-<div class="wk"><h3>1 Jan</h3><small>shuruaat</small><ul><li>Brand theme final</li><li>Journey marketing shuru<em>Ram</em></li></ul></div>
-<div class="wk"><h3>Jan</h3><small>formulation</small><ul><li>Customer research: 28–40 ki 25 women se 10 sawal, formula pakka hone se pehle<em>hamari staff ki ladkiyan</em></li><li>Formulation aur manufacturing jagah ka visit</li></ul></div>
-<div class="wk"><h3>20 Jan</h3><small>sample</small><ul><li>Formulated product testing ke liye taiyar<em>Dr. Sharma ka vaada</em></li><li>Phir 10–20 logon par 15–20 din trial: result aur experience</li></ul></div>
-<div class="wk"><h3>Feb</h3><small>tests + taiyari</small><ul><li>Stability, challenge, patch test</li><li>Packaging order (MOQ 2,000)<em>Vibhu</em></li><li>Website taiyar<em>Vikas</em></li></ul></div>
+<div class="wk"><h3>27 Dec ✓</h3><small>ho gaya</small><ul><li>Brand theme + kit final</li></ul></div>
+<div class="wk"><h3>1 Jan</h3><small>shuruaat</small><ul><li>Journey marketing shuru<em>Ram</em></li><li>Staff 25 women se 10 sawal<em>formula se pehle</em></li></ul></div>
+<div class="wk"><h3>20 Jan</h3><small>sample</small><ul><li>Formulated product testing ke liye<em>Dr. Sharma ka vaada</em></li><li>10–20 logon par 15–20 din trial</li></ul></div>
+<div class="wk"><h3>Feb</h3><small>tests + taiyari</small><ul><li>Stability, challenge, patch test</li><li>Packaging order (MOQ 2,000)<em>Vibhu</em></li><li>Website<em>Vikas</em></li></ul></div>
 <div class="wk go"><h3>March end</h3><small style="color:inherit;opacity:.7">launch</small><ul><li>Naam aur product ka reveal</li><li><b>Public launch</b></li></ul></div>
 </div>
-<p style="margin-top:14px"><b>Sabse bada risk:</b> tests ka samay. Isliye har hafte progress dekhenge.</p>
+<p style="margin-top:14px"><b>Sabse bada risk:</b> tests ka samay. Feb aur March dates sample ke hisaab se badal sakti hain.</p>
 </div>
 </div></section>
 
@@ -619,48 +400,45 @@ footer{border-top:1px solid var(--line);padding:10px max(4vw,16px) 12px;backgrou
 <div>
 <h2>Launch tak product nahi, journey dikhayenge</h2>
 <ul class="plain">
-<li>Idea kaise aaya, team kaise bani, kya research kiya, kahan gaye, roz ki progress</li>
-<li>Post me sirf itna: "skin ke liye kuch ban raha hai"</li>
-<li>Saara content Ram Soni plan karenge</li>
-<li>Shuruaat 1 January se</li>
+<li>Idea, team, research, safar, roz ki progress</li>
+<li>Post me sirf: "skin ke liye kuch ban raha hai"</li>
+<li>Content Ram Soni plan karenge, 1 Jan se</li>
 </ul>
-<p class="note">Social handles le liye gaye hain.</p>
 </div>
-<div class="pic" style="text-align:center"><div class="big">1,000</div><p class="lead" style="margin:10px auto 0">log waitlist me, launch se pehle. Jo khud poochhein: "kya bana rahe ho, saamne laao".</p></div>
+<div class="pic" style="text-align:center"><div class="big">1,000</div><p class="lead" style="margin:10px auto 0">log waitlist me, launch se pehle</p></div>
 </div></section>
 
 <section class="slide" aria-label="Success"><div class="in wide">
 <div>
-<h2>Success kaise napenge</h2>
-<span class="tag wip">Target ka proposal</span>
+<h2>Success kaise napenge <span class="tag wip" style="vertical-align:middle">Proposal</span></h2>
 <div class="kpis" style="margin-top:16px">
-<div><strong>1,000+</strong><span>log waitlist me, launch se pehle</span></div>
-<div><strong>1,000</strong><span>kits launch ke pehle 3 mahine me</span></div>
+<div><strong>1,000+</strong><span>waitlist, launch se pehle</span></div>
+<div><strong>1,000</strong><span>kits, launch ke 3 mahine me</span></div>
 <div><strong>30%</strong><span>customers ka 90 din me repeat order</span></div>
-<div><strong>CAC &lt; margin</strong><span>ek customer laane ka kharcha kit ke margin se kaafi kam</span></div>
 </div>
+<p>Repeat order dekh kar hi ads ka budget badhayenge.</p>
 </div>
 </div></section>
 
 <section class="slide" aria-label="Tay karna hai"><div class="in">
 <div>
 <h2>Abhi kya tay karna hai</h2>
-<b style="display:block;margin:14px 0 8px">Team ko tay karna hai</b>
-<ul class="dl" id="team-q">
+<b style="display:block;margin:14px 0 8px">Team</b>
+<ul class="dl">
 <li><div><b>Night cream launch me?</b> <span>team</span></div></li>
-<li><div><b>Kit me kya-kya, aur price</b> <span>team, research ke baad</span></div></li>
+<li><div><b>Price</b> <span>quote aur research ke baad</span></div></li>
+<li><div><b>Kit ke 3 extra items, chhota "A" mark</b> <span>team</span></div></li>
 <li><div><b>Trademark application no.</b> <span>agent se</span></div></li>
-<li><div><b>Brand theme</b> <span>1 Jan ko final</span></div></li>
 </ul>
-<div class="card" style="background:var(--ink);color:var(--bg);border-color:var(--ink);margin-top:14px"><b style="font-size:20px">Agla kadam</b><p style="color:inherit;opacity:.8;margin:6px 0 0">1 Jan: theme final aur journey marketing shuru.</p></div>
 </div>
 <div>
-<b style="display:block;margin:0 0 8px">Dr. Sharma se poochna hai</b>
-<ul class="dl" id="drs-q">
-<li><div><b>After All sabse pehle kaunsi ek pareshani hal kare?</b> <span>jaise jhurriyan, bejaan skin ya daag</span><p class="note" style="margin:6px 0 0"><b>Kyun zaroori:</b> serum ka formula, kaunsa ingredient aage rahe, tests aur ads, sab isi ek pareshani se tay honge. Aur customer ek saaf vaada zyada aasani se yaad rakhta hai.</p></div></li>
-<li><div><b>Cleanser ke ingredients</b> <span>formula</span></div></li>
-<li><div><b>Serum + cleanser ka quote</b> <span>pehle sawal ke jawab ke baad, kyunki formula usi se banega</span></div></li>
+<b style="display:block;margin:0 0 8px">Dr. Sharma se</b>
+<ul class="dl">
+<li><div><b>After All sabse pehle kaunsi ek pareshani hal kare?</b> <span>jhurriyan, bejaan skin ya daag</span><p class="note" style="margin:6px 0 0"><b>Kyun zaroori:</b> formula, tests aur ads sab isi se tay honge, aur customer ek saaf vaada yaad rakhta hai.</p></div></li>
+<li><div><b>Cleanser ke ingredients</b></div></li>
+<li><div><b>Serum + cleanser ka quote</b> <span>pehle sawal ke jawab ke baad</span></div></li>
 </ul>
+<div class="card" style="background:var(--ink);color:var(--bg);border-color:var(--ink);margin-top:14px"><b style="font-size:20px">Agla kadam</b><p style="color:inherit;opacity:.8;margin:6px 0 0">1 Jan: journey marketing shuru, staff ki research shuru.</p></div>
 </div>
 </div></section>
 </main>
@@ -680,29 +458,23 @@ footer{border-top:1px solid var(--line);padding:10px max(4vw,16px) 12px;backgrou
 <script>
 {
 const N=[
-"नमस्ते टीम। ये आफ़्टर ऑल का नया लॉन्च प्लान है, छब्बीस दिसंबर तक का। चौबीस दिसंबर को हमने प्लान बदला। अब हम एक जनवरी को लॉन्च नहीं कर रहे। हम एक बिल्कुल नया प्रोडक्ट बना रहे हैं, जिसका हीरो है हमारा सीरम। और पब्लिक लॉन्च होगा मार्च के आख़िर तक। अगले कुछ मिनट में देखेंगे कि क्या बदला, प्रोडक्ट क्या है, कौन क्या करेगा, और मार्च तक कैसे पहुँचेंगे।",
-"पहले प्लान था कि एक जनवरी को बार और सीरम की किट लॉन्च करें। अब सोप बार प्लान से हटा दिया है। उसकी जगह एक नया जेल क्लेंज़र आएगा, और सीरम भी नया बनेगा। लॉन्च अब मार्च के आख़िर तक होगा, ताकि प्रोडक्ट के सारे टेस्ट ठीक से हो सकें। एक नई कंपनी भी बन रही है, आफ़्टरऑल इंडिया प्राइवेट लिमिटेड। और लॉन्च तक हम प्रोडक्ट नहीं दिखाएँगे, सिर्फ़ अपनी जर्नी दिखाएँगे।",
-"अब ये कि हमने ये बदलाव क्यों किए। पहला, सोप की जगह जेल क्लेंज़र। सोप कितना भी प्रीमियम हो, बाथरूम में एक बार इस्तेमाल के बाद वो साबुन ही लगता है। महँगी, प्रीमियम कीमत पर साबुन नहीं बिकता। जेल क्लेंज़र शुरू से आख़िर तक प्रीमियम दिखता है। दूसरा, नया सीरम। लैब में बेस पहले से बने रखे होते हैं, और रेसिपी लगभग तय होती है, इसलिए वैसा सीरम कोई भी बना सकता है। हम अपनी नई रेसिपी बना रहे हैं, ताकि ये पूरा मेल सिर्फ़ हमारा हो। बेस नारियल पानी का है, क्योंकि लोग इसे पहले से जानते हैं और इस पर भरोसा करते हैं। नारियल पानी अकेला नया नहीं है, बाज़ार में इसकी एक रेंज पहले से है, इसलिए हमारे सीरम में ये सच में बेस होगा। जैसे ऐपल का लोगो लोगों के मन में एक अलग जगह बना देता है, वैसे ही ये हमें भीड़ से अलग पहचान देता है। तीसरा, ऑक्सब्लड रंग। गालों पर हल्का गुलाबी टोन महिलाओं को पसंद है, और ये रंग पुरानी वाइन की तरह, समय के साथ और बेहतर होने की कहानी कहता है। लाल रंग वाले सीरम और भी हैं, इसलिए ये कहानी हमें अपनी बनानी है। चौथा, लॉन्च मार्च में, क्योंकि नया प्रोडक्ट इतनी जल्दी न बन सकता है, न टेस्ट हो सकता है। और पाँचवाँ, नई प्राइवेट लिमिटेड कंपनी। अगर ब्रांड चल पड़ा, तो बाद में पछताना न पड़े। नई कंपनी और नया ट्रेडमार्क, कम खर्च में मज़बूत नींव देते हैं।",
-"ये फ़ैसले हमने अंदाज़े से नहीं लिए। इनके पीछे मार्केटिंग की कुछ सीख है। पहली, पोज़िशनिंग का मतलब है कस्टमर के मन में ब्रांड की जगह, सिर्फ़ दाम नहीं। इसलिए अपनी रेसिपी, नारियल पानी का बेस, और ऑक्सब्लड रंग। दूसरी, दो ही रास्ते होते हैं, सबसे सस्ता या सबसे अलग। हमने अलग चुना। तीसरी, अगर कस्टमर को वैल्यू दाम से ज़्यादा लगे, तो महँगा होना रुकावट नहीं बनता। इसलिए किट, अनबॉक्सिंग और थैंक यू कार्ड इतने ज़रूरी हैं। चौथी, ज़रूरत और माँग अलग हैं। लॉन्च से पहले की वेटलिस्ट हमारी माँग का असली टेस्ट है। पाँचवीं, पहले ध्यान खींचो, फिर परेशानी बोलो, फिर हल दिखाओ। और आख़िरी, सिर्फ़ अपनी पसंद पर मत बनाओ। इसलिए फ़ॉर्मूला पक्का होने से पहले हमारी स्टाफ़ अट्ठाईस से चालीस साल की पच्चीस महिलाओं से दस सवाल पूछेगी, और फिर सैंपल को दस से बीस लोगों पर पंद्रह से बीस दिन आज़माएँगे।",
-"बाज़ार में सीरम बहुत हैं। अगर हम भी बस एक और सीरम बेचेंगे, तो भीड़ में खो जाएँगे। इसलिए हम एक रिचुअल बेचेंगे, यानी रोज़ का एक आसान रूटीन। सुबह ग्लो और प्रोटेक्शन, रात को रिपेयर। एक ही किट, सभी स्किन टाइप के लिए, और सिर्फ़ ऑनलाइन। ये सोच नए प्लान में भी वैसी ही है।",
-"अब प्रोडक्ट। पहले की तरह हमारे तीन स्टेप हैं। पहला स्टेप, नया जेल क्लेंज़र, जो सोप बार की जगह आया है। दूसरा, हमारा हीरो सीरम, नए फ़ॉर्मूले के साथ। तीसरा, बैरियर रिपेयर नाइट क्रीम। नाइट क्रीम लॉन्च के साथ आएगी या थोड़ा बाद में, ये अभी बातचीत में है। और अपना एस पी एफ, लॉन्च के कुछ महीने बाद आएगा। अब पहले दो प्रोडक्ट को थोड़ा क़रीब से देखते हैं।",
-"अब हमारा हीरो, सीरम। इसमें चार मुख्य चीज़ें होंगी। विटामिन सी, ग्लो और एक जैसी रंगत के लिए। सैलिसिलिक एसिड, पोर्स साफ़ रखने के लिए। हायलूरोनिक एसिड, नमी के लिए। और ग्लूटाथायोन। इसका बेस सादा पानी नहीं, नारियल पानी होगा। डॉक्टर शर्मा इसे फ़ॉर्मूले में लेने के लिए तैयार हैं। और सीरम का अपना रंग होगा ऑक्सब्लड, यानी गहरा लाल। ये नया फ़ॉर्मूला है, इसलिए स्टेबिलिटी, प्रिज़र्वेटिव और पैच टेस्ट फिर से होंगे।",
-"सीरम के साथ आएगा एक जेल क्लेंज़र। ये गहरी सफ़ाई करेगा। लिक्विड होगा, जेल जैसा दिखेगा, और उंगली पर चमकदार लगेगा। इसके इंग्रीडिएंट्स अभी तय नहीं हुए हैं। दोनों प्रोडक्ट डॉक्टर अभिषेक शर्मा की यूनिट में बनेंगे। नाइट क्रीम लॉन्च में होगी या नहीं, किट में क्या क्या होगा, और प्राइस क्या होगा, ये सब अभी बातचीत में है।",
-"रिचुअल बहुत सिंपल है। सुबह, जेल क्लेंज़र से चेहरा धोना, फिर सीरम, फिर सनस्क्रीन। रात को, क्लेंज़र, सीरम, और अगर लॉन्च में आई तो नाइट क्रीम। सनस्क्रीन के लिए हम किसी अच्छे ब्रांड का नाम सुझाएँगे। बॉक्स में पैच टेस्ट का नोट होगा, और सेंसिटिव स्किन वालों को सीरम एक दिन छोड़कर लगाने की सलाह देंगे।",
-"अब किट का विज़न। किट ऐसी दिखे जैसे कोई गिफ़्ट हो, दवाई का डिब्बा नहीं। काला बॉक्स, उस पर एक पतली ऑक्सब्लड लाइन। ढक्कन खोलते ही ऑक्सब्लड टिश्यू, और ट्रे में तीनों प्रोडक्ट, जेल क्लेंज़र, सीरम और नाइट क्रीम, अपनी जगह पर। सबसे ऊपर रिचुअल गाइड और थैंक यू कार्ड। बाहर ब्रांड की सील। ये अभी कॉन्सेप्ट है। फ़ाइनल डिज़ाइन राम सोनी बनाएँगे, और किट में क्या होगा, ये टीम मिलकर तय करेगी।",
-"किट में क्या क्या होगा? बाहर एक स्लीव, और अंदर काला बॉक्स। जेल क्लेंज़र, साफ़ बोतल में, ताकि चमकदार जेल दिखे। हीरो सीरम, ड्रॉपर वाली बोतल में। अगर इसके एक्टिव रोशनी से खराब होते हैं, तो यू वी फ़िल्टर वाला ग्लास लेंगे। रिचुअल गाइड कार्ड, थैंक यू कार्ड, और पैच टेस्ट और सनस्क्रीन वाला छोटा नोट। ऊपर से ऑक्सब्लड टिश्यू और ब्रांड की सील। और तीसरा स्टेप, बैरियर नाइट क्रीम। ये लॉन्च के साथ आएगी या थोड़ा बाद में, ये अभी बातचीत में है।",
-"किट में दो कार्ड होंगे, जो कस्टमर से बात करेंगे। रिचुअल गाइड बताता है कि क्या, कब और कैसे लगाना है। थैंक यू कार्ड रिश्ता बनाता है, और उस पर वॉट्सऐप का क्यू आर कोड होगा, ताकि अगला ऑर्डर आसान हो। कार्ड पर लिखा टेक्स्ट अभी सिर्फ़ नमूना है। फ़ाइनल टेक्स्ट क्लेम्स चेक करने के बाद लिखेंगे।",
-"अनबॉक्सिंग में चार पल होंगे। पहला, घर पर काला मेलर बॉक्स, ब्रांड की सील के साथ। दूसरा, स्लीव खिसकाई, और अंदर काला बॉक्स। तीसरा, ढक्कन खुला, ऑक्सब्लड टिश्यू और सील। और चौथा, रिचुअल सामने, कार्ड ऊपर और प्रोडक्ट नीचे। ये पल इतना अच्छा हो कि कस्टमर ख़ुद इसका वीडियो बनाकर इंस्टाग्राम पर डाले। यही हमारी फ़्री मार्केटिंग है।",
-"हमारा कस्टमर कौन है? अट्ठाईस से चालीस साल की महिलाएँ, जिनके घर की इनकम महीने में एक लाख या उससे ज़्यादा है। सिर्फ़ वर्किंग नहीं, ऐसी सभी महिलाएँ। इन्हें एजिंग के पहले निशान दिखने लगे हैं, जैसे डलनेस, डार्क स्पॉट्स और पहली फ़ाइन लाइन्स। ये ग्रुप क्यों? लगभग हर नया ब्रांड जेन ज़ी के लिए प्रोडक्ट बना रहा है, लेकिन इन महिलाओं के बारे में कम लोग सोच रहे हैं। इनके पास प्रीमियम चीज़ पर खर्च करने की ताक़त भी है। हमारे दस शहरों में ऐसी लगभग छत्तीस लाख महिलाएँ हैं, और अट्ठाईस शहरों में लगभग चौंसठ लाख। ये अंदाज़ा है। वेबसाइट पूरे भारत के लिए खुली रहेगी, लेकिन ऐड का पैसा चुने हुए शहरों पर लगेगा, और जहाँ से ऑर्डर आएँगे, उन शहरों को आगे जोड़ेंगे।",
-"अब मुक़ाबला। रिसर्च के बाद हमने दो मुख्य कॉम्पिटिटर तय किए। पहला, d'you। इसकी सोच हमारे जैसी है: एक अलग सीरम, जिसमें पानी की जगह कुदरती बेस है, और जो करीब बत्तीस सौ रुपये में बिकता है। इससे पता चलता है कि अलग चीज़ का प्रीमियम दाम चलता है। दूसरा, Be Clinical, जिसका पूरा ब्रांड एजिंग पर है, और सीरम करीब पंद्रह सौ रुपये का है। ग्राहक के मन में ये हमारे बगल में खड़ा होगा। अच्छी बात ये है कि दोनों का ध्यान बड़ी उम्र की महिलाओं पर है, अट्ठाईस से चालीस साल की महिलाओं पर सीधा ध्यान किसी का नहीं। हमारा पूरा मेल किसी एक ब्रांड में नहीं मिला। पर ध्यान रखना है कि नारियल पानी की रेंज और लाल रंग का सीरम बाज़ार में पहले से हैं, और d'you की एक लाइन After All के भाव के करीब है, इसलिए हमारी लाइन अलग होगी। और सबसे बड़ी सीख: सिर्फ़ महँगा होना काफ़ी नहीं। जो प्रीमियम ब्रांड गिरे, उनके ग्राहक दोबारा नहीं लौटे। पूरी डिटेल अलग प्रेज़ेंटेशन में है।",
-"ब्रांड का लुक अल्ट्रा प्रीमियम और मिनिमल होगा। इस प्रेज़ेंटेशन में हमने क्लियर ग्लास वाला थीम लिया है, यानी साफ़ काँच, जहाँ प्रोडक्ट ख़ुद ही रंग है। लोगो काला, सीरम ऑक्सब्लड, और क्लेंज़र चमकदार जेल। ये थीम अभी बातचीत में है, फ़ाइनल थीम एक जनवरी को तय होगा। बजट छोटा है, इसलिए बड़ा दिखने के लिए पैसा पैकेजिंग और अच्छे फ़ोटो वीडियो पर लगाएँगे। और एक ज़रूरी बात। हम फ़ेयरनेस, व्हाइटनिंग या रिवर्स एजिंग जैसे शब्द कभी नहीं बोलेंगे। इनसे ऐड रिजेक्ट हो सकते हैं, और लीगल रिस्क भी है।",
-"ब्रांड का नाम और लोगो फ़ाइनल है, आफ़्टर ऑल। नाम और लोगो ट्रेडमार्क के लिए भेज दिए गए हैं। लोगो अभी सिर्फ़ काले या सफ़ेद रंग में इस्तेमाल होगा, और ब्रांड का थीम एक जनवरी को फ़ाइनल होगा। डोमेन, आफ़्टरऑल इंडिया डॉट कॉम, ले लिया है। नई कंपनी है आफ़्टरऑल इंडिया प्राइवेट लिमिटेड, जिसके डायरेक्टर होंगे डॉक्टर अभिषेक शर्मा और विकास राठौर। टीम वही चार लोग हैं। विकास राठौर ब्रांड और सारा ऑनलाइन काम, राम सोनी क्रिएटिव और जर्नी कंटेंट, डॉक्टर शर्मा फ़ॉर्मूला और प्रोडक्शन, और विभु माहेश्वरी ऑपरेशंस।",
-"अब तक जो खर्च पता है। प्राइवेट लिमिटेड कंपनी का रजिस्ट्रेशन, दस से पंद्रह हज़ार। फ़ॉर्मूलेशन लगभग पचास हज़ार, और लैब के टेस्ट लगभग पचास हज़ार। ट्रेडमार्क और लीगल, ज़्यादा से ज़्यादा तीस हज़ार। पैकेजिंग का मिनिमम ऑर्डर हर प्रोडक्ट के दो हज़ार पीस है। पुराने रेट से ये लगभग डेढ़ से पौने दो लाख बनता है, लेकिन नया कोटेशन आना बाकी है। कुल मिलाकर लगभग तीन से सवा तीन लाख, प्रोडक्शन और मार्केटिंग को छोड़कर। ब्रांडिंग, लेबल और शूट का खर्च अभी बातचीत में है।",
-"प्राइस अभी तय नहीं है, इस पर रिसर्च चल रही है। लेकिन सोच साफ़ है। हम न सबसे सस्ते सेगमेंट में जाएँगे, न बीच वाले भीड़ के बाज़ार में। जैसे ऐपल थिंक डिफ़रेंट सोचता है, वैसे हम अपनी एक अलग प्रीमियम जगह बनाएँगे, जहाँ कस्टमर दाम देखकर नहीं, प्रोडक्ट की वजह से ख़रीदे। क्लेंज़र का दाम भी प्रीमियम रहेगा। नियम ये है कि एम आर पी, एक यूनिट की लागत का चार से पाँच गुना हो, ताकि ऐड्स, शिपिंग और जीएसटी के बाद भी मुनाफ़ा बचे। इसके लिए डॉक्टर शर्मा से नई लागत का नंबर चाहिए।",
-"मार्च तक का रास्ता। एक जनवरी को ब्रांड थीम फ़ाइनल होगा, और उसी दिन से जर्नी मार्केटिंग शुरू होगी। जनवरी में, फ़ॉर्मूला पक्का होने से पहले, हमारी स्टाफ़ अट्ठाईस से चालीस साल की पच्चीस महिलाओं से दस सवाल पूछकर रिसर्च करेगी, और फ़ॉर्मूलेशन और मैन्युफ़ैक्चरिंग की जगह पर जाएँगे। डॉक्टर शर्मा का वादा है कि बीस जनवरी तक फ़ॉर्मूलेट किया हुआ प्रोडक्ट टेस्टिंग के लिए तैयार होगा। फिर दस से बीस लोगों पर पंद्रह से बीस दिन का ट्रायल होगा, ताकि रिज़ल्ट और उनका अनुभव देख सकें। फ़रवरी में लैब टेस्ट होंगे, स्टेबिलिटी, चैलेंज और पैच टेस्ट, और साथ में पैकेजिंग और वेबसाइट की तैयारी। और मार्च के आख़िर तक पब्लिक लॉन्च। सबसे बड़ा रिस्क टेस्ट का समय है, इसलिए हर हफ़्ते प्रोग्रेस देखेंगे।",
-"लॉन्च तक हम प्रोडक्ट नहीं दिखाएँगे। एक जनवरी से जर्नी मार्केटिंग होगी। यानी आइडिया कैसे आया, टीम कैसे बनी, क्या रिसर्च की, कहाँ गए, और रोज़ की प्रोग्रेस। पोस्ट में बस इतना कहेंगे कि स्किन के लिए कुछ बन रहा है। ये सारा कंटेंट राम सोनी प्लान करेंगे। हमारा लक्ष्य है कि लॉन्च से पहले कम से कम एक हज़ार लोग वेटलिस्ट में हों, जो ख़ुद पूछें कि क्या बना रहे हो, सामने लाओ।",
-"हम सफलता कैसे नापेंगे? लॉन्च से पहले, कम से कम एक हज़ार लोग वेटलिस्ट में हों। लॉन्च के बाद पहले तीन महीने में एक हज़ार किट बिकें। तीस प्रतिशत कस्टमर नब्बे दिन में दोबारा ऑर्डर करें। और एक कस्टमर लाने का खर्च, किट के मुनाफ़े से काफ़ी कम रहे। ये अभी टारगेट का प्रस्ताव है।",
-"अभी ये फ़ैसले बाकी हैं। टीम को तय करना है कि नाइट क्रीम लॉन्च में होगी या नहीं, किट में क्या क्या होगा और प्राइस क्या होगा। ट्रेडमार्क का एप्लीकेशन नंबर आना है, और ब्रांड थीम एक जनवरी को फ़ाइनल होगा। और डॉक्टर शर्मा से ये पूछना है। सबसे पहले आफ़्टर ऑल कौन सी एक परेशानी हल करे, जैसे झुर्रियाँ, बेजान स्किन या दाग। ये बहुत ज़रूरी है, क्योंकि सीरम का फ़ॉर्मूला, कौन सा इंग्रीडिएंट आगे रहे, टेस्ट और ऐड, सब इसी एक परेशानी से तय होंगे। और कस्टमर एक साफ़ वादा ज़्यादा आसानी से याद रखता है। क्लेंज़र के इंग्रीडिएंट्स क्या होंगे। और सीरम और क्लेंज़र का कोटेशन, जो पहले सवाल के जवाब के बाद आएगा, क्योंकि फ़ॉर्मूला उसी से बनेगा। अगला कदम, एक जनवरी को थीम फ़ाइनल करें और जर्नी मार्केटिंग शुरू करें। धन्यवाद।"
+"नमस्ते। ये After All का आज तक का हाल है। नाम, लोगो और ब्रांड थीम फ़ाइनल हो चुके हैं, और किट का डिज़ाइन तैयार है। अब बारी है फ़ॉर्मूला, टेस्टिंग और मार्च दो हज़ार सत्ताईस के लॉन्च की।",
+"पहले एक नज़र में पूरी तस्वीर। हो चुका है: नाम और लोगो फ़ाइनल होकर ट्रेडमार्क के लिए भेजे गए, ब्रांड थीम द लाइन सत्ताईस दिसंबर को फ़ाइनल हुई, और पूरी ब्रांड किट और थ्री-डी किट अप्रूव हो गई। कॉम्पिटिटर रिसर्च में दो मुख्य कॉम्पिटिटर तय हुए, और स्टाफ़ के लिए दस सवालों का फ़ॉर्म तैयार है। अभी चल रहा है: नई प्राइवेट लिमिटेड कंपनी, ट्रेडमार्क नंबर का इंतज़ार, पच्चीस महिलाओं से बातचीत, और डॉक्टर शर्मा की यूनिट में फ़ॉर्मूला। आगे: एक जनवरी से जर्नी मार्केटिंग, बीस जनवरी को टेस्टिंग के लिए प्रोडक्ट, फिर ट्रायल और टेस्ट, और मार्च के आख़िर में लॉन्च।",
+"चौबीस दिसंबर को प्लान बदला, और हर बदलाव की वजह है। सोप की जगह जेल क्लेंज़र, क्योंकि सोप एक बार इस्तेमाल के बाद प्रीमियम नहीं दिखता। तैयार सीरम की जगह अपनी नई रेसिपी, नारियल पानी के बेस के साथ, क्योंकि लैब के तैयार बेस कोई भी बना सकता है, और नारियल पानी पर लोग पहले से भरोसा करते हैं। लॉन्च मार्च के आख़िर में, क्योंकि नया प्रोडक्ट इतनी जल्दी न बनता है, न टेस्ट होता है। नई प्राइवेट लिमिटेड कंपनी, ताकि ब्रांड चल पड़े तो पछताना न पड़े। और लॉन्च तक सिर्फ़ जर्नी दिखाएँगे, ताकि लोग ख़ुद पूछें।",
+"ब्रांड थीम अब फ़ाइनल है, नाम है द लाइन। लोगो की लाइन हर पैक को बीच से बाँटती है: ऊपर इंक ब्लैक, नीचे ऑक्सब्लड, और लोगो ठीक उस जोड़ पर बैठता है। हर प्रोडक्ट पर ये लाइन एक ही ऊँचाई पर है, इसलिए तीनों एक परिवार जैसे दिखते हैं। ढक्कन उठाओ, तो ऊपर आफ़्टर और नीचे ऑल रह जाता है।",
+"ये हैं हमारे तीन प्रोडक्ट, एक ही रिचुअल के तीन स्टेप। पहला, जेल क्लेंज़र, सोप की जगह, गहरी सफ़ाई के लिए। दूसरा, हीरो सीरम। और तीसरा, नाइट क्रीम, जो किट में रहेगी, बस लॉन्च का समय अभी चर्चा में है। ये तस्वीरें थ्री-डी डिज़ाइन हैं, और तीनों प्रोडक्ट डॉक्टर शर्मा की यूनिट में बनेंगे।",
+"हीरो सीरम में चार एक्टिव हैं: विटामिन सी, सैलिसिलिक एसिड, हायलूरोनिक एसिड और ग्लूटाथायोन। बेस सादा पानी नहीं, नारियल पानी होगा, और डॉक्टर शर्मा इसके लिए मान गए हैं। रंग ऑक्सब्लड रहेगा। फ़ॉर्मूला नया है, इसलिए सारे टेस्ट नए सिरे से होंगे।",
+"किट का डिज़ाइन भी अप्रूव हो चुका है। बाहर पार्सल बॉक्स, अंदर ऑक्सब्लड टिशू और सील। किट बॉक्स के ढक्कन पर आफ़्टर, और नीचे ऑल, और तीनों प्रोडक्ट अपनी जगह पर। साथ में रिचुअल गाइड और थैंक-यू कार्ड। फ़ेस क्लॉथ, क्रीम स्पैचुला और फ़र्स्ट-बैच कार्ड अभी सुझाव हैं।",
+"अनबॉक्सिंग के छह पल। पार्सल घर पहुँचता है, खुलता है, अंदर टिशू, सील और कार्ड मिलते हैं, फिर किट बॉक्स, और ढक्कन उठते ही तीनों प्रोडक्ट। ये पल इतना अच्छा हो कि ग्राहक ख़ुद इसका वीडियो बनाए।",
+"हमारा ग्राहक: अट्ठाईस से चालीस साल की महिलाएँ, जिनके घर की आमदनी महीने में एक लाख या उससे ज़्यादा है। ज़्यादातर नए ब्रांड जेन ज़ी के लिए बन रहे हैं, इस उम्र पर कम ध्यान है। अट्ठाईस शहरों में ऐसी लगभग चौंसठ लाख महिलाएँ हैं। वेबसाइट पूरे भारत के लिए खुली होगी, पर विज्ञापन सिर्फ़ चुने शहरों में।",
+"मुक़ाबले में दो मुख्य नाम तय हुए। d'you, जो सोच में हमारे जैसा है, और Be Clinical, जो उम्र की ज़रूरत पर है। दोनों का ध्यान बड़ी उम्र पर है, अट्ठाईस से चालीस पर किसी का सीधा ध्यान नहीं। और सबसे बड़ी सीख: सिर्फ़ महँगा होना काफ़ी नहीं, बिज़नेस दोबारा ख़रीदने वाले ग्राहक से बनेगा।",
+"कीमत प्रीमियम रहेगी, अपनी अलग जगह पर, न सस्ती, न बीच वाली। नियम ये है कि एमआरपी लागत का लगभग चार से पाँच गुना हो, ताकि सारे ख़र्च के बाद भी मुनाफ़ा बचे। सही कीमत डॉक्टर शर्मा के क्वोट और रिसर्च के बाद तय होगी।",
+"नई कंपनी, आफ़्टरऑल इंडिया प्राइवेट लिमिटेड, बन रही है। टीम में चार लोग हैं: विकास राठौर ब्रांड और ऑनलाइन का काम देखेंगे, राम सोनी क्रिएटिव, डॉक्टर अभिषेक शर्मा फ़ॉर्मूला और प्रोडक्शन, और विभु माहेश्वरी पैकिंग और डिस्पैच।",
+"अब तक पता ख़र्च लगभग दो दशमलव नौ से तीन दशमलव दो पाँच लाख रुपये है, प्रोडक्शन और मार्केटिंग के बिना। पैकेजिंग का नंबर पुराने क्वोट से है, नए डिज़ाइन का क्वोट आना बाक़ी है।",
+"मार्च तक का रास्ता। ब्रांड थीम और किट हो चुके हैं। एक जनवरी से जर्नी मार्केटिंग, और फ़ॉर्मूला पक्का होने से पहले स्टाफ़ पच्चीस महिलाओं से दस सवाल पूछेगी। बीस जनवरी को प्रोडक्ट टेस्टिंग के लिए तैयार होगा, फिर पंद्रह से बीस दिन का ट्रायल। फ़रवरी में टेस्ट, पैकेजिंग और वेबसाइट, और मार्च के आख़िर में लॉन्च। सबसे बड़ा जोखिम टेस्ट का समय है।",
+"लॉन्च तक प्रोडक्ट नहीं, सफ़र दिखाएँगे: आइडिया, टीम, रिसर्च और रोज़ की प्रगति। पोस्ट में बस इतना कि स्किन के लिए कुछ बन रहा है। लक्ष्य है लॉन्च से पहले एक हज़ार लोग वेटलिस्ट में।",
+"सफलता ऐसे नापेंगे: लॉन्च से पहले एक हज़ार से ज़्यादा लोग वेटलिस्ट में, लॉन्च के तीन महीने में एक हज़ार किट, और नब्बे दिन में तीस प्रतिशत ग्राहकों का दोबारा ऑर्डर। दोबारा ऑर्डर देखकर ही विज्ञापन का बजट बढ़ाएँगे।",
+"अब क्या तय करना है। टीम को: नाइट क्रीम लॉन्च में रहेगी या नहीं, कीमत, किट के तीन अतिरिक्त आइटम, और ट्रेडमार्क एप्लिकेशन नंबर। डॉक्टर शर्मा से तीन बातें: आफ़्टर ऑल सबसे पहले कौन सी एक परेशानी हल करे, झुर्रियाँ, बेजान त्वचा या दाग, क्योंकि फ़ॉर्मूला, टेस्ट और विज्ञापन सब इसी से तय होंगे। फिर क्लेंज़र के इंग्रीडिएंट, और सीरम और क्लेंज़र का क्वोट। अगला क़दम: एक जनवरी से जर्नी मार्केटिंग और स्टाफ़ की रिसर्च।"
 ].map(s=>(s.match(/[^।?]+[।?]?/g)||[]).map(x=>x.trim()).filter(Boolean));
 
 const B=[["Pvt Ltd registration",.1,.15,"₹10–15k"],["Formulation",.5,.5,"~₹50k"],["Lab tests (stability, challenge, patch)",.5,.5,"~₹50k"],["Trademark + legal",0,.3,"≤ ₹30k"],["Packaging, 2,000 sets (purana quote)",1.5,1.8,"₹1.5–1.8 L"]];
